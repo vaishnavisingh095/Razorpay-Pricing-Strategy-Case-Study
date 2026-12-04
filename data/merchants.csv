@@ -1,0 +1,3001 @@
+merchant_id,segment,signup_date,is_promo_signup,considered_competitor,referred_by_merchant_id,fixed_cost_share_monthly
+M02279,freelancer,2025-01-01,False,None,,44.87
+M01318,small_business,2025-01-02,False,No Response,,56.78
+M01453,freelancer,2025-01-02,False,No Response,,32.83
+M01464,mid_market,2025-01-02,False,No Response,,316.83
+M00560,freelancer,2025-01-03,False,None,,55.59
+M02786,mid_market,2025-01-03,False,No Response,,285.08
+M01940,startup,2025-01-03,False,No Response,,57.6
+M02417,freelancer,2025-01-03,False,No Response,,42.28
+M01175,small_business,2025-01-03,False,None,,57.5
+M02165,startup,2025-01-04,False,Cashfree,,70.64
+M02611,small_business,2025-01-04,False,None,,59.5
+M02444,freelancer,2025-01-04,False,None,,39.84
+M00268,startup,2025-01-04,False,No Response,,76.8
+M01100,small_business,2025-01-04,False,Cashfree,,49.92
+M00787,startup,2025-01-04,False,No Response,,40.14
+M00819,startup,2025-01-04,False,No Response,,52.47
+M01866,small_business,2025-01-05,False,None,,53.34
+M00322,small_business,2025-01-05,False,Cashfree,,46.04
+M02566,small_business,2025-01-06,False,No Response,,54.14
+M02076,freelancer,2025-01-06,False,None,,41.22
+M02704,freelancer,2025-01-06,False,None,,44.81
+M02650,freelancer,2025-01-06,False,None,,48.42
+M00893,freelancer,2025-01-06,False,No Response,,38.76
+M02934,mid_market,2025-01-07,False,No Response,,197.09
+M02098,startup,2025-01-07,False,No Response,,69.98
+M00230,small_business,2025-01-07,False,No Response,,70.52
+M02926,freelancer,2025-01-07,False,No Response,,26.69
+M01350,freelancer,2025-01-07,False,None,,52.3
+M02390,startup,2025-01-07,False,None,,67.82
+M00453,freelancer,2025-01-08,False,None,,32.78
+M01020,freelancer,2025-01-08,False,No Response,,30.95
+M01684,enterprise,2025-01-08,False,No Response,,1003.32
+M00175,startup,2025-01-08,False,Cashfree,,62.6
+M02826,small_business,2025-01-08,False,No Response,,50.31
+M01510,freelancer,2025-01-09,False,None,,44.94
+M02105,small_business,2025-01-09,False,None,,67.94
+M00223,enterprise,2025-01-09,False,None,,916.9
+M02771,enterprise,2025-01-09,False,No Response,,907.98
+M00975,freelancer,2025-01-10,False,None,,53.47
+M02591,enterprise,2025-01-10,False,No Response,,987.01
+M02286,small_business,2025-01-10,False,None,,54.16
+M01943,freelancer,2025-01-10,False,None,,42.49
+M01067,freelancer,2025-01-10,False,No Response,,46.88
+M02517,startup,2025-01-11,False,None,,63.36
+M00851,freelancer,2025-01-11,False,Cashfree,,58.3
+M00180,mid_market,2025-01-11,False,None,,316.18
+M00368,startup,2025-01-11,False,Cashfree,,75.33
+M01798,small_business,2025-01-11,False,No Response,,53.05
+M01011,startup,2025-01-11,False,None,,75.66
+M02190,mid_market,2025-01-11,False,Cashfree,,248.41
+M00928,freelancer,2025-01-13,False,None,,47.81
+M00079,mid_market,2025-01-13,False,No Response,,226.49
+M00603,small_business,2025-01-13,False,No Response,M01067,63.78
+M00541,freelancer,2025-01-13,False,None,,43.46
+M01746,freelancer,2025-01-13,False,None,,52.58
+M01938,freelancer,2025-01-13,False,No Response,M01746,38.68
+M01697,mid_market,2025-01-13,False,Cashfree,,264.45
+M00273,small_business,2025-01-14,False,No Response,,62.91
+M01360,enterprise,2025-01-14,False,None,,920.53
+M00382,startup,2025-01-14,False,No Response,,70.87
+M02793,freelancer,2025-01-14,False,None,,45.34
+M02649,freelancer,2025-01-14,False,No Response,,38.56
+M01415,startup,2025-01-14,False,None,M00928,81.08
+M01417,small_business,2025-01-14,False,No Response,,51.35
+M00124,small_business,2025-01-14,False,No Response,,60.32
+M02000,mid_market,2025-01-14,False,No Response,,274.81
+M01539,freelancer,2025-01-15,False,None,,46.22
+M01704,enterprise,2025-01-15,False,No Response,,788.78
+M02309,freelancer,2025-01-15,False,No Response,,46.85
+M02314,startup,2025-01-15,False,None,M01746,76.28
+M02215,enterprise,2025-01-15,False,None,,688.13
+M01712,freelancer,2025-01-15,False,None,,43.74
+M01718,startup,2025-01-15,False,No Response,,73.17
+M02601,small_business,2025-01-16,False,No Response,,56.21
+M00885,freelancer,2025-01-16,False,No Response,,46.06
+M02966,startup,2025-01-16,False,No Response,,75.08
+M01856,freelancer,2025-01-16,False,None,,46.58
+M01310,freelancer,2025-01-16,False,No Response,,41.23
+M02974,startup,2025-01-16,False,No Response,,54.98
+M00070,small_business,2025-01-16,False,Cashfree,,66.8
+M01579,small_business,2025-01-17,False,None,,57.66
+M00770,small_business,2025-01-17,False,No Response,,57.04
+M02173,small_business,2025-01-17,False,PayU,,53.48
+M02922,small_business,2025-01-17,False,Cashfree,,54.76
+M01084,enterprise,2025-01-17,False,No Response,,1160.81
+M01529,startup,2025-01-17,False,None,,79.92
+M00198,startup,2025-01-17,False,No Response,M01318,63.08
+M01220,small_business,2025-01-17,False,No Response,,54.07
+M00047,small_business,2025-01-17,False,No Response,,43.95
+M01803,small_business,2025-01-17,False,None,,49.76
+M01682,mid_market,2025-01-18,False,None,,233.11
+M01089,enterprise,2025-01-18,False,No Response,,851.4
+M00723,small_business,2025-01-18,False,PayU,,53.57
+M02905,startup,2025-01-18,False,No Response,,70.36
+M01026,small_business,2025-01-18,False,Cashfree,,52.51
+M02839,small_business,2025-01-19,False,No Response,,50.79
+M02586,small_business,2025-01-19,False,Cashfree,,54.32
+M01074,small_business,2025-01-19,False,None,,44.64
+M00171,freelancer,2025-01-19,False,Cashfree,,43.28
+M02123,startup,2025-01-19,False,PayU,,57.77
+M01911,small_business,2025-01-19,False,PayU,M01940,72.51
+M01659,freelancer,2025-01-20,False,No Response,,48.91
+M02156,startup,2025-01-20,False,No Response,,75.76
+M01511,mid_market,2025-01-20,False,No Response,,223.13
+M01762,small_business,2025-01-20,False,None,,56.24
+M01206,enterprise,2025-01-20,False,None,,1042.36
+M00181,small_business,2025-01-20,False,No Response,,71.22
+M00917,small_business,2025-01-21,False,None,,53.47
+M01609,startup,2025-01-21,False,Cashfree,M02704,77.25
+M00406,small_business,2025-01-21,False,None,,65.0
+M01933,small_business,2025-01-21,False,None,,56.92
+M02529,small_business,2025-01-21,False,None,M02650,72.39
+M00303,startup,2025-01-21,False,None,,67.35
+M00519,small_business,2025-01-21,False,None,,73.33
+M01582,startup,2025-01-21,False,No Response,,39.71
+M00493,small_business,2025-01-21,False,No Response,,42.19
+M00616,freelancer,2025-01-22,False,PayU,M02704,44.14
+M00791,startup,2025-01-22,False,PayU,,85.63
+M02898,mid_market,2025-01-22,False,No Response,,209.2
+M01106,freelancer,2025-01-22,False,None,,49.78
+M00590,startup,2025-01-22,False,None,,67.36
+M02110,small_business,2025-01-23,False,None,,51.8
+M01484,freelancer,2025-01-23,False,None,,50.54
+M00531,startup,2025-01-24,False,No Response,,70.93
+M00583,startup,2025-01-24,False,No Response,,51.32
+M00967,enterprise,2025-01-24,False,None,,860.35
+M01144,startup,2025-01-24,False,None,,75.81
+M02091,small_business,2025-01-25,False,Cashfree,,45.93
+M00340,startup,2025-01-25,False,None,,68.79
+M01028,small_business,2025-01-25,False,PayU,,55.18
+M00510,freelancer,2025-01-25,False,No Response,,50.78
+M00796,small_business,2025-01-25,False,No Response,,69.99
+M02850,freelancer,2025-01-25,False,No Response,,51.54
+M02516,freelancer,2025-01-26,False,None,,44.72
+M00703,freelancer,2025-01-26,False,No Response,,46.31
+M00937,small_business,2025-01-26,False,None,,56.47
+M02811,small_business,2025-01-26,False,PayU,,54.85
+M02713,small_business,2025-01-26,False,No Response,,70.96
+M00243,startup,2025-01-27,False,No Response,,74.52
+M01488,freelancer,2025-01-28,False,None,M00230,41.83
+M00456,freelancer,2025-01-28,False,None,M02713,50.01
+M00858,small_business,2025-01-29,False,None,,44.16
+M01930,startup,2025-01-29,False,No Response,,59.98
+M01123,small_business,2025-01-29,False,No Response,M00787,66.87
+M01216,freelancer,2025-01-29,False,No Response,,44.33
+M01370,small_business,2025-01-30,False,Cashfree,,52.67
+M02411,freelancer,2025-01-30,False,No Response,,48.52
+M00869,small_business,2025-01-30,False,Cashfree,,80.44
+M00377,freelancer,2025-01-30,False,No Response,,53.71
+M01894,mid_market,2025-01-31,False,Cashfree,,197.42
+M02929,small_business,2025-01-31,False,PayU,,42.84
+M02965,small_business,2025-01-31,False,No Response,,44.17
+M01669,small_business,2025-01-31,False,Cashfree,,65.56
+M02266,startup,2025-01-31,False,None,M02286,60.46
+M00231,enterprise,2025-01-31,False,No Response,,850.01
+M01470,freelancer,2025-02-01,False,No Response,,39.36
+M00520,freelancer,2025-02-01,False,None,,41.77
+M01598,startup,2025-02-01,False,None,M01609,82.85
+M02894,small_business,2025-02-01,False,None,,57.99
+M01611,mid_market,2025-02-02,False,PayU,,244.61
+M00873,mid_market,2025-02-02,False,PayU,M02091,269.82
+M00208,small_business,2025-02-03,False,Cashfree,,58.23
+M01221,mid_market,2025-02-03,False,None,,240.04
+M02267,freelancer,2025-02-03,False,No Response,,47.89
+M01152,small_business,2025-02-04,False,None,,65.26
+M01850,small_business,2025-02-04,False,None,,59.65
+M00441,mid_market,2025-02-04,False,None,,246.34
+M00896,small_business,2025-02-04,False,None,M00541,56.79
+M00400,small_business,2025-02-05,False,Cashfree,,56.89
+M02217,small_business,2025-02-05,False,None,,56.84
+M00644,freelancer,2025-02-05,False,No Response,,45.85
+M02124,small_business,2025-02-05,False,No Response,,45.59
+M02172,freelancer,2025-02-05,False,No Response,,42.16
+M00320,mid_market,2025-02-05,False,Cashfree,,289.22
+M00978,enterprise,2025-02-05,False,None,,788.72
+M00225,startup,2025-02-06,False,None,M00869,64.57
+M02154,freelancer,2025-02-06,False,None,,50.72
+M00048,mid_market,2025-02-06,False,No Response,,240.88
+M01705,small_business,2025-02-06,False,None,,56.28
+M01231,mid_market,2025-02-06,False,No Response,,282.58
+M02880,startup,2025-02-06,False,Cashfree,,67.09
+M00038,enterprise,2025-02-06,False,No Response,,916.06
+M01474,startup,2025-02-06,False,No Response,,43.68
+M01524,freelancer,2025-02-07,False,No Response,,36.78
+M00722,startup,2025-02-07,False,No Response,M00493,55.25
+M00151,mid_market,2025-02-07,False,No Response,,286.38
+M02106,small_business,2025-02-07,False,Cashfree,,69.25
+M02872,startup,2025-02-07,False,No Response,M02850,68.45
+M02293,freelancer,2025-02-08,False,None,M01089,57.93
+M02038,small_business,2025-02-08,False,None,M00723,77.38
+M02039,freelancer,2025-02-08,False,None,M01175,43.63
+M01924,mid_market,2025-02-08,False,None,,280.29
+M01988,small_business,2025-02-08,False,No Response,,57.06
+M00439,startup,2025-02-08,False,No Response,,79.02
+M00084,mid_market,2025-02-08,False,Cashfree,,260.1
+M02483,startup,2025-02-08,False,No Response,,67.53
+M00582,small_business,2025-02-09,False,Cashfree,,66.39
+M01834,small_business,2025-02-09,False,None,,58.25
+M00227,mid_market,2025-02-09,False,No Response,,188.52
+M01180,freelancer,2025-02-09,False,No Response,,53.68
+M00579,mid_market,2025-02-09,False,None,,274.82
+M01918,small_business,2025-02-09,False,No Response,M02154,58.83
+M00721,small_business,2025-02-09,False,None,,59.56
+M02339,freelancer,2025-02-09,False,None,,41.68
+M00187,small_business,2025-02-10,False,None,,78.05
+M02166,freelancer,2025-02-10,False,PayU,,58.0
+M00013,enterprise,2025-02-10,False,None,,646.78
+M01783,small_business,2025-02-10,False,PayU,,48.0
+M01079,startup,2025-02-11,False,No Response,M02713,66.64
+M02798,small_business,2025-02-11,False,None,,62.03
+M00969,mid_market,2025-02-11,False,PayU,,210.39
+M01246,freelancer,2025-02-11,False,None,,51.56
+M01071,small_business,2025-02-12,False,None,,38.52
+M02250,freelancer,2025-02-12,False,No Response,,36.74
+M01372,small_business,2025-02-12,False,No Response,,66.66
+M02698,small_business,2025-02-13,False,No Response,M00975,64.09
+M00837,mid_market,2025-02-13,False,No Response,,241.91
+M01730,small_business,2025-02-13,False,None,,66.51
+M01064,small_business,2025-02-14,False,None,M00579,45.24
+M00897,startup,2025-02-14,False,None,,53.96
+M01677,small_business,2025-02-14,False,No Response,,77.0
+M01299,small_business,2025-02-14,False,None,,66.36
+M01681,small_business,2025-02-14,False,No Response,,69.38
+M02915,small_business,2025-02-15,False,No Response,,62.25
+M01186,small_business,2025-02-15,False,No Response,,34.51
+M00855,small_business,2025-02-15,False,No Response,,55.37
+M02718,freelancer,2025-02-15,False,PayU,,49.08
+M02787,freelancer,2025-02-16,False,None,,45.33
+M02077,small_business,2025-02-16,False,No Response,,63.67
+M02129,startup,2025-02-16,False,None,M02516,64.84
+M02122,small_business,2025-02-16,False,None,,56.08
+M02804,startup,2025-02-16,False,PayU,,82.86
+M00421,small_business,2025-02-16,False,None,,60.44
+M02543,freelancer,2025-02-17,False,None,M00644,42.9
+M02883,startup,2025-02-17,False,Cashfree,,70.76
+M01782,startup,2025-02-17,False,No Response,,67.55
+M01987,small_business,2025-02-17,False,No Response,,54.14
+M02737,startup,2025-02-17,False,None,,74.09
+M00504,small_business,2025-02-17,False,No Response,,65.81
+M00365,startup,2025-02-18,False,None,M01011,67.78
+M00397,small_business,2025-02-18,False,None,,61.41
+M02397,small_business,2025-02-18,False,Cashfree,,51.11
+M02825,freelancer,2025-02-19,False,None,,44.69
+M00269,startup,2025-02-19,False,No Response,,53.6
+M02334,freelancer,2025-02-19,False,Cashfree,M02105,45.95
+M01968,startup,2025-02-20,False,No Response,,74.66
+M01191,small_business,2025-02-20,False,No Response,,57.35
+M02565,small_business,2025-02-20,False,No Response,,76.03
+M00521,small_business,2025-02-21,False,No Response,,37.29
+M02884,small_business,2025-02-21,False,No Response,,80.83
+M00082,enterprise,2025-02-21,False,No Response,,1032.84
+M02319,freelancer,2025-02-21,False,None,,54.97
+M00853,enterprise,2025-02-21,False,No Response,,1088.95
+M00727,freelancer,2025-02-22,False,None,,40.9
+M00738,small_business,2025-02-22,False,Cashfree,,49.86
+M00097,freelancer,2025-02-23,False,No Response,,44.25
+M00387,freelancer,2025-02-24,False,No Response,,44.87
+M02311,small_business,2025-02-24,False,No Response,,61.68
+M02103,startup,2025-02-24,False,No Response,,69.38
+M02187,small_business,2025-02-24,False,None,,45.13
+M00998,small_business,2025-02-24,False,No Response,,65.24
+M01497,small_business,2025-02-24,False,No Response,,50.3
+M01462,mid_market,2025-02-25,False,No Response,,259.57
+M01859,small_business,2025-02-25,False,None,,60.59
+M01551,freelancer,2025-02-25,False,No Response,,42.67
+M01907,freelancer,2025-02-26,False,No Response,,40.15
+M01982,small_business,2025-02-26,False,Cashfree,,58.69
+M02865,freelancer,2025-02-26,False,Cashfree,,44.32
+M01173,small_business,2025-02-27,False,Cashfree,,61.5
+M02433,small_business,2025-02-27,False,None,,79.41
+M02556,small_business,2025-02-27,False,None,,70.73
+M01275,small_business,2025-02-27,False,No Response,,60.08
+M02378,small_business,2025-02-27,False,No Response,,68.89
+M00051,small_business,2025-02-27,False,No Response,,49.67
+M01995,small_business,2025-02-28,False,No Response,,59.2
+M01755,mid_market,2025-02-28,False,No Response,,272.22
+M01953,small_business,2025-02-28,False,PayU,,57.77
+M00201,mid_market,2025-02-28,False,No Response,M00231,266.11
+M01485,small_business,2025-02-28,False,No Response,M01933,46.89
+M01490,freelancer,2025-02-28,False,Cashfree,,49.71
+M02138,enterprise,2025-02-28,False,None,,1134.93
+M00464,startup,2025-02-28,False,None,,78.96
+M00183,freelancer,2025-02-28,False,No Response,,42.73
+M00673,freelancer,2025-02-28,False,None,,46.02
+M00591,small_business,2025-02-28,False,None,M02293,61.2
+M00357,small_business,2025-03-01,False,Cashfree,,62.93
+M02802,freelancer,2025-03-02,False,Cashfree,M01730,46.52
+M00680,small_business,2025-03-02,False,None,,81.78
+M00692,startup,2025-03-02,False,None,,63.67
+M01312,small_business,2025-03-02,False,None,,56.33
+M00638,small_business,2025-03-02,False,None,,59.59
+M02946,mid_market,2025-03-03,False,None,,298.6
+M00668,startup,2025-03-03,False,None,,69.02
+M02947,small_business,2025-03-03,False,No Response,,61.56
+M02387,startup,2025-03-03,False,No Response,,73.55
+M01969,small_business,2025-03-04,False,PayU,,69.96
+M02372,small_business,2025-03-04,False,Cashfree,M01100,78.04
+M02447,mid_market,2025-03-04,False,None,,272.04
+M00628,freelancer,2025-03-04,False,None,,48.46
+M02955,mid_market,2025-03-05,False,No Response,,222.3
+M02290,small_business,2025-03-05,False,None,,68.64
+M02595,startup,2025-03-05,False,No Response,,61.87
+M02860,startup,2025-03-05,False,No Response,,79.45
+M02714,freelancer,2025-03-05,False,None,,51.98
+M02157,freelancer,2025-03-05,False,None,,37.77
+M01577,freelancer,2025-03-05,False,Cashfree,,60.47
+M00450,freelancer,2025-03-05,False,No Response,M01834,40.62
+M02226,mid_market,2025-03-06,False,No Response,,300.19
+M00539,small_business,2025-03-06,False,No Response,,52.09
+M02456,enterprise,2025-03-06,False,None,,870.29
+M01042,freelancer,2025-03-06,False,None,M01186,52.11
+M02823,small_business,2025-03-06,False,No Response,,58.26
+M02769,freelancer,2025-03-07,False,None,,47.23
+M01927,freelancer,2025-03-07,False,No Response,,38.94
+M00270,startup,2025-03-07,False,No Response,M01938,91.02
+M02710,small_business,2025-03-07,False,No Response,,60.06
+M02203,mid_market,2025-03-08,False,No Response,,268.37
+M02619,freelancer,2025-03-08,False,No Response,,45.67
+M02023,freelancer,2025-03-08,False,No Response,,60.88
+M00129,small_business,2025-03-08,False,No Response,,83.16
+M01487,startup,2025-03-08,False,None,,72.55
+M02465,enterprise,2025-03-08,False,No Response,,895.06
+M01282,mid_market,2025-03-08,False,No Response,,301.09
+M00877,freelancer,2025-03-09,False,None,,45.18
+M01792,startup,2025-03-09,False,Cashfree,,66.24
+M00892,startup,2025-03-09,False,None,,85.23
+M01168,freelancer,2025-03-10,False,No Response,M00230,50.1
+M00065,enterprise,2025-03-10,False,No Response,,694.89
+M01240,freelancer,2025-03-10,False,None,,44.92
+M01203,small_business,2025-03-10,False,None,,61.14
+M01162,small_business,2025-03-10,False,No Response,,61.46
+M02199,freelancer,2025-03-10,False,No Response,,46.36
+M02253,small_business,2025-03-10,False,Cashfree,,61.67
+M01127,startup,2025-03-10,False,No Response,,85.54
+M02489,freelancer,2025-03-10,False,PayU,,33.84
+M02161,freelancer,2025-03-11,False,None,,45.84
+M01867,freelancer,2025-03-11,False,No Response,,37.13
+M01407,freelancer,2025-03-12,False,No Response,,34.31
+M01336,freelancer,2025-03-12,False,None,,38.6
+M01674,enterprise,2025-03-12,False,PayU,,1078.85
+M00251,small_business,2025-03-13,False,None,,57.51
+M01667,startup,2025-03-13,False,None,,81.12
+M01187,freelancer,2025-03-13,False,No Response,,49.65
+M00246,mid_market,2025-03-13,False,None,,304.14
+M02577,enterprise,2025-03-13,False,None,,904.62
+M00259,mid_market,2025-03-14,False,Cashfree,,317.95
+M02970,small_business,2025-03-14,False,No Response,M01798,57.42
+M01756,freelancer,2025-03-14,False,None,,44.21
+M01139,freelancer,2025-03-14,False,None,M01360,33.99
+M02325,startup,2025-03-14,False,None,,78.47
+M02416,enterprise,2025-03-14,False,None,,761.66
+M02158,startup,2025-03-14,False,Cashfree,M01907,55.27
+M02582,startup,2025-03-14,False,No Response,,57.02
+M02146,freelancer,2025-03-15,False,None,,37.42
+M02332,mid_market,2025-03-15,False,PayU,,299.66
+M01238,startup,2025-03-16,False,Cashfree,,75.4
+M00647,startup,2025-03-17,False,No Response,,65.91
+M00814,freelancer,2025-03-18,False,No Response,,45.47
+M00294,mid_market,2025-03-18,False,None,,262.33
+M01797,startup,2025-03-18,False,No Response,,82.35
+M02405,small_business,2025-03-18,False,No Response,,66.78
+M01098,freelancer,2025-03-19,False,No Response,,49.09
+M02990,mid_market,2025-03-19,False,No Response,,259.09
+M02976,mid_market,2025-03-19,False,None,,197.64
+M01908,freelancer,2025-03-19,False,No Response,,40.18
+M02873,small_business,2025-03-19,False,None,,68.99
+M01543,freelancer,2025-03-19,False,No Response,,42.0
+M02125,mid_market,2025-03-19,False,None,,280.36
+M00771,freelancer,2025-03-19,False,No Response,,36.29
+M00317,freelancer,2025-03-19,False,No Response,,49.5
+M02425,freelancer,2025-03-20,False,No Response,,39.61
+M00611,enterprise,2025-03-20,False,PayU,,990.65
+M00962,startup,2025-03-20,False,No Response,,66.51
+M02292,small_business,2025-03-20,False,No Response,,64.25
+M00240,freelancer,2025-03-20,False,No Response,,54.33
+M01589,startup,2025-03-20,False,None,M02456,70.29
+M01814,mid_market,2025-03-21,False,None,M00365,186.8
+M01369,small_business,2025-03-22,False,No Response,,43.45
+M02097,startup,2025-03-22,False,None,,76.18
+M00470,startup,2025-03-23,False,Cashfree,M01677,76.05
+M02374,mid_market,2025-03-23,False,PayU,,237.56
+M02524,small_business,2025-03-23,False,Cashfree,,67.72
+M01340,small_business,2025-03-23,False,No Response,,63.76
+M00993,freelancer,2025-03-23,False,None,,45.0
+M02614,freelancer,2025-03-23,False,None,,51.25
+M01160,freelancer,2025-03-23,False,None,M02591,48.88
+M02719,small_business,2025-03-23,False,No Response,,62.59
+M00934,freelancer,2025-03-24,False,No Response,,40.97
+M01302,small_business,2025-03-24,False,No Response,,51.04
+M01679,startup,2025-03-24,False,No Response,,77.16
+M02034,startup,2025-03-24,False,None,,58.64
+M02993,startup,2025-03-24,False,None,M02710,61.94
+M00107,startup,2025-03-24,False,None,,58.79
+M02939,freelancer,2025-03-24,False,None,,52.22
+M02201,mid_market,2025-03-24,False,No Response,,279.22
+M00443,freelancer,2025-03-24,False,No Response,,48.65
+M00275,small_business,2025-03-25,False,No Response,,56.74
+M01395,mid_market,2025-03-25,False,Cashfree,,274.35
+M00261,small_business,2025-03-25,False,No Response,,72.16
+M01281,startup,2025-03-26,False,No Response,,80.95
+M00903,freelancer,2025-03-26,False,None,,43.35
+M02041,small_business,2025-03-26,False,No Response,,67.38
+M02052,startup,2025-03-26,False,None,,72.65
+M01017,freelancer,2025-03-26,False,No Response,M00975,45.52
+M02555,small_business,2025-03-26,False,No Response,,67.2
+M01549,small_business,2025-03-27,False,PayU,,62.1
+M02612,startup,2025-03-27,False,None,,68.49
+M00413,small_business,2025-03-27,False,None,,57.28
+M00847,startup,2025-03-27,False,None,,85.17
+M01283,freelancer,2025-03-27,False,Cashfree,,55.18
+M00174,freelancer,2025-03-28,False,No Response,,48.56
+M01480,freelancer,2025-03-28,False,No Response,,39.31
+M02007,freelancer,2025-03-28,False,No Response,,40.6
+M01557,startup,2025-03-28,False,None,,59.46
+M01233,mid_market,2025-03-28,False,PayU,,315.46
+M01806,startup,2025-03-28,False,None,,77.95
+M00906,small_business,2025-03-29,False,No Response,,48.85
+M02419,small_business,2025-03-29,False,No Response,,77.16
+M02820,startup,2025-03-29,False,None,,86.85
+M01329,freelancer,2025-03-29,False,No Response,,35.93
+M00719,small_business,2025-03-30,False,No Response,,70.17
+M00221,small_business,2025-03-30,False,No Response,,52.44
+M01794,startup,2025-03-30,False,No Response,,58.0
+M02794,freelancer,2025-03-30,False,None,,46.42
+M00983,mid_market,2025-03-31,False,No Response,,233.38
+M01133,mid_market,2025-03-31,False,None,,294.0
+M02391,small_business,2025-03-31,False,None,M01551,59.69
+M02788,startup,2025-03-31,False,None,,60.25
+M02799,small_business,2025-03-31,False,Cashfree,,66.87
+M00761,small_business,2025-04-01,False,No Response,,62.38
+M01124,enterprise,2025-04-01,False,Cashfree,M01098,969.03
+M00570,small_business,2025-04-01,False,None,,65.44
+M02800,enterprise,2025-04-01,False,No Response,,1024.53
+M01194,startup,2025-04-01,False,Cashfree,,77.68
+M01883,freelancer,2025-04-01,False,No Response,,43.23
+M02499,mid_market,2025-04-01,False,No Response,,211.79
+M02484,small_business,2025-04-02,False,No Response,,56.41
+M01118,freelancer,2025-04-02,False,No Response,,47.02
+M00177,small_business,2025-04-02,False,None,,57.84
+M02805,startup,2025-04-02,False,None,,66.95
+M00952,startup,2025-04-03,False,None,,68.88
+M00656,small_business,2025-04-03,False,None,,65.83
+M00118,mid_market,2025-04-03,False,No Response,,210.28
+M01935,freelancer,2025-04-03,False,No Response,,58.37
+M00677,freelancer,2025-04-04,False,No Response,,51.36
+M01991,small_business,2025-04-04,False,No Response,,47.25
+M01325,small_business,2025-04-04,False,None,,62.72
+M00650,small_business,2025-04-04,False,None,,63.7
+M00375,startup,2025-04-05,False,None,,65.55
+M00708,enterprise,2025-04-05,False,No Response,,1010.75
+M01523,freelancer,2025-04-05,False,No Response,M00181,52.78
+M00816,small_business,2025-04-05,False,None,,53.68
+M00209,mid_market,2025-04-06,False,No Response,,230.6
+M00595,startup,2025-04-06,False,Cashfree,,67.12
+M02020,startup,2025-04-07,False,None,,58.84
+M00981,small_business,2025-04-07,False,No Response,,70.64
+M01729,small_business,2025-04-08,False,None,,61.35
+M00193,freelancer,2025-04-08,False,None,,33.16
+M02927,small_business,2025-04-08,False,No Response,,54.31
+M02071,startup,2025-04-08,False,No Response,,103.69
+M02689,startup,2025-04-08,False,No Response,,68.85
+M01125,startup,2025-04-09,False,None,,78.77
+M00049,small_business,2025-04-09,False,No Response,,58.04
+M00083,small_business,2025-04-09,False,No Response,,47.03
+M00900,freelancer,2025-04-09,False,PayU,M00180,45.26
+M01047,small_business,2025-04-09,False,PayU,,61.5
+M00842,small_business,2025-04-09,False,No Response,,62.47
+M02107,freelancer,2025-04-09,False,No Response,M02425,45.87
+M01007,small_business,2025-04-10,False,None,,63.62
+M00002,freelancer,2025-04-10,False,PayU,,59.46
+M01967,freelancer,2025-04-10,False,Cashfree,,43.04
+M01080,freelancer,2025-04-10,False,No Response,,45.17
+M02452,small_business,2025-04-10,False,None,M00761,63.37
+M01871,freelancer,2025-04-10,False,No Response,,38.49
+M01862,startup,2025-04-11,False,None,M02076,51.75
+M00805,freelancer,2025-04-11,False,Cashfree,M00738,49.57
+M01227,freelancer,2025-04-11,False,None,M00456,42.6
+M01049,freelancer,2025-04-11,False,No Response,,49.02
+M00253,startup,2025-04-12,False,No Response,,79.87
+M00295,freelancer,2025-04-12,False,None,,52.07
+M01741,small_business,2025-04-12,False,None,M02650,60.29
+M00846,mid_market,2025-04-12,False,Cashfree,,280.74
+M02298,small_business,2025-04-12,False,No Response,,65.16
+M01973,startup,2025-04-13,False,Cashfree,,55.92
+M02764,freelancer,2025-04-13,False,None,,39.51
+M02879,startup,2025-04-13,False,No Response,,62.85
+M02313,freelancer,2025-04-13,False,None,,50.62
+M01872,small_business,2025-04-14,False,No Response,M00727,45.32
+M01362,freelancer,2025-04-14,False,None,,51.18
+M01045,small_business,2025-04-14,False,No Response,,71.8
+M01789,freelancer,2025-04-14,False,None,,42.69
+M01769,freelancer,2025-04-14,False,No Response,,45.65
+M00379,startup,2025-04-14,False,None,,73.56
+M00196,small_business,2025-04-14,False,None,,48.04
+M00512,startup,2025-04-14,False,None,,77.44
+M00472,mid_market,2025-04-15,False,No Response,,225.62
+M01392,startup,2025-04-16,False,Cashfree,,61.65
+M00821,startup,2025-04-16,False,No Response,,65.24
+M01234,freelancer,2025-04-17,False,Cashfree,,51.22
+M00001,small_business,2025-04-17,False,No Response,,49.22
+M02635,startup,2025-04-17,False,Cashfree,,61.87
+M01435,freelancer,2025-04-17,False,None,,38.76
+M02324,small_business,2025-04-17,False,Cashfree,M02990,49.64
+M00122,startup,2025-04-17,False,No Response,M00541,60.55
+M02239,startup,2025-04-18,False,None,,71.76
+M00994,small_business,2025-04-18,False,Cashfree,,58.42
+M02065,small_business,2025-04-18,False,Cashfree,,56.69
+M00434,small_business,2025-04-18,False,None,,78.13
+M01154,small_business,2025-04-19,False,None,,60.3
+M00641,freelancer,2025-04-19,False,No Response,,54.18
+M00578,small_business,2025-04-19,False,None,,75.2
+M00426,small_business,2025-04-19,False,No Response,,55.12
+M00580,mid_market,2025-04-19,False,No Response,,270.21
+M02224,small_business,2025-04-19,False,None,,56.02
+M00940,startup,2025-04-19,False,No Response,,77.27
+M01514,freelancer,2025-04-20,False,No Response,M02267,58.24
+M00713,freelancer,2025-04-20,False,No Response,,41.97
+M01449,mid_market,2025-04-20,False,None,,268.67
+M01365,startup,2025-04-20,False,No Response,,83.39
+M01356,mid_market,2025-04-21,False,No Response,,274.96
+M02744,small_business,2025-04-21,False,None,,64.61
+M02602,startup,2025-04-21,False,No Response,,54.28
+M00116,freelancer,2025-04-21,False,PayU,,53.14
+M01508,startup,2025-04-22,False,Cashfree,,79.94
+M00717,freelancer,2025-04-22,False,None,,43.92
+M01824,startup,2025-04-22,False,None,,69.46
+M02268,freelancer,2025-04-22,False,No Response,,41.19
+M02948,small_business,2025-04-22,False,Cashfree,,73.45
+M01842,small_business,2025-04-22,False,None,,60.9
+M01644,small_business,2025-04-22,False,No Response,,57.17
+M02877,enterprise,2025-04-22,False,None,,1016.0
+M02668,startup,2025-04-22,False,No Response,,79.47
+M02776,freelancer,2025-04-22,False,None,,37.02
+M02745,mid_market,2025-04-23,False,No Response,,266.08
+M00471,small_business,2025-04-23,False,Cashfree,,57.98
+M02307,freelancer,2025-04-23,False,None,,45.44
+M02229,startup,2025-04-23,False,None,M00048,72.22
+M02265,mid_market,2025-04-23,False,No Response,,262.9
+M00887,startup,2025-04-23,False,No Response,,64.88
+M01961,startup,2025-04-24,False,No Response,,84.9
+M00172,small_business,2025-04-24,False,None,,73.54
+M01853,small_business,2025-04-25,False,No Response,,52.01
+M02545,startup,2025-04-25,False,None,,70.35
+M02297,freelancer,2025-04-26,False,None,M01329,38.95
+M01905,startup,2025-04-26,False,None,,76.42
+M02910,small_business,2025-04-26,False,None,M01938,46.68
+M00758,small_business,2025-04-26,False,PayU,,60.69
+M00024,freelancer,2025-04-26,False,None,,42.79
+M00575,mid_market,2025-04-26,False,Cashfree,,268.27
+M00301,mid_market,2025-04-27,False,No Response,,188.85
+M01185,freelancer,2025-04-27,False,No Response,,31.38
+M00572,small_business,2025-04-27,False,Cashfree,,46.83
+M01869,freelancer,2025-04-27,False,No Response,,37.98
+M00999,enterprise,2025-04-28,False,No Response,,1005.95
+M01237,freelancer,2025-04-28,False,None,,38.43
+M00311,enterprise,2025-04-28,False,None,M02091,1078.91
+M00395,startup,2025-04-28,False,None,,50.09
+M00701,startup,2025-04-28,False,No Response,,72.55
+M02574,freelancer,2025-04-28,False,No Response,,53.83
+M01921,small_business,2025-04-28,False,Cashfree,,70.7
+M02327,freelancer,2025-04-28,False,Cashfree,,33.46
+M01773,mid_market,2025-04-29,False,None,,217.71
+M02641,small_business,2025-04-29,False,None,M02199,69.81
+M02971,small_business,2025-04-29,False,None,,74.66
+M00281,small_business,2025-04-30,False,No Response,,69.27
+M02981,mid_market,2025-04-30,False,No Response,,201.83
+M01893,freelancer,2025-04-30,False,No Response,,40.35
+M01925,freelancer,2025-05-01,False,No Response,,34.38
+M01207,freelancer,2025-05-01,False,No Response,,36.97
+M02373,mid_market,2025-05-01,False,No Response,M00024,272.85
+M01999,freelancer,2025-05-01,False,No Response,,44.85
+M01003,small_business,2025-05-01,False,None,,52.04
+M00527,freelancer,2025-05-01,False,None,,49.92
+M01922,startup,2025-05-02,False,None,,77.01
+M00371,freelancer,2025-05-02,False,No Response,M02586,43.87
+M01638,freelancer,2025-05-02,False,None,,41.89
+M02196,freelancer,2025-05-02,False,None,,33.16
+M02428,startup,2025-05-03,False,No Response,,61.5
+M02876,small_business,2025-05-03,False,No Response,,67.18
+M01437,startup,2025-05-03,False,No Response,,73.96
+M02544,small_business,2025-05-03,False,None,,64.38
+M00393,startup,2025-05-04,False,None,,89.79
+M01311,mid_market,2025-05-04,False,No Response,,288.77
+M02560,small_business,2025-05-04,False,None,,50.64
+M02539,startup,2025-05-05,False,No Response,,49.02
+M02849,small_business,2025-05-05,False,No Response,,60.54
+M00147,startup,2025-05-05,False,None,,70.19
+M01143,freelancer,2025-05-05,False,None,,52.21
+M01503,small_business,2025-05-05,False,No Response,,71.27
+M00318,startup,2025-05-05,False,No Response,,53.73
+M01840,small_business,2025-05-06,False,None,M02052,71.42
+M00936,freelancer,2025-05-06,False,None,,43.38
+M02870,small_business,2025-05-06,False,PayU,,58.22
+M02469,mid_market,2025-05-06,False,No Response,M02372,235.22
+M02791,startup,2025-05-06,False,None,,66.91
+M00524,mid_market,2025-05-07,False,Cashfree,,237.84
+M01261,small_business,2025-05-07,False,No Response,,73.76
+M00631,small_business,2025-05-07,False,No Response,,60.68
+M00035,freelancer,2025-05-08,False,None,,48.25
+M01784,freelancer,2025-05-08,False,Cashfree,,42.87
+M00341,freelancer,2025-05-08,False,None,M02397,45.44
+M01868,mid_market,2025-05-08,False,None,,193.34
+M00063,startup,2025-05-09,False,None,,65.01
+M02442,small_business,2025-05-09,False,No Response,,63.95
+M02169,small_business,2025-05-09,False,No Response,,84.36
+M02629,small_business,2025-05-09,False,None,,55.41
+M00155,freelancer,2025-05-10,False,Cashfree,M00504,53.98
+M00986,freelancer,2025-05-10,False,None,,41.88
+M02634,freelancer,2025-05-10,False,None,,37.75
+M01371,startup,2025-05-10,False,PayU,,74.53
+M01346,small_business,2025-05-10,False,None,,71.02
+M01205,small_business,2025-05-10,False,No Response,M00771,44.88
+M01951,startup,2025-05-10,False,None,,62.34
+M00006,small_business,2025-05-11,False,No Response,,53.09
+M01606,mid_market,2025-05-11,False,None,M01227,332.66
+M00431,small_business,2025-05-11,False,No Response,,45.38
+M02046,freelancer,2025-05-11,False,None,,32.04
+M01632,freelancer,2025-05-12,False,PayU,,53.38
+M01800,small_business,2025-05-12,False,None,,68.2
+M01895,startup,2025-05-12,False,None,,46.42
+M02176,freelancer,2025-05-12,False,Cashfree,,50.94
+M00958,freelancer,2025-05-12,False,None,,49.26
+M02401,startup,2025-05-13,False,No Response,,75.3
+M01714,freelancer,2025-05-13,False,None,,51.36
+M02056,small_business,2025-05-13,False,None,,55.5
+M01094,small_business,2025-05-13,False,No Response,,49.01
+M02642,freelancer,2025-05-13,False,No Response,,42.57
+M01636,freelancer,2025-05-14,False,No Response,,48.8
+M02060,freelancer,2025-05-14,False,No Response,,39.55
+M01917,freelancer,2025-05-14,False,None,,40.19
+M02923,small_business,2025-05-14,False,Cashfree,M02905,62.04
+M02592,small_business,2025-05-14,False,None,,55.62
+M02168,enterprise,2025-05-14,False,No Response,,671.82
+M02261,freelancer,2025-05-15,False,No Response,,42.75
+M02435,startup,2025-05-15,False,PayU,,79.79
+M02889,startup,2025-05-15,False,No Response,,90.93
+M02468,freelancer,2025-05-16,False,No Response,,45.04
+M02581,freelancer,2025-05-16,False,None,M00591,47.21
+M02263,freelancer,2025-05-16,False,No Response,M02974,54.5
+M01825,small_business,2025-05-16,False,No Response,M01756,54.63
+M00154,small_business,2025-05-16,False,PayU,,40.23
+M00654,enterprise,2025-05-17,False,None,,805.7
+M02671,freelancer,2025-05-17,False,None,,46.12
+M02867,mid_market,2025-05-17,False,None,M02719,220.55
+M01838,freelancer,2025-05-17,False,No Response,,42.14
+M02342,startup,2025-05-17,False,Cashfree,,52.45
+M02822,freelancer,2025-05-17,False,PayU,,51.79
+M01870,startup,2025-05-17,False,No Response,,83.65
+M00568,startup,2025-05-17,False,No Response,,57.37
+M02358,freelancer,2025-05-18,False,None,,42.15
+M01499,small_business,2025-05-18,False,PayU,,58.03
+M02962,startup,2025-05-18,False,None,,92.09
+M00623,freelancer,2025-05-18,False,None,,42.4
+M02694,freelancer,2025-05-18,False,PayU,M02056,47.7
+M02414,small_business,2025-05-18,False,No Response,,53.13
+M02528,freelancer,2025-05-18,False,No Response,,42.85
+M00691,small_business,2025-05-18,False,None,,61.74
+M02911,small_business,2025-05-19,False,No Response,,49.93
+M01457,startup,2025-05-19,False,None,,66.26
+M00693,freelancer,2025-05-19,False,No Response,,47.48
+M01585,startup,2025-05-19,False,None,,78.31
+M01236,enterprise,2025-05-19,False,No Response,,1217.67
+M02149,mid_market,2025-05-19,False,PayU,,156.95
+M01188,small_business,2025-05-20,False,No Response,,55.33
+M01559,startup,2025-05-21,False,No Response,,55.17
+M01410,small_business,2025-05-21,False,No Response,M00209,52.35
+M02068,freelancer,2025-05-21,False,Cashfree,,32.67
+M01479,freelancer,2025-05-21,False,No Response,,44.04
+M00138,small_business,2025-05-22,False,None,,52.67
+M01496,small_business,2025-05-22,False,No Response,,44.8
+M01942,startup,2025-05-22,False,None,,76.96
+M02631,startup,2025-05-22,False,None,,66.21
+M02527,small_business,2025-05-22,False,No Response,,57.31
+M02115,mid_market,2025-05-22,False,None,,228.15
+M02185,small_business,2025-05-22,False,None,,59.9
+M02900,mid_market,2025-05-23,False,None,M00450,160.43
+M02781,small_business,2025-05-23,False,None,,63.4
+M02854,freelancer,2025-05-23,False,No Response,,33.06
+M01279,freelancer,2025-05-23,False,None,,53.69
+M02462,small_business,2025-05-23,False,No Response,,68.78
+M02988,startup,2025-05-23,False,None,M00717,52.62
+M01710,small_business,2025-05-23,False,None,,69.48
+M00306,startup,2025-05-24,False,Cashfree,,58.41
+M01692,freelancer,2025-05-24,False,None,,47.58
+M00705,small_business,2025-05-24,False,No Response,,60.38
+M02994,enterprise,2025-05-24,False,PayU,,803.34
+M00378,freelancer,2025-05-24,False,No Response,,49.54
+M02572,small_business,2025-05-25,False,None,M01803,55.48
+M02356,small_business,2025-05-25,False,No Response,,61.99
+M01610,small_business,2025-05-25,False,None,,56.0
+M02655,startup,2025-05-25,False,No Response,,66.43
+M03000,freelancer,2025-05-25,False,None,,48.12
+M00624,startup,2025-05-25,False,None,,74.41
+M01052,small_business,2025-05-26,False,No Response,,55.56
+M02491,mid_market,2025-05-26,False,None,,248.07
+M01349,small_business,2025-05-26,False,No Response,,57.68
+M02809,startup,2025-05-26,False,No Response,,67.8
+M00103,small_business,2025-05-26,False,No Response,,62.66
+M02207,small_business,2025-05-27,False,None,,52.75
+M02477,mid_market,2025-05-27,False,None,M02923,266.06
+M00244,mid_market,2025-05-27,False,None,,259.12
+M01541,freelancer,2025-05-27,False,No Response,M01220,38.17
+M00497,mid_market,2025-05-27,False,PayU,,312.42
+M00815,freelancer,2025-05-27,False,None,,53.38
+M00255,small_business,2025-05-28,False,None,,60.56
+M00034,startup,2025-05-28,False,No Response,,62.84
+M00812,mid_market,2025-05-28,False,No Response,,219.96
+M00156,startup,2025-05-28,False,None,,90.99
+M02204,small_business,2025-05-29,False,No Response,M01681,56.97
+M01706,small_business,2025-05-29,False,No Response,,60.29
+M01005,startup,2025-05-29,False,None,,80.08
+M01200,mid_market,2025-05-29,False,No Response,,216.79
+M00132,small_business,2025-05-30,False,None,,45.26
+M00880,freelancer,2025-05-30,False,Cashfree,,37.06
+M00646,small_business,2025-05-30,False,None,,52.34
+M02427,mid_market,2025-05-30,False,No Response,,248.07
+M02909,enterprise,2025-05-30,False,No Response,,768.76
+M01323,mid_market,2025-05-30,False,None,,226.17
+M01219,small_business,2025-05-31,False,None,,60.72
+M02863,startup,2025-05-31,False,Cashfree,,77.44
+M01043,startup,2025-05-31,False,None,,57.68
+M00604,startup,2025-05-31,False,None,,66.82
+M02443,small_business,2025-05-31,False,No Response,,54.61
+M02564,freelancer,2025-05-31,False,None,,42.54
+M00078,freelancer,2025-05-31,False,No Response,,47.58
+M00343,freelancer,2025-05-31,False,None,,40.35
+M01333,small_business,2025-06-01,False,None,,47.02
+M02633,freelancer,2025-06-01,False,No Response,,49.1
+M00205,small_business,2025-06-01,False,None,,50.62
+M02466,small_business,2025-06-01,False,None,,77.13
+M02081,small_business,2025-06-01,False,No Response,,46.51
+M01265,freelancer,2025-06-01,False,None,,45.32
+M02371,small_business,2025-06-02,False,Cashfree,M00603,49.84
+M00369,freelancer,2025-06-02,False,None,,30.38
+M01217,freelancer,2025-06-02,False,None,,30.05
+M02703,freelancer,2025-06-02,False,None,,41.89
+M00468,enterprise,2025-06-02,False,No Response,,767.84
+M00980,small_business,2025-06-03,False,No Response,,71.63
+M00163,freelancer,2025-06-03,False,None,,50.75
+M02785,freelancer,2025-06-03,False,None,,52.72
+M01378,mid_market,2025-06-03,False,None,,280.12
+M00500,enterprise,2025-06-03,False,No Response,,894.96
+M02370,mid_market,2025-06-03,False,No Response,M01407,275.47
+M02721,small_business,2025-06-03,False,None,,53.2
+M00706,enterprise,2025-06-04,False,No Response,M02065,1245.94
+M01699,freelancer,2025-06-04,False,None,,39.54
+M02410,startup,2025-06-04,False,Cashfree,,70.33
+M00935,small_business,2025-06-04,False,No Response,,63.93
+M02518,small_business,2025-06-05,False,No Response,,72.39
+M00167,small_business,2025-06-05,False,None,,64.01
+M01382,freelancer,2025-06-05,False,Cashfree,,32.7
+M02575,small_business,2025-06-05,False,No Response,,48.69
+M00734,mid_market,2025-06-05,False,No Response,,222.52
+M02403,small_business,2025-06-05,False,No Response,,58.86
+M00479,startup,2025-06-05,False,No Response,,66.23
+M02301,mid_market,2025-06-06,False,None,,301.58
+M00288,freelancer,2025-06-06,False,None,,48.41
+M00550,freelancer,2025-06-06,False,None,,40.5
+M02045,small_business,2025-06-06,False,No Response,,63.91
+M01218,small_business,2025-06-07,False,No Response,M00251,56.34
+M02678,small_business,2025-06-07,False,None,,61.66
+M01976,startup,2025-06-07,False,None,,68.72
+M01244,freelancer,2025-06-07,False,No Response,,47.92
+M02904,small_business,2025-06-07,False,No Response,,47.57
+M02002,small_business,2025-06-08,False,None,,55.36
+M02029,startup,2025-06-08,False,No Response,,69.65
+M02051,small_business,2025-06-08,False,PayU,,56.36
+M01753,freelancer,2025-06-08,False,No Response,,47.85
+M01913,mid_market,2025-06-08,False,None,,297.44
+M00030,freelancer,2025-06-09,False,No Response,,47.04
+M02536,startup,2025-06-09,False,Cashfree,,64.71
+M01826,small_business,2025-06-09,False,None,,46.91
+M00026,small_business,2025-06-09,False,None,,57.4
+M00404,small_business,2025-06-09,False,No Response,,67.96
+M02699,small_business,2025-06-09,False,No Response,M00521,61.54
+M02381,freelancer,2025-06-10,False,None,,48.59
+M02376,startup,2025-06-10,False,No Response,M00413,74.49
+M02095,small_business,2025-06-10,False,PayU,M00240,59.2
+M02117,freelancer,2025-06-10,False,None,,43.26
+M01184,small_business,2025-06-10,False,None,,53.54
+M01505,freelancer,2025-06-10,False,No Response,,52.97
+M01070,freelancer,2025-06-10,False,PayU,,58.06
+M01211,freelancer,2025-06-10,False,PayU,,58.49
+M01090,small_business,2025-06-11,False,None,,64.72
+M02016,freelancer,2025-06-11,False,None,,40.68
+M01731,freelancer,2025-06-11,False,None,,51.46
+M01607,small_business,2025-06-11,False,No Response,,61.25
+M01599,startup,2025-06-12,False,None,,60.75
+M01343,mid_market,2025-06-12,False,None,,194.86
+M00239,enterprise,2025-06-13,False,No Response,,669.81
+M01909,freelancer,2025-06-13,False,None,,42.09
+M02874,small_business,2025-06-13,False,None,,70.65
+M00314,startup,2025-06-13,False,PayU,,74.8
+M01033,enterprise,2025-06-13,False,None,,919.7
+M01698,freelancer,2025-06-13,False,No Response,,41.42
+M02212,freelancer,2025-06-13,False,None,,45.8
+M01204,small_business,2025-06-14,False,No Response,M01921,49.4
+M02272,startup,2025-06-14,False,None,,59.64
+M00178,startup,2025-06-14,False,PayU,,66.06
+M01314,freelancer,2025-06-14,False,None,,39.25
+M00823,small_business,2025-06-15,False,PayU,,59.75
+M00695,mid_market,2025-06-15,False,No Response,M00227,247.52
+M01795,small_business,2025-06-15,False,None,,77.29
+M02759,small_business,2025-06-16,False,No Response,,56.9
+M01879,freelancer,2025-06-16,False,None,,52.1
+M01409,freelancer,2025-06-16,False,No Response,,50.06
+M01812,freelancer,2025-06-17,False,No Response,,48.12
+M01686,small_business,2025-06-17,False,PayU,M01523,62.16
+M00602,startup,2025-06-17,False,Cashfree,,100.7
+M00991,freelancer,2025-06-17,False,No Response,,42.73
+M01059,startup,2025-06-17,False,None,,82.17
+M00189,mid_market,2025-06-17,False,None,M02060,246.29
+M00073,small_business,2025-06-17,False,No Response,,62.53
+M00228,mid_market,2025-06-17,False,None,,267.35
+M00562,small_business,2025-06-18,False,None,,61.66
+M02181,small_business,2025-06-18,False,None,,59.76
+M01379,mid_market,2025-06-18,False,None,,213.19
+M00005,freelancer,2025-06-19,False,Cashfree,,46.5
+M01056,freelancer,2025-06-19,False,No Response,,33.65
+M02618,freelancer,2025-06-19,False,No Response,M00873,38.48
+M01054,small_business,2025-06-19,False,No Response,,46.23
+M01662,small_business,2025-06-19,False,No Response,,50.79
+M02893,startup,2025-06-19,False,None,,79.26
+M01181,small_business,2025-06-19,False,No Response,M01084,54.34
+M02622,small_business,2025-06-20,False,None,,61.94
+M01165,small_business,2025-06-21,False,No Response,,58.49
+M01799,small_business,2025-06-21,False,No Response,,33.05
+M02937,small_business,2025-06-21,False,No Response,,54.23
+M00514,freelancer,2025-06-22,False,No Response,M00855,41.3
+M00537,freelancer,2025-06-22,False,Cashfree,,49.54
+M00264,small_business,2025-06-22,False,None,,56.18
+M00902,small_business,2025-06-22,False,PayU,M01281,60.93
+M00094,small_business,2025-06-22,False,No Response,,52.4
+M01832,freelancer,2025-06-22,False,None,,66.04
+M02557,small_business,2025-06-23,False,None,,64.08
+M02127,freelancer,2025-06-23,False,No Response,,33.91
+M00556,small_business,2025-06-23,False,Cashfree,,64.2
+M00598,freelancer,2025-06-24,False,None,,48.06
+M01998,mid_market,2025-06-24,False,None,,239.94
+M00945,enterprise,2025-06-24,False,PayU,,963.86
+M00895,startup,2025-06-24,False,No Response,M02877,68.08
+M00530,startup,2025-06-24,False,None,,71.16
+M02610,startup,2025-06-25,False,None,,66.51
+M01492,startup,2025-06-25,False,No Response,,85.75
+M00827,small_business,2025-06-25,False,Cashfree,,50.36
+M00424,freelancer,2025-06-25,False,None,,42.28
+M01876,startup,2025-06-25,False,No Response,,71.49
+M00053,startup,2025-06-25,False,No Response,,63.0
+M01848,freelancer,2025-06-25,False,Cashfree,,56.57
+M00203,freelancer,2025-06-25,False,PayU,,54.16
+M01841,startup,2025-06-25,False,No Response,M01125,76.65
+M02841,small_business,2025-06-25,False,PayU,,61.75
+M01129,freelancer,2025-06-26,False,No Response,,52.01
+M02907,freelancer,2025-06-26,False,No Response,,43.43
+M02746,freelancer,2025-06-26,False,None,,37.7
+M00678,small_business,2025-06-27,False,None,M01705,67.74
+M01660,small_business,2025-06-27,False,No Response,M02156,64.14
+M02131,mid_market,2025-06-27,False,No Response,M00270,189.39
+M00419,startup,2025-06-27,False,Cashfree,,55.75
+M01224,small_business,2025-06-27,False,None,,76.5
+M00707,freelancer,2025-06-28,False,Cashfree,,46.71
+M00072,small_business,2025-06-28,False,No Response,,71.52
+M01171,small_business,2025-06-28,False,None,,56.95
+M01507,small_business,2025-06-28,False,No Response,,51.38
+M01122,freelancer,2025-06-28,False,None,,41.4
+M01446,small_business,2025-06-29,False,No Response,,43.11
+M02590,startup,2025-06-29,False,No Response,,89.75
+M01633,mid_market,2025-06-29,False,None,,277.55
+M02348,small_business,2025-06-30,False,None,,70.11
+M00352,startup,2025-06-30,False,No Response,,80.85
+M02430,freelancer,2025-06-30,False,None,,43.47
+M00870,startup,2025-06-30,False,None,,65.75
+M00860,freelancer,2025-06-30,False,None,,44.79
+M01073,mid_market,2025-07-01,False,No Response,,242.51
+M00915,startup,2025-07-01,False,No Response,,56.66
+M01381,freelancer,2025-07-01,False,None,,43.76
+M01693,enterprise,2025-07-01,False,No Response,,1016.67
+M01036,freelancer,2025-07-01,False,None,,43.66
+M01443,small_business,2025-07-01,False,No Response,,61.35
+M00501,small_business,2025-07-02,False,None,,51.85
+M01772,mid_market,2025-07-02,False,PayU,,247.09
+M01574,small_business,2025-07-02,False,None,M02565,68.62
+M00516,freelancer,2025-07-03,False,None,,34.08
+M02026,freelancer,2025-07-03,False,No Response,,48.92
+M00767,freelancer,2025-07-03,False,None,,42.21
+M02639,small_business,2025-07-03,False,No Response,,61.93
+M02660,small_business,2025-07-04,False,None,,53.28
+M02096,small_business,2025-07-04,False,PayU,M02971,54.37
+M00066,small_business,2025-07-04,False,None,,55.64
+M02431,startup,2025-07-04,False,None,,82.82
+M01037,small_business,2025-07-05,False,None,,59.06
+M02640,startup,2025-07-05,False,None,,55.05
+M02814,startup,2025-07-05,False,None,,60.74
+M01944,small_business,2025-07-05,False,None,,55.74
+M00876,small_business,2025-07-05,False,None,,57.62
+M02573,mid_market,2025-07-05,False,PayU,,266.81
+M01805,startup,2025-07-06,False,No Response,,53.27
+M00899,startup,2025-07-06,False,None,,62.02
+M01120,small_business,2025-07-06,False,None,,65.03
+M02209,mid_market,2025-07-06,False,No Response,,229.02
+M00388,small_business,2025-07-07,False,No Response,,54.0
+M02079,freelancer,2025-07-07,False,No Response,,44.87
+M00765,small_business,2025-07-07,False,No Response,,56.73
+M00353,enterprise,2025-07-07,False,No Response,M01753,664.72
+M00319,startup,2025-07-07,False,No Response,,52.68
+M00725,freelancer,2025-07-07,False,None,,36.68
+M00601,startup,2025-07-08,False,Cashfree,M00583,70.57
+M00429,freelancer,2025-07-08,False,None,M00805,48.27
+M01477,small_business,2025-07-08,False,PayU,,61.72
+M02450,freelancer,2025-07-09,False,None,,48.9
+M02505,small_business,2025-07-09,False,None,,74.0
+M01309,freelancer,2025-07-09,False,No Response,M02391,42.0
+M01300,startup,2025-07-09,False,No Response,,82.5
+M02482,freelancer,2025-07-09,False,No Response,,36.18
+M00190,small_business,2025-07-09,False,None,,80.68
+M00913,small_business,2025-07-09,False,No Response,,59.61
+M02114,freelancer,2025-07-10,False,None,,43.36
+M02202,small_business,2025-07-10,False,Cashfree,,61.48
+M00348,startup,2025-07-10,False,None,,74.47
+M01126,startup,2025-07-10,False,None,,61.98
+M00923,freelancer,2025-07-10,False,None,,43.13
+M00293,freelancer,2025-07-11,False,Cashfree,,44.57
+M00077,small_business,2025-07-11,False,No Response,,54.46
+M00951,small_business,2025-07-11,False,None,,58.37
+M02382,small_business,2025-07-11,False,Cashfree,,43.98
+M01405,mid_market,2025-07-12,False,None,,317.47
+M02121,freelancer,2025-07-12,False,No Response,,36.07
+M00136,startup,2025-07-13,False,No Response,,74.74
+M00457,startup,2025-07-13,False,None,,73.71
+M02709,small_business,2025-07-13,False,None,,55.35
+M01732,small_business,2025-07-13,False,None,,59.54
+M02972,small_business,2025-07-14,False,None,M00993,53.73
+M00929,small_business,2025-07-14,False,None,,77.08
+M01061,mid_market,2025-07-14,False,No Response,M01908,221.28
+M02992,small_business,2025-07-14,False,No Response,,61.51
+M01270,freelancer,2025-07-14,False,No Response,,43.48
+M01962,startup,2025-07-15,False,Cashfree,,73.08
+M00941,startup,2025-07-15,False,No Response,,55.27
+M01167,freelancer,2025-07-15,False,None,,37.5
+M02747,small_business,2025-07-16,False,No Response,,76.95
+M01709,mid_market,2025-07-16,False,PayU,,260.42
+M01082,freelancer,2025-07-16,False,Cashfree,,50.7
+M02423,startup,2025-07-16,False,None,,73.91
+M00785,startup,2025-07-16,False,No Response,,57.75
+M01628,small_business,2025-07-16,False,No Response,,53.65
+M00577,freelancer,2025-07-16,False,No Response,,31.95
+M01201,small_business,2025-07-17,False,None,,70.89
+M02282,small_business,2025-07-17,False,Cashfree,,61.34
+M00411,startup,2025-07-17,False,No Response,M02419,58.5
+M00200,startup,2025-07-17,False,No Response,,83.5
+M00405,enterprise,2025-07-18,False,None,,965.79
+M02579,small_business,2025-07-18,False,No Response,,46.56
+M01112,freelancer,2025-07-18,False,None,,45.32
+M01400,mid_market,2025-07-18,False,PayU,M01541,223.33
+M00157,mid_market,2025-07-19,False,None,,280.51
+M00359,startup,2025-07-19,False,None,,68.7
+M01605,freelancer,2025-07-19,False,None,,39.48
+M01110,small_business,2025-07-19,False,Cashfree,,68.6
+M01091,freelancer,2025-07-20,False,None,,39.94
+M02585,mid_market,2025-07-20,False,PayU,,240.87
+M02119,small_business,2025-07-20,False,No Response,,63.93
+M00671,freelancer,2025-07-20,False,No Response,M00628,49.76
+M02652,enterprise,2025-07-20,False,None,,642.98
+M02842,mid_market,2025-07-20,False,No Response,,241.37
+M00436,freelancer,2025-07-20,False,No Response,M02898,40.44
+M01327,startup,2025-07-21,False,None,,63.35
+M02553,startup,2025-07-21,False,None,,62.95
+M02609,small_business,2025-07-21,False,None,,64.27
+M02734,startup,2025-07-21,False,None,,83.14
+M00373,startup,2025-07-22,False,None,,61.3
+M02645,enterprise,2025-07-22,False,None,M02435,916.31
+M02347,small_business,2025-07-23,False,PayU,M01207,59.82
+M02506,startup,2025-07-23,False,None,,72.59
+M01520,startup,2025-07-23,False,None,,64.2
+M01092,mid_market,2025-07-23,False,None,,203.27
+M01331,startup,2025-07-23,False,Cashfree,M00602,83.17
+M01394,small_business,2025-07-24,False,No Response,,54.6
+M01478,freelancer,2025-07-24,False,PayU,,58.04
+M01391,small_business,2025-07-24,False,No Response,,46.73
+M01950,startup,2025-07-24,False,No Response,,79.32
+M01804,freelancer,2025-07-25,False,None,,42.78
+M02412,small_business,2025-07-25,False,No Response,,48.85
+M00947,freelancer,2025-07-25,False,None,,43.62
+M02643,small_business,2025-07-25,False,Cashfree,,60.16
+M02220,startup,2025-07-25,False,Cashfree,M02809,75.68
+M02134,startup,2025-07-25,False,None,,75.5
+M00444,startup,2025-07-25,False,No Response,M00413,79.29
+M00974,small_business,2025-07-25,False,None,,62.19
+M01063,startup,2025-07-26,False,No Response,M01950,61.03
+M02216,freelancer,2025-07-26,False,None,,40.7
+M02588,small_business,2025-07-26,False,None,,57.61
+M00111,small_business,2025-07-26,False,No Response,,70.35
+M01454,freelancer,2025-07-26,False,None,,46.8
+M00850,startup,2025-07-26,False,None,,82.62
+M01451,mid_market,2025-07-27,False,Cashfree,,220.74
+M00985,small_business,2025-07-27,False,No Response,,69.82
+M00751,small_business,2025-07-27,False,None,,55.69
+M00804,startup,2025-07-27,False,None,,62.52
+M01286,small_business,2025-07-27,False,No Response,,62.09
+M02019,small_business,2025-07-27,False,None,,56.38
+M02312,small_business,2025-07-27,False,Cashfree,,57.95
+M01542,small_business,2025-07-27,False,None,,62.01
+M02833,freelancer,2025-07-28,False,None,,38.39
+M02458,small_business,2025-07-28,False,None,,43.42
+M02647,freelancer,2025-07-28,False,Cashfree,,64.69
+M00672,startup,2025-07-28,False,Cashfree,,78.29
+M01916,small_business,2025-07-28,False,None,,50.88
+M00735,freelancer,2025-07-29,False,None,,47.43
+M01425,small_business,2025-07-29,False,No Response,,58.68
+M00207,small_business,2025-07-29,False,None,,69.09
+M00535,freelancer,2025-07-29,False,No Response,,55.95
+M00696,startup,2025-07-29,False,PayU,,63.14
+M00238,small_business,2025-07-29,False,No Response,M00550,53.7
+M02308,startup,2025-07-29,False,No Response,,89.61
+M01528,startup,2025-07-29,False,No Response,,90.54
+M01963,freelancer,2025-07-29,False,None,,50.38
+M00473,mid_market,2025-07-29,False,PayU,,266.94
+M01537,small_business,2025-07-29,False,None,,73.84
+M00606,startup,2025-07-29,False,None,,90.31
+M01544,freelancer,2025-07-30,False,Cashfree,,44.04
+M01239,startup,2025-07-30,False,No Response,,78.57
+M01439,small_business,2025-07-30,False,PayU,,60.94
+M01351,small_business,2025-07-30,False,No Response,,60.7
+M02271,small_business,2025-07-31,False,None,M00118,58.57
+M00627,small_business,2025-07-31,False,None,,69.54
+M00435,enterprise,2025-07-31,False,No Response,,857.13
+M01087,small_business,2025-08-01,False,None,,44.55
+M00095,freelancer,2025-08-01,False,No Response,,45.66
+M01339,small_business,2025-08-01,False,No Response,,62.45
+M00592,freelancer,2025-08-02,False,None,M00668,33.19
+M02801,freelancer,2025-08-02,False,No Response,,46.11
+M01086,small_business,2025-08-02,False,No Response,,56.87
+M01242,startup,2025-08-02,False,Cashfree,,71.58
+M00507,startup,2025-08-02,False,No Response,,61.88
+M02999,small_business,2025-08-03,False,No Response,,68.31
+M00324,small_business,2025-08-03,False,None,,63.37
+M02569,freelancer,2025-08-03,False,No Response,,56.12
+M01531,freelancer,2025-08-03,False,PayU,M00804,58.37
+M02369,freelancer,2025-08-03,False,None,M01005,49.14
+M02493,small_business,2025-08-03,False,None,,45.7
+M00674,startup,2025-08-03,False,No Response,,68.76
+M00219,startup,2025-08-03,False,No Response,,66.08
+M02032,small_business,2025-08-04,False,No Response,,59.27
+M00285,freelancer,2025-08-04,False,No Response,,45.46
+M01640,small_business,2025-08-04,False,No Response,,48.79
+M00931,small_business,2025-08-04,False,No Response,,54.35
+M02891,small_business,2025-08-04,False,Cashfree,,57.96
+M01022,small_business,2025-08-04,False,None,,44.68
+M00220,startup,2025-08-04,False,No Response,,57.68
+M00080,small_business,2025-08-05,False,None,M01092,47.92
+M00089,startup,2025-08-05,False,No Response,,83.93
+M01429,freelancer,2025-08-06,False,None,,43.86
+M00551,small_business,2025-08-06,False,No Response,,79.14
+M02440,freelancer,2025-08-06,False,No Response,,47.53
+M00613,small_business,2025-08-06,False,None,,63.49
+M00010,freelancer,2025-08-06,False,None,,53.06
+M00864,freelancer,2025-08-06,False,None,,38.74
+M02832,freelancer,2025-08-06,False,None,,25.51
+M00459,small_business,2025-08-06,False,No Response,,58.33
+M02693,startup,2025-08-07,False,None,,64.47
+M01072,mid_market,2025-08-07,False,No Response,,231.4
+M00503,small_business,2025-08-07,False,None,,64.69
+M02481,small_business,2025-08-07,False,Cashfree,,45.21
+M01266,freelancer,2025-08-07,False,Cashfree,,43.83
+M02116,freelancer,2025-08-08,False,No Response,M01003,40.6
+M00766,mid_market,2025-08-08,False,No Response,,267.9
+M01724,freelancer,2025-08-08,False,None,,46.2
+M00099,small_business,2025-08-08,False,None,,57.09
+M02603,freelancer,2025-08-08,False,No Response,,39.78
+M01970,small_business,2025-08-08,False,No Response,,57.33
+M01140,startup,2025-08-09,False,No Response,,65.76
+M00386,small_business,2025-08-09,False,No Response,,49.37
+M02669,small_business,2025-08-09,False,No Response,,42.55
+M01009,small_business,2025-08-10,False,None,,62.18
+M00110,startup,2025-08-10,False,No Response,,79.37
+M01742,startup,2025-08-10,False,None,,51.88
+M00939,small_business,2025-08-10,False,No Response,,56.47
+M01651,startup,2025-08-10,False,Cashfree,,56.68
+M00509,startup,2025-08-10,False,Cashfree,,64.38
+M02515,small_business,2025-08-11,False,No Response,,49.94
+M01513,small_business,2025-08-11,False,None,M01314,64.28
+M00927,small_business,2025-08-11,False,No Response,,59.14
+M00476,freelancer,2025-08-11,False,None,,45.63
+M00546,freelancer,2025-08-12,False,None,,35.86
+M00679,startup,2025-08-12,False,None,,87.12
+M02062,freelancer,2025-08-12,False,No Response,,50.98
+M02901,mid_market,2025-08-12,False,Cashfree,,222.73
+M00226,mid_market,2025-08-12,False,None,,258.39
+M01121,mid_market,2025-08-12,False,No Response,,262.16
+M00558,small_business,2025-08-12,False,None,,55.11
+M02429,freelancer,2025-08-13,False,No Response,,48.75
+M01315,small_business,2025-08-13,False,No Response,M02442,49.49
+M00549,freelancer,2025-08-13,False,No Response,,38.69
+M02559,small_business,2025-08-14,False,None,M02698,63.23
+M01807,freelancer,2025-08-14,False,No Response,,32.38
+M00112,mid_market,2025-08-14,False,None,,269.7
+M00914,freelancer,2025-08-14,False,No Response,,32.92
+M01053,small_business,2025-08-14,False,No Response,,74.03
+M02080,startup,2025-08-14,False,No Response,,52.72
+M00331,small_business,2025-08-14,False,Cashfree,,57.38
+M00944,small_business,2025-08-15,False,No Response,,52.35
+M01986,small_business,2025-08-15,False,No Response,,68.87
+M00534,freelancer,2025-08-15,False,None,,52.5
+M00017,small_business,2025-08-15,False,PayU,,68.76
+M01818,small_business,2025-08-15,False,No Response,,65.94
+M01740,small_business,2025-08-15,False,None,,60.91
+M00418,mid_market,2025-08-15,False,PayU,,222.41
+M02530,mid_market,2025-08-15,False,None,,278.61
+M02558,startup,2025-08-16,False,No Response,,74.5
+M02193,small_business,2025-08-16,False,No Response,,73.14
+M00543,freelancer,2025-08-16,False,Cashfree,,54.53
+M00749,startup,2025-08-16,False,No Response,,63.66
+M00548,startup,2025-08-16,False,No Response,M00915,89.29
+M01307,freelancer,2025-08-16,False,No Response,M01123,38.97
+M02715,freelancer,2025-08-16,False,PayU,,47.04
+M02835,freelancer,2025-08-16,False,No Response,,47.94
+M01936,small_business,2025-08-16,False,No Response,,61.45
+M02795,mid_market,2025-08-17,False,None,,247.9
+M02360,startup,2025-08-17,False,No Response,M00079,51.43
+M00197,freelancer,2025-08-17,False,Cashfree,,42.92
+M02707,small_business,2025-08-17,False,No Response,,66.85
+M00788,freelancer,2025-08-17,False,No Response,,45.14
+M01948,freelancer,2025-08-17,False,No Response,,37.69
+M02676,small_business,2025-08-18,False,Cashfree,,45.73
+M00942,mid_market,2025-08-18,False,Cashfree,,287.74
+M01896,small_business,2025-08-18,False,No Response,M00548,61.76
+M02681,mid_market,2025-08-18,False,Cashfree,,295.99
+M01779,small_business,2025-08-18,False,Cashfree,,42.61
+M02503,small_business,2025-08-19,False,No Response,,52.55
+M02283,startup,2025-08-19,False,No Response,,43.53
+M00015,startup,2025-08-19,False,No Response,,60.59
+M00020,small_business,2025-08-19,False,None,,68.65
+M00330,small_business,2025-08-19,False,No Response,,61.28
+M02494,enterprise,2025-08-20,False,No Response,M01201,953.89
+M01105,freelancer,2025-08-20,False,None,M01922,40.28
+M02760,freelancer,2025-08-20,False,No Response,,38.3
+M02335,freelancer,2025-08-21,False,None,,53.19
+M01654,small_business,2025-08-21,False,No Response,,45.0
+M00355,startup,2025-08-21,False,No Response,,66.78
+M00096,enterprise,2025-08-21,False,None,,795.64
+M01450,freelancer,2025-08-22,False,PayU,,45.29
+M01726,small_business,2025-08-22,False,None,,52.72
+M02133,mid_market,2025-08-22,False,None,,278.34
+M02017,freelancer,2025-08-22,False,Cashfree,,53.8
+M00475,freelancer,2025-08-23,False,None,,41.3
+M01566,small_business,2025-08-23,False,No Response,,54.32
+M00130,startup,2025-08-24,False,PayU,,63.45
+M00210,small_business,2025-08-24,False,No Response,,72.68
+M02184,freelancer,2025-08-24,False,PayU,,51.16
+M01591,small_business,2025-08-24,False,No Response,,48.96
+M02463,small_business,2025-08-24,False,No Response,,52.98
+M00740,small_business,2025-08-25,False,PayU,,66.24
+M02164,small_business,2025-08-25,False,No Response,,67.57
+M00328,startup,2025-08-25,False,PayU,,57.25
+M00064,small_business,2025-08-25,False,None,,54.12
+M02153,freelancer,2025-08-26,False,None,,39.09
+M01321,small_business,2025-08-26,False,No Response,M00527,52.91
+M01284,startup,2025-08-26,False,None,,64.54
+M00800,freelancer,2025-08-27,False,Cashfree,,42.22
+M02920,freelancer,2025-08-27,False,None,,54.61
+M02404,startup,2025-08-27,False,No Response,,67.83
+M01115,small_business,2025-08-27,False,None,,59.98
+M01021,small_business,2025-08-28,False,None,M02939,63.99
+M00392,small_business,2025-08-28,False,None,,65.19
+M02827,mid_market,2025-08-28,False,No Response,M00974,233.55
+M00032,small_business,2025-08-28,False,No Response,,72.46
+M02903,small_business,2025-08-28,False,None,M01607,65.68
+M01257,startup,2025-08-28,False,PayU,,68.07
+M01604,freelancer,2025-08-29,False,No Response,,40.69
+M00762,startup,2025-08-30,False,No Response,M01677,83.36
+M00775,freelancer,2025-08-30,False,No Response,,56.63
+M02232,small_business,2025-08-30,False,No Response,,57.28
+M02892,startup,2025-08-30,False,None,,76.82
+M01427,startup,2025-08-30,False,No Response,,74.55
+M00799,freelancer,2025-08-31,False,None,M01866,45.49
+M02783,startup,2025-08-31,False,None,,62.15
+M00383,startup,2025-08-31,False,No Response,,72.43
+M02262,freelancer,2025-08-31,False,Cashfree,,35.41
+M00217,mid_market,2025-08-31,False,None,M02506,226.08
+M00271,startup,2025-08-31,False,No Response,,85.5
+M01683,small_business,2025-08-31,False,No Response,,66.61
+M02522,startup,2025-08-31,False,None,M01362,62.23
+M02448,small_business,2025-08-31,False,No Response,M02019,47.9
+M00414,small_business,2025-08-31,False,No Response,M02372,62.01
+M00547,startup,2025-09-01,False,No Response,,88.6
+M01495,enterprise,2025-09-01,False,None,,880.71
+M00334,small_business,2025-09-01,False,None,,55.23
+M02152,small_business,2025-09-01,False,No Response,,59.71
+M02646,small_business,2025-09-01,False,No Response,,53.25
+M02240,freelancer,2025-09-02,False,None,,40.96
+M02005,small_business,2025-09-02,False,PayU,,53.26
+M01923,mid_market,2025-09-02,False,No Response,,265.8
+M01996,freelancer,2025-09-02,False,None,,40.35
+M00675,small_business,2025-09-02,False,No Response,,59.17
+M01666,startup,2025-09-02,False,None,,81.68
+M01330,small_business,2025-09-03,False,No Response,,56.88
+M01081,freelancer,2025-09-03,False,None,,28.85
+M00425,small_business,2025-09-03,False,No Response,,63.06
+M00498,small_business,2025-09-03,False,PayU,,74.06
+M00782,mid_market,2025-09-03,False,None,,239.04
+M02808,startup,2025-09-03,False,No Response,,92.8
+M01031,small_business,2025-09-03,False,No Response,,70.91
+M01161,small_business,2025-09-04,False,Cashfree,,52.03
+M00995,freelancer,2025-09-04,False,No Response,,44.03
+M00921,freelancer,2025-09-04,False,No Response,,46.2
+M02256,startup,2025-09-04,False,PayU,,72.13
+M01192,freelancer,2025-09-04,False,None,,38.68
+M02638,freelancer,2025-09-05,False,None,,44.13
+M00626,small_business,2025-09-05,False,None,,56.05
+M01672,small_business,2025-09-06,False,No Response,M00435,57.29
+M02366,freelancer,2025-09-06,False,None,,42.26
+M01401,freelancer,2025-09-06,False,None,,55.67
+M02155,small_business,2025-09-06,False,None,,57.08
+M02128,startup,2025-09-06,False,None,,61.64
+M00202,freelancer,2025-09-07,False,None,,46.4
+M01743,small_business,2025-09-07,False,No Response,,66.02
+M02807,freelancer,2025-09-07,False,Cashfree,,43.74
+M01571,mid_market,2025-09-07,False,No Response,,264.69
+M02636,freelancer,2025-09-07,False,No Response,,43.49
+M01777,freelancer,2025-09-07,False,PayU,,43.13
+M01728,small_business,2025-09-08,False,None,M01895,72.59
+M01614,freelancer,2025-09-08,False,No Response,,50.55
+M00793,small_business,2025-09-08,False,No Response,,63.99
+M02132,small_business,2025-09-09,False,None,,48.64
+M00636,small_business,2025-09-09,False,PayU,,50.84
+M01561,small_business,2025-09-10,False,No Response,,46.76
+M01384,freelancer,2025-09-10,False,None,M02557,37.04
+M01426,startup,2025-09-10,False,None,M02226,49.28
+M02399,mid_market,2025-09-10,False,None,,256.28
+M00086,enterprise,2025-09-10,False,No Response,M00717,954.62
+M01130,startup,2025-09-12,False,None,,75.57
+M01166,freelancer,2025-09-12,False,None,,46.28
+M02887,startup,2025-09-12,False,No Response,,55.92
+M02914,freelancer,2025-09-12,False,None,,49.25
+M02541,freelancer,2025-09-12,False,No Response,M02250,44.0
+M00366,enterprise,2025-09-12,False,No Response,,884.15
+M01847,small_business,2025-09-13,False,None,,58.43
+M01717,startup,2025-09-13,False,Cashfree,,66.23
+M00686,startup,2025-09-13,False,No Response,M02297,72.89
+M00169,enterprise,2025-09-14,False,None,,716.04
+M00161,mid_market,2025-09-14,False,PayU,,252.09
+M02352,small_business,2025-09-14,False,Cashfree,,43.2
+M01455,startup,2025-09-14,False,No Response,,71.99
+M00374,small_business,2025-09-15,False,PayU,M02373,68.18
+M01258,enterprise,2025-09-15,False,Cashfree,,925.41
+M02008,small_business,2025-09-15,False,No Response,,52.39
+M00635,freelancer,2025-09-15,False,No Response,M00821,50.61
+M02691,freelancer,2025-09-15,False,No Response,,57.82
+M02400,small_business,2025-09-16,False,None,,51.79
+M00106,small_business,2025-09-16,False,No Response,,55.64
+M00216,enterprise,2025-09-17,False,None,,928.03
+M02087,startup,2025-09-17,False,No Response,,65.46
+M02316,mid_market,2025-09-17,False,PayU,,230.07
+M00427,startup,2025-09-17,False,No Response,,74.09
+M01946,freelancer,2025-09-18,False,None,,48.63
+M02949,enterprise,2025-09-18,False,No Response,,864.42
+M01433,startup,2025-09-19,False,None,,67.65
+M00422,small_business,2025-09-20,False,No Response,,68.61
+M02200,freelancer,2025-09-20,False,None,,41.9
+M02881,mid_market,2025-09-20,False,None,,288.61
+M01643,mid_market,2025-09-20,False,No Response,,251.41
+M00279,freelancer,2025-09-21,False,No Response,,39.34
+M01397,startup,2025-09-21,False,Cashfree,,80.49
+M00008,startup,2025-09-21,False,Cashfree,,66.94
+M00300,startup,2025-09-22,False,None,,62.65
+M02916,mid_market,2025-09-22,False,No Response,,203.03
+M02270,startup,2025-09-23,False,None,,58.07
+M02205,startup,2025-09-23,False,Cashfree,,64.29
+M00716,freelancer,2025-09-23,False,None,,55.13
+M01854,startup,2025-09-23,False,No Response,,60.97
+M01600,startup,2025-09-24,False,None,,74.07
+M00465,mid_market,2025-09-24,False,Cashfree,,278.43
+M01494,small_business,2025-09-24,False,No Response,,59.16
+M00467,mid_market,2025-09-25,False,No Response,,289.45
+M01515,freelancer,2025-09-25,False,None,,41.45
+M01817,startup,2025-09-25,False,No Response,M02699,60.79
+M01785,small_business,2025-09-25,False,None,,68.82
+M01527,freelancer,2025-09-25,False,None,M00899,45.93
+M01671,mid_market,2025-09-25,False,No Response,,279.09
+M01016,small_business,2025-09-25,False,Cashfree,,63.27
+M00694,freelancer,2025-09-25,False,None,,30.82
+M01273,startup,2025-09-25,False,None,,84.12
+M01533,startup,2025-09-25,False,No Response,,67.07
+M01004,mid_market,2025-09-26,False,No Response,,152.93
+M01736,small_business,2025-09-26,False,No Response,,62.62
+M02523,freelancer,2025-09-26,False,No Response,,47.11
+M00442,freelancer,2025-09-27,False,No Response,,54.53
+M01385,small_business,2025-09-27,False,None,M02937,46.89
+M02576,freelancer,2025-09-28,False,No Response,,42.26
+M02317,small_business,2025-09-28,False,No Response,,60.83
+M01334,small_business,2025-09-28,False,No Response,,65.83
+M02749,enterprise,2025-09-29,False,Cashfree,,857.24
+M02014,startup,2025-09-29,False,No Response,,60.14
+M02657,small_business,2025-09-29,False,No Response,,75.85
+M00953,small_business,2025-09-29,False,No Response,,52.42
+M01965,startup,2025-09-29,False,No Response,,50.16
+M01786,freelancer,2025-09-29,False,None,,62.32
+M01670,freelancer,2025-09-29,False,Cashfree,,47.59
+M02935,startup,2025-09-29,False,None,,85.25
+M01404,small_business,2025-09-29,False,None,,67.58
+M02936,small_business,2025-09-29,False,Cashfree,,51.47
+M02784,freelancer,2025-09-30,False,Cashfree,,46.97
+M02245,small_business,2025-09-30,False,None,M02232,59.86
+M00732,small_business,2025-09-30,False,None,,63.38
+M02420,freelancer,2025-09-30,False,Cashfree,,40.58
+M01267,small_business,2025-09-30,False,No Response,,75.87
+M02278,freelancer,2025-09-30,False,None,,43.74
+M01298,freelancer,2025-09-30,False,No Response,,42.67
+M02921,small_business,2025-10-01,False,None,,59.57
+M01521,startup,2025-10-01,False,No Response,,71.17
+M00007,startup,2025-10-01,False,No Response,M00519,63.69
+M02943,startup,2025-10-02,False,None,,73.98
+M02547,startup,2025-10-02,False,None,,79.08
+M01518,mid_market,2025-10-02,False,None,,273.37
+M00445,small_business,2025-10-02,False,No Response,,63.06
+M02350,startup,2025-10-02,False,No Response,,69.02
+M00807,small_business,2025-10-02,False,None,,53.98
+M00997,freelancer,2025-10-02,False,No Response,,49.68
+M01747,startup,2025-10-03,False,None,,69.5
+M01179,freelancer,2025-10-03,False,No Response,,36.72
+M01860,small_business,2025-10-04,False,None,,46.25
+M00076,mid_market,2025-10-04,False,No Response,,304.47
+M02025,startup,2025-10-04,False,No Response,,73.41
+M00552,small_business,2025-10-05,False,None,,63.9
+M00236,small_business,2025-10-05,False,No Response,M00693,62.51
+M00576,freelancer,2025-10-05,False,No Response,,49.44
+M01863,startup,2025-10-05,False,None,,56.41
+M02471,enterprise,2025-10-05,False,No Response,,980.31
+M00889,startup,2025-10-06,False,No Response,M01106,73.35
+M01416,small_business,2025-10-06,False,None,,59.68
+M02683,small_business,2025-10-06,False,No Response,,71.6
+M02662,freelancer,2025-10-06,False,No Response,,38.57
+M01293,small_business,2025-10-06,False,PayU,,60.76
+M00733,freelancer,2025-10-06,False,None,,40.57
+M01306,enterprise,2025-10-07,False,Cashfree,,742.75
+M00612,small_business,2025-10-07,False,None,,65.95
+M02933,startup,2025-10-07,False,Cashfree,,62.04
+M00808,mid_market,2025-10-08,False,None,,214.09
+M01403,small_business,2025-10-08,False,No Response,,55.65
+M02163,small_business,2025-10-08,False,PayU,,64.67
+M02031,startup,2025-10-08,False,No Response,,56.15
+M01720,freelancer,2025-10-09,False,No Response,,33.52
+M01980,enterprise,2025-10-09,False,No Response,,989.11
+M01249,small_business,2025-10-09,False,None,,65.8
+M02982,freelancer,2025-10-09,False,No Response,,38.82
+M00772,freelancer,2025-10-10,False,No Response,,46.8
+M02697,small_business,2025-10-10,False,None,,70.32
+M00104,small_business,2025-10-10,False,No Response,,50.12
+M00642,freelancer,2025-10-10,False,None,,43.39
+M00358,freelancer,2025-10-11,False,No Response,,43.87
+M02757,small_business,2025-10-11,False,None,,58.16
+M02047,mid_market,2025-10-12,False,None,,287.68
+M00283,small_business,2025-10-12,False,No Response,,54.39
+M02287,small_business,2025-10-12,False,None,,62.66
+M00965,small_business,2025-10-12,False,No Response,,47.21
+M02950,freelancer,2025-10-12,False,No Response,M02096,40.05
+M00489,small_business,2025-10-12,False,None,,59.03
+M01675,freelancer,2025-10-13,False,No Response,,31.99
+M00325,small_business,2025-10-13,False,None,,52.58
+M02844,small_business,2025-10-13,False,None,M01331,57.81
+M01174,small_business,2025-10-13,False,Cashfree,,60.35
+M01564,freelancer,2025-10-13,False,None,,42.67
+M01745,startup,2025-10-14,False,No Response,,85.83
+M01332,small_business,2025-10-14,False,No Response,,52.84
+M02853,small_business,2025-10-14,False,None,,60.68
+M00506,small_business,2025-10-14,False,No Response,M00456,69.03
+M00752,freelancer,2025-10-14,False,None,M00178,42.09
+M00687,startup,2025-10-14,False,No Response,,95.72
+M02478,freelancer,2025-10-15,False,No Response,,31.54
+M00108,enterprise,2025-10-15,False,Cashfree,M02465,880.78
+M01431,small_business,2025-10-15,False,Cashfree,,66.04
+M02194,mid_market,2025-10-15,False,PayU,,226.41
+M02796,freelancer,2025-10-15,False,No Response,,44.47
+M02258,mid_market,2025-10-15,False,None,,219.42
+M01556,mid_market,2025-10-15,False,No Response,,254.54
+M01399,enterprise,2025-10-16,False,No Response,,1134.94
+M01460,startup,2025-10-16,False,No Response,,89.84
+M00338,small_business,2025-10-16,False,No Response,,61.08
+M02437,startup,2025-10-16,False,No Response,M02747,77.82
+M00068,small_business,2025-10-16,False,None,M00953,59.46
+M00150,freelancer,2025-10-16,False,None,,52.36
+M00481,small_business,2025-10-17,False,None,,50.05
+M01432,small_business,2025-10-17,False,No Response,,70.61
+M00753,enterprise,2025-10-17,False,None,,935.68
+M02012,small_business,2025-10-17,False,None,,59.19
+M02763,small_business,2025-10-17,False,No Response,,53.7
+M00299,small_business,2025-10-18,False,None,,61.53
+M01619,startup,2025-10-19,False,No Response,,68.2
+M01472,small_business,2025-10-19,False,No Response,,48.53
+M01341,freelancer,2025-10-19,False,None,,47.44
+M00385,mid_market,2025-10-20,False,No Response,,234.39
+M01328,freelancer,2025-10-20,False,Cashfree,,48.96
+M01458,small_business,2025-10-20,False,None,,71.16
+M00806,freelancer,2025-10-20,False,No Response,,39.77
+M00016,small_business,2025-10-20,False,No Response,,58.99
+M02331,small_business,2025-10-21,False,No Response,,60.17
+M00759,startup,2025-10-21,False,No Response,,78.15
+M02177,small_business,2025-10-21,False,No Response,,77.42
+M01766,enterprise,2025-10-21,False,None,,1026.36
+M01023,freelancer,2025-10-21,False,Cashfree,,30.97
+M02836,freelancer,2025-10-21,False,No Response,,56.19
+M00286,freelancer,2025-10-21,False,PayU,,47.7
+M00518,freelancer,2025-10-22,False,None,,40.29
+M02886,freelancer,2025-10-23,False,No Response,M01453,47.87
+M02882,mid_market,2025-10-24,False,No Response,M02068,186.37
+M01634,small_business,2025-10-24,False,No Response,,76.32
+M01176,startup,2025-10-25,False,No Response,M00475,83.56
+M00798,mid_market,2025-10-25,False,No Response,,230.98
+M01864,small_business,2025-10-25,False,No Response,,52.63
+M00943,freelancer,2025-10-25,False,None,,49.07
+M02323,mid_market,2025-10-25,False,PayU,,273.67
+M00309,freelancer,2025-10-25,False,No Response,,39.45
+M01263,freelancer,2025-10-25,False,None,,42.85
+M01438,freelancer,2025-10-26,False,No Response,M01969,41.34
+M01002,freelancer,2025-10-26,False,PayU,,35.5
+M02583,freelancer,2025-10-26,False,None,,55.19
+M02148,small_business,2025-10-26,False,No Response,,50.06
+M00849,freelancer,2025-10-26,False,None,,49.54
+M02661,freelancer,2025-10-26,False,No Response,M02808,41.65
+M02964,freelancer,2025-10-26,False,No Response,,52.37
+M01764,small_business,2025-10-27,False,Cashfree,,57.18
+M00622,freelancer,2025-10-28,False,No Response,,54.65
+M02049,mid_market,2025-10-28,False,Cashfree,,213.87
+M01696,startup,2025-10-28,False,None,,63.01
+M00121,small_business,2025-10-28,False,None,M02553,59.63
+M01146,freelancer,2025-10-28,False,No Response,,49.66
+M02847,startup,2025-10-28,False,None,M00377,72.44
+M00380,small_business,2025-10-29,False,No Response,,67.35
+M02011,small_business,2025-10-29,False,None,,68.19
+M00372,startup,2025-10-29,False,No Response,,72.97
+M02549,startup,2025-10-29,False,None,,81.21
+M02706,enterprise,2025-10-29,False,None,,875.49
+M02044,small_business,2025-10-30,False,PayU,,75.82
+M01396,freelancer,2025-10-30,False,Cashfree,,42.6
+M02083,small_business,2025-10-30,False,No Response,M02609,65.49
+M00326,enterprise,2025-10-30,False,None,,921.79
+M01213,mid_market,2025-10-30,False,None,,266.39
+M02015,startup,2025-10-30,False,No Response,,67.35
+M01680,small_business,2025-10-31,False,No Response,,68.66
+M00451,small_business,2025-10-31,False,No Response,,51.65
+M00292,mid_market,2025-10-31,False,No Response,,278.19
+M01603,mid_market,2025-10-31,False,No Response,,260.22
+M01752,small_business,2025-10-31,False,No Response,,54.73
+M00689,small_business,2025-10-31,False,None,,62.16
+M02353,freelancer,2025-10-31,False,No Response,,55.39
+M01027,freelancer,2025-10-31,False,PayU,,49.85
+M01254,startup,2025-10-31,False,None,,73.21
+M02792,startup,2025-10-31,False,No Response,,62.19
+M00856,enterprise,2025-11-01,False,No Response,,1017.6
+M01215,small_business,2025-11-01,False,None,,55.08
+M01248,freelancer,2025-11-01,False,None,,49.56
+M00822,startup,2025-11-01,False,No Response,,79.39
+M02057,freelancer,2025-11-01,False,No Response,,38.5
+M01887,small_business,2025-11-01,False,No Response,,68.79
+M01737,freelancer,2025-11-02,False,No Response,,41.1
+M01788,freelancer,2025-11-02,False,No Response,,41.41
+M00588,startup,2025-11-02,False,No Response,,78.62
+M01512,startup,2025-11-03,False,No Response,M01494,78.5
+M00528,small_business,2025-11-03,False,None,,55.61
+M02422,startup,2025-11-03,False,PayU,M01709,65.97
+M02302,small_business,2025-11-03,False,None,,56.36
+M00265,startup,2025-11-03,False,None,,75.31
+M02538,freelancer,2025-11-04,False,None,,39.11
+M02600,freelancer,2025-11-04,False,None,,43.98
+M02394,startup,2025-11-04,False,No Response,,75.42
+M00739,freelancer,2025-11-04,False,No Response,,39.75
+M00659,freelancer,2025-11-05,False,No Response,,51.94
+M02969,startup,2025-11-05,False,None,,59.6
+M01210,freelancer,2025-11-05,False,No Response,,40.61
+M01899,freelancer,2025-11-05,False,None,,40.93
+M02580,small_business,2025-11-05,False,No Response,,58.48
+M00618,small_business,2025-11-05,False,Cashfree,,52.69
+M00148,freelancer,2025-11-05,False,No Response,,56.32
+M02767,small_business,2025-11-06,False,Cashfree,,44.99
+M00536,small_business,2025-11-06,False,No Response,,54.41
+M00744,small_business,2025-11-06,False,Cashfree,M02649,65.7
+M00339,small_business,2025-11-06,False,No Response,,62.58
+M00564,small_business,2025-11-07,False,None,,61.09
+M01132,mid_market,2025-11-07,False,None,M02164,259.92
+M02819,small_business,2025-11-08,False,No Response,,33.48
+M01623,mid_market,2025-11-09,False,None,,281.59
+M01563,freelancer,2025-11-09,False,None,,40.16
+M00596,freelancer,2025-11-09,False,None,,46.49
+M01402,startup,2025-11-09,False,No Response,,65.73
+M00351,freelancer,2025-11-10,False,None,,34.65
+M00831,freelancer,2025-11-10,False,None,,47.98
+M02940,freelancer,2025-11-10,False,No Response,,44.97
+M02362,startup,2025-11-11,False,None,,67.33
+M02492,freelancer,2025-11-11,False,No Response,,47.53
+M02731,small_business,2025-11-11,False,No Response,M01023,47.68
+M02930,freelancer,2025-11-11,False,No Response,,40.85
+M02451,small_business,2025-11-12,False,Cashfree,,44.69
+M02525,startup,2025-11-12,False,No Response,,95.95
+M02140,small_business,2025-11-12,False,Cashfree,,56.08
+M00054,freelancer,2025-11-12,False,None,,33.58
+M02288,freelancer,2025-11-12,False,None,,40.41
+M00792,small_business,2025-11-12,False,None,,46.78
+M00298,small_business,2025-11-12,False,None,,47.04
+M02510,small_business,2025-11-13,False,No Response,,59.81
+M01994,small_business,2025-11-13,False,None,,51.88
+M00046,small_business,2025-11-13,False,None,,52.37
+M00979,small_business,2025-11-13,False,None,,60.29
+M01645,enterprise,2025-11-13,False,No Response,,861.62
+M00670,freelancer,2025-11-13,False,PayU,M02016,59.24
+M00810,small_business,2025-11-14,False,No Response,,70.9
+M02733,mid_market,2025-11-14,False,None,,297.05
+M00463,startup,2025-11-14,False,None,M01607,63.9
+M00260,mid_market,2025-11-14,False,No Response,,263.42
+M02906,freelancer,2025-11-14,False,No Response,,40.66
+M00250,freelancer,2025-11-15,False,No Response,,57.16
+M02996,freelancer,2025-11-15,False,None,,33.22
+M01214,mid_market,2025-11-15,False,None,M00860,254.13
+M01335,small_business,2025-11-15,False,None,,68.09
+M02896,freelancer,2025-11-15,False,No Response,,41.63
+M01570,freelancer,2025-11-16,False,None,,47.45
+M01721,freelancer,2025-11-16,False,No Response,,44.84
+M02361,mid_market,2025-11-16,False,None,,292.89
+M00657,freelancer,2025-11-16,False,No Response,,47.39
+M02027,freelancer,2025-11-16,False,No Response,M00940,49.12
+M00563,enterprise,2025-11-16,False,No Response,,696.19
+M00632,freelancer,2025-11-17,False,None,,50.01
+M00485,startup,2025-11-17,False,PayU,,58.3
+M02924,small_business,2025-11-17,False,None,,71.68
+M00055,small_business,2025-11-17,False,Cashfree,M02969,55.0
+M02055,startup,2025-11-17,False,No Response,,81.78
+M00555,freelancer,2025-11-17,False,None,,43.42
+M00768,freelancer,2025-11-17,False,PayU,,57.74
+M00820,small_business,2025-11-17,False,No Response,,61.44
+M01421,freelancer,2025-11-17,False,Cashfree,,43.82
+M01476,small_business,2025-11-18,False,None,,66.26
+M02840,startup,2025-11-18,False,None,,86.51
+M01243,mid_market,2025-11-18,False,None,,199.75
+M01078,small_business,2025-11-18,False,No Response,M01070,54.16
+M00702,enterprise,2025-11-18,False,No Response,,996.89
+M01663,small_business,2025-11-19,False,None,M01410,66.65
+M00789,freelancer,2025-11-19,False,No Response,,51.77
+M01926,small_business,2025-11-20,False,None,,50.53
+M01104,small_business,2025-11-20,False,No Response,,51.96
+M01048,small_business,2025-11-20,False,No Response,,63.76
+M02637,startup,2025-11-20,False,None,,61.47
+M00990,freelancer,2025-11-20,False,No Response,,52.31
+M00452,freelancer,2025-11-20,False,No Response,,46.61
+M01459,small_business,2025-11-21,False,PayU,,52.72
+M00484,small_business,2025-11-21,False,None,,53.58
+M02815,small_business,2025-11-21,False,None,,49.96
+M00955,small_business,2025-11-21,False,None,,52.83
+M00526,small_business,2025-11-21,False,No Response,,61.88
+M01861,startup,2025-11-22,False,No Response,M02930,69.62
+M00538,freelancer,2025-11-22,False,No Response,,43.89
+M00399,small_business,2025-11-22,False,Cashfree,,55.82
+M02956,small_business,2025-11-22,False,PayU,,54.36
+M02856,startup,2025-11-22,False,No Response,,69.17
+M01886,freelancer,2025-11-23,False,No Response,,49.4
+M01430,small_business,2025-11-23,False,No Response,,57.07
+M01703,freelancer,2025-11-23,False,No Response,,37.37
+M02059,startup,2025-11-24,False,None,,72.52
+M02928,freelancer,2025-11-24,False,No Response,,36.96
+M02006,freelancer,2025-11-24,False,Cashfree,,41.25
+M00605,startup,2025-11-24,False,None,,81.67
+M02485,small_business,2025-11-24,False,None,,54.64
+M01949,small_business,2025-11-25,False,None,,49.82
+M02740,mid_market,2025-11-25,False,No Response,,322.93
+M00655,small_business,2025-11-26,False,None,,53.18
+M02613,enterprise,2025-11-26,False,No Response,,1173.73
+M00881,small_business,2025-11-26,False,None,,72.9
+M02195,small_business,2025-11-26,False,PayU,,47.37
+M00115,startup,2025-11-26,False,No Response,,54.01
+M01620,small_business,2025-11-27,False,None,,69.89
+M02479,small_business,2025-11-27,False,None,,55.64
+M01473,small_business,2025-11-27,False,None,,45.37
+M01295,small_business,2025-11-27,False,No Response,,44.61
+M02617,small_business,2025-11-27,False,No Response,,76.99
+M02912,small_business,2025-11-27,False,None,M00646,58.32
+M00587,freelancer,2025-11-28,False,None,,53.22
+M00874,small_business,2025-11-28,False,No Response,,71.53
+M01292,mid_market,2025-11-28,False,Cashfree,,274.42
+M02296,mid_market,2025-11-29,False,No Response,,222.29
+M00901,small_business,2025-11-29,False,No Response,,53.99
+M02351,small_business,2025-11-29,False,None,,54.14
+M01612,enterprise,2025-11-29,False,No Response,M02993,877.71
+M01776,startup,2025-11-29,False,None,M00519,55.32
+M01376,small_business,2025-11-30,False,No Response,,48.3
+M01751,startup,2025-11-30,False,No Response,,57.3
+M01324,freelancer,2025-11-30,False,None,,44.72
+M02389,startup,2025-11-30,False,Cashfree,M02115,53.33
+M02197,mid_market,2025-11-30,False,No Response,M00642,279.87
+M01149,startup,2025-12-01,False,None,,52.51
+M00667,small_business,2025-12-01,False,None,M00591,53.24
+M02735,freelancer,2025-12-01,False,None,,28.85
+M00769,startup,2025-12-01,False,No Response,,47.27
+M00838,startup,2025-12-01,False,No Response,,60.83
+M01157,freelancer,2025-12-02,False,None,,43.46
+M01342,freelancer,2025-12-02,False,None,,51.53
+M00832,freelancer,2025-12-02,False,No Response,,40.05
+M02354,small_business,2025-12-02,False,No Response,,56.15
+M01865,freelancer,2025-12-03,False,No Response,,36.33
+M01483,startup,2025-12-03,False,No Response,,58.42
+M00777,mid_market,2025-12-03,False,No Response,,277.65
+M02679,mid_market,2025-12-03,False,Cashfree,,211.02
+M02632,freelancer,2025-12-03,False,None,,45.83
+M02234,small_business,2025-12-03,False,None,,57.21
+M00996,small_business,2025-12-04,False,No Response,,67.08
+M00736,small_business,2025-12-04,False,None,,61.52
+M02180,small_business,2025-12-04,False,PayU,M00572,45.23
+M00630,small_business,2025-12-04,False,None,,57.29
+M01419,freelancer,2025-12-05,False,None,,45.95
+M00296,startup,2025-12-05,False,No Response,,75.98
+M02984,freelancer,2025-12-05,False,None,,58.18
+M00663,startup,2025-12-05,False,No Response,,65.64
+M02241,small_business,2025-12-06,False,No Response,M01187,64.99
+M00756,startup,2025-12-06,False,No Response,,76.04
+M02868,startup,2025-12-06,False,No Response,,90.46
+M00682,small_business,2025-12-06,False,No Response,,64.76
+M00496,startup,2025-12-07,False,PayU,,57.39
+M01135,freelancer,2025-12-07,False,No Response,M01249,31.93
+M00743,freelancer,2025-12-07,False,No Response,,43.66
+M01801,freelancer,2025-12-07,False,No Response,,51.78
+M00926,freelancer,2025-12-07,False,No Response,,33.57
+M02130,freelancer,2025-12-08,False,Cashfree,,27.14
+M02409,startup,2025-12-08,False,None,,47.67
+M02126,enterprise,2025-12-08,False,None,,931.15
+M01088,freelancer,2025-12-08,False,None,,45.22
+M00168,small_business,2025-12-08,False,Cashfree,,60.13
+M02139,freelancer,2025-12-08,False,None,,48.72
+M01816,freelancer,2025-12-08,False,No Response,,42.53
+M02727,startup,2025-12-09,False,None,,73.3
+M02723,mid_market,2025-12-09,False,No Response,,217.62
+M02281,freelancer,2025-12-09,False,None,,37.19
+M00697,mid_market,2025-12-09,False,No Response,,287.93
+M00909,small_business,2025-12-09,False,None,,51.64
+M01898,startup,2025-12-09,False,Cashfree,,54.12
+M01326,small_business,2025-12-09,False,None,,61.82
+M00234,freelancer,2025-12-10,False,No Response,M02489,45.61
+M02013,freelancer,2025-12-11,False,No Response,,46.82
+M01554,small_business,2025-12-11,False,No Response,,68.97
+M02551,freelancer,2025-12-12,False,No Response,,37.27
+M00573,freelancer,2025-12-12,False,None,,40.38
+M00037,freelancer,2025-12-12,False,No Response,,33.45
+M01390,startup,2025-12-13,False,None,,70.76
+M01664,startup,2025-12-13,False,PayU,,65.74
+M01119,startup,2025-12-13,False,None,,56.47
+M01230,freelancer,2025-12-13,False,None,,42.77
+M01562,enterprise,2025-12-13,False,No Response,M00379,809.22
+M02365,small_business,2025-12-13,False,Cashfree,,55.96
+M01957,freelancer,2025-12-14,False,Cashfree,,53.39
+M01593,small_business,2025-12-14,False,No Response,,67.17
+M02931,freelancer,2025-12-14,False,No Response,,32.99
+M01441,small_business,2025-12-15,False,None,,36.86
+M00033,freelancer,2025-12-15,False,No Response,,37.6
+M00133,small_business,2025-12-16,False,None,M02579,52.54
+M00474,startup,2025-12-16,False,PayU,,58.71
+M01034,startup,2025-12-16,False,None,,50.83
+M00786,mid_market,2025-12-16,False,None,,170.66
+M01424,startup,2025-12-17,False,None,,72.12
+M01051,freelancer,2025-12-17,False,No Response,,53.18
+M02396,small_business,2025-12-17,False,None,,54.49
+M00742,freelancer,2025-12-17,False,No Response,,48.12
+M02236,small_business,2025-12-17,False,None,,49.91
+M01881,freelancer,2025-12-17,False,None,,39.8
+M00011,small_business,2025-12-17,False,No Response,,58.96
+M02228,freelancer,2025-12-18,False,No Response,,30.68
+M02315,small_business,2025-12-18,False,No Response,,46.29
+M02700,small_business,2025-12-19,False,None,,56.74
+M00376,small_business,2025-12-19,False,None,,51.54
+M01322,small_business,2025-12-19,False,No Response,,47.45
+M00462,freelancer,2025-12-19,False,None,,45.82
+M02379,startup,2025-12-19,False,None,,80.24
+M01277,small_business,2025-12-20,False,No Response,,55.73
+M00460,small_business,2025-12-21,False,None,,45.66
+M01954,small_business,2025-12-21,False,None,M02245,63.0
+M01844,mid_market,2025-12-21,False,No Response,,300.97
+M01811,small_business,2025-12-22,False,No Response,,58.13
+M01878,small_business,2025-12-22,False,Cashfree,,50.47
+M01914,freelancer,2025-12-22,False,None,,51.56
+M00159,freelancer,2025-12-22,False,No Response,,53.13
+M01008,small_business,2025-12-22,False,PayU,,58.42
+M02957,startup,2025-12-23,False,Cashfree,,80.26
+M01260,small_business,2025-12-23,False,No Response,,53.45
+M01103,small_business,2025-12-23,False,Cashfree,,49.77
+M01813,enterprise,2025-12-24,False,No Response,,990.23
+M00018,small_business,2025-12-25,False,Cashfree,,67.16
+M02648,startup,2025-12-25,False,None,,75.03
+M01095,freelancer,2025-12-25,False,None,,59.13
+M01159,enterprise,2025-12-25,False,PayU,M02027,854.89
+M02677,startup,2025-12-26,False,None,,55.36
+M01272,freelancer,2025-12-26,False,None,,66.01
+M02446,freelancer,2025-12-26,False,No Response,,40.63
+M02486,small_business,2025-12-26,False,None,M02876,63.43
+M01820,freelancer,2025-12-26,False,None,,44.33
+M01301,startup,2025-12-26,False,None,,72.59
+M02656,freelancer,2025-12-26,False,None,M00357,43.48
+M00554,freelancer,2025-12-26,False,No Response,,54.54
+M02888,small_business,2025-12-27,False,Cashfree,,64.85
+M00454,small_business,2025-12-27,False,None,,53.81
+M02218,startup,2025-12-27,False,No Response,,72.51
+M02682,small_business,2025-12-27,False,No Response,,76.0
+M00092,startup,2025-12-27,False,No Response,,49.89
+M02918,startup,2025-12-27,False,None,,45.97
+M01285,small_business,2025-12-28,False,None,,72.68
+M02540,startup,2025-12-28,False,None,M00265,62.59
+M01276,freelancer,2025-12-28,False,None,,43.4
+M01597,mid_market,2025-12-28,False,None,,267.39
+M01313,mid_market,2025-12-29,False,No Response,,335.34
+M02357,mid_market,2025-12-29,False,Cashfree,,239.4
+M02303,freelancer,2025-12-29,False,None,,52.07
+M00423,small_business,2025-12-29,False,No Response,,56.99
+M00430,freelancer,2025-12-30,False,None,,43.41
+M00662,small_business,2025-12-30,False,None,M01310,67.39
+M00165,mid_market,2025-12-30,False,No Response,,267.69
+M00845,startup,2025-12-30,False,No Response,,80.88
+M02210,mid_market,2025-12-30,False,None,,236.62
+M02845,startup,2025-12-31,False,No Response,M02642,36.67
+M02959,small_business,2025-12-31,False,None,M00157,61.85
+M01137,startup,2025-12-31,False,None,,71.3
+M00724,small_business,2025-12-31,False,No Response,,75.21
+M02355,startup,2025-12-31,False,Cashfree,,72.7
+M00491,small_business,2025-12-31,False,No Response,,58.03
+M00102,mid_market,2025-12-31,False,None,,318.68
+M01412,freelancer,2025-12-31,False,None,,38.8
+M02664,small_business,2025-12-31,False,No Response,,46.58
+M01546,freelancer,2025-12-31,False,No Response,,45.78
+M00088,freelancer,2025-12-31,False,None,,46.57
+M00125,small_business,2025-12-31,False,Cashfree,,67.8
+M00639,freelancer,2026-01-01,True,No Response,,56.81
+M01952,freelancer,2026-01-01,True,Cashfree,,49.75
+M01366,small_business,2026-01-01,True,No Response,,61.78
+M02496,freelancer,2026-01-01,True,No Response,,46.39
+M00123,freelancer,2026-01-01,True,Cashfree,,46.2
+M02717,freelancer,2026-01-01,True,No Response,,47.29
+M01687,enterprise,2026-01-01,False,Cashfree,,897.18
+M00841,small_business,2026-01-01,True,Cashfree,,59.72
+M01055,freelancer,2026-01-01,True,Cashfree,,37.18
+M01085,startup,2026-01-01,True,PayU,,85.07
+M00976,startup,2026-01-01,True,Cashfree,,67.89
+M01547,freelancer,2026-01-01,True,Cashfree,,47.69
+M01145,small_business,2026-01-01,True,Cashfree,,65.9
+M00757,freelancer,2026-01-01,True,PayU,,46.0
+M01941,small_business,2026-01-01,True,No Response,,53.94
+M02765,startup,2026-01-01,True,No Response,M01401,73.01
+M00105,freelancer,2026-01-01,True,Cashfree,,46.48
+M01337,small_business,2026-01-02,True,Cashfree,,46.26
+M02534,startup,2026-01-02,True,Cashfree,,83.36
+M01831,small_business,2026-01-02,True,None,,58.16
+M02680,small_business,2026-01-02,True,Cashfree,,52.19
+M00817,small_business,2026-01-02,True,No Response,,60.08
+M00232,startup,2026-01-02,True,No Response,,61.25
+M01019,freelancer,2026-01-02,True,None,,46.64
+M02363,mid_market,2026-01-02,False,PayU,,205.62
+M00620,small_business,2026-01-02,True,No Response,,75.87
+M01259,mid_market,2026-01-02,False,No Response,,253.11
+M00367,startup,2026-01-02,True,No Response,,86.05
+M00801,small_business,2026-01-02,True,Cashfree,,81.86
+M00332,small_business,2026-01-02,True,No Response,,56.33
+M01226,startup,2026-01-03,True,None,M00507,76.85
+M01452,mid_market,2026-01-03,False,No Response,,285.97
+M01650,startup,2026-01-03,True,No Response,,60.32
+M01012,startup,2026-01-03,True,Cashfree,,77.73
+M00218,freelancer,2026-01-03,True,No Response,,41.42
+M00615,small_business,2026-01-03,True,Cashfree,,44.27
+M02644,startup,2026-01-03,True,PayU,,55.62
+M02318,startup,2026-01-03,True,No Response,,84.53
+M01386,freelancer,2026-01-03,True,Cashfree,,42.15
+M01700,freelancer,2026-01-03,True,PayU,,32.59
+M01099,small_business,2026-01-03,True,Cashfree,,54.9
+M02828,startup,2026-01-03,True,No Response,,59.87
+M02413,freelancer,2026-01-03,True,No Response,M01152,41.63
+M02578,freelancer,2026-01-03,True,PayU,,39.23
+M02388,freelancer,2026-01-04,True,Cashfree,,47.42
+M02584,small_business,2026-01-04,True,None,,70.07
+M00954,freelancer,2026-01-04,True,None,,47.72
+M01719,startup,2026-01-04,True,No Response,,56.96
+M01882,freelancer,2026-01-04,True,None,,54.68
+M01578,startup,2026-01-04,True,PayU,,89.61
+M01715,freelancer,2026-01-04,True,Cashfree,M02362,39.05
+M02310,small_business,2026-01-04,True,No Response,,56.69
+M00384,freelancer,2026-01-04,True,No Response,,22.38
+M02028,small_business,2026-01-04,True,No Response,,48.13
+M01569,freelancer,2026-01-04,True,Cashfree,,59.03
+M01235,freelancer,2026-01-04,True,No Response,M01577,31.13
+M02441,small_business,2026-01-04,True,No Response,,82.1
+M01383,freelancer,2026-01-04,True,None,,41.15
+M02670,small_business,2026-01-04,True,Cashfree,,61.14
+M00513,startup,2026-01-04,True,PayU,,67.99
+M00884,startup,2026-01-04,True,Cashfree,M01743,66.44
+M00009,mid_market,2026-01-04,False,None,,354.19
+M02817,startup,2026-01-04,True,Cashfree,,86.35
+M01102,small_business,2026-01-04,True,No Response,,66.33
+M00346,startup,2026-01-04,True,No Response,,66.82
+M01151,mid_market,2026-01-04,False,None,M02166,213.09
+M01183,small_business,2026-01-05,True,PayU,,61.17
+M00774,small_business,2026-01-05,True,Cashfree,,64.04
+M00276,enterprise,2026-01-05,False,None,,748.84
+M00085,small_business,2026-01-05,True,No Response,,76.32
+M01912,startup,2026-01-05,True,No Response,,83.82
+M02818,small_business,2026-01-05,True,None,,50.62
+M02596,freelancer,2026-01-05,True,Cashfree,,45.65
+M01613,small_business,2026-01-05,True,None,,78.81
+M02571,freelancer,2026-01-05,True,No Response,,36.79
+M02438,small_business,2026-01-05,True,PayU,,54.4
+M01535,freelancer,2026-01-06,True,Cashfree,,54.3
+M02118,freelancer,2026-01-06,True,None,,58.56
+M00342,small_business,2026-01-06,True,Cashfree,,42.22
+M00149,small_business,2026-01-06,True,Cashfree,,68.25
+M01358,enterprise,2026-01-06,False,No Response,,943.87
+M01890,freelancer,2026-01-06,True,Cashfree,,49.53
+M02708,freelancer,2026-01-06,True,Cashfree,,47.61
+M02349,startup,2026-01-06,True,Cashfree,,42.76
+M00022,small_business,2026-01-06,True,None,,63.25
+M00878,freelancer,2026-01-06,True,None,,33.29
+M02402,small_business,2026-01-06,True,No Response,M01429,67.38
+M02651,freelancer,2026-01-06,True,No Response,M00556,38.27
+M01245,startup,2026-01-06,True,Cashfree,,70.56
+M01225,freelancer,2026-01-06,True,None,,40.01
+M02408,startup,2026-01-06,True,Cashfree,,82.51
+M01673,freelancer,2026-01-06,True,No Response,,51.61
+M02018,startup,2026-01-06,True,No Response,,60.5
+M02188,enterprise,2026-01-06,False,None,,1138.43
+M01596,freelancer,2026-01-07,True,Cashfree,M01529,42.66
+M02741,mid_market,2026-01-07,False,No Response,,214.12
+M00336,startup,2026-01-07,True,Cashfree,,91.02
+M01223,small_business,2026-01-07,True,Cashfree,M02124,79.35
+M00267,small_business,2026-01-07,True,None,,63.59
+M02561,enterprise,2026-01-07,False,None,,1083.71
+M02170,freelancer,2026-01-07,True,No Response,,53.29
+M02137,freelancer,2026-01-07,True,PayU,,48.86
+M01038,small_business,2026-01-07,True,No Response,,63.54
+M01041,freelancer,2026-01-07,True,No Response,,36.97
+M00075,small_business,2026-01-07,True,Cashfree,,68.57
+M01560,small_business,2026-01-07,True,None,,67.96
+M01615,freelancer,2026-01-07,True,Cashfree,,59.48
+M02858,startup,2026-01-07,True,Cashfree,,79.68
+M00683,startup,2026-01-08,True,Cashfree,,66.51
+M02954,small_business,2026-01-08,True,No Response,,63.52
+M01931,freelancer,2026-01-08,True,No Response,,57.84
+M02150,small_business,2026-01-08,True,Cashfree,,58.33
+M00272,startup,2026-01-08,True,PayU,,84.49
+M01389,freelancer,2026-01-08,True,No Response,M00136,38.73
+M00566,startup,2026-01-08,True,No Response,,70.2
+M00676,startup,2026-01-08,True,None,M00739,57.22
+M00043,small_business,2026-01-08,True,No Response,,67.4
+M02040,small_business,2026-01-08,True,Cashfree,,58.35
+M01733,small_business,2026-01-08,True,No Response,M02028,59.17
+M00059,small_business,2026-01-08,True,No Response,,64.95
+M00173,startup,2026-01-08,True,No Response,,68.43
+M02952,small_business,2026-01-08,True,None,,51.74
+M00665,mid_market,2026-01-08,False,No Response,,281.82
+M00247,freelancer,2026-01-08,True,No Response,M02561,48.1
+M00517,freelancer,2026-01-08,True,Cashfree,,41.83
+M00321,mid_market,2026-01-08,False,None,,293.57
+M00511,freelancer,2026-01-08,True,No Response,,53.03
+M02963,small_business,2026-01-09,True,PayU,,73.19
+M00087,small_business,2026-01-09,True,No Response,,55.76
+M02460,small_business,2026-01-09,True,No Response,,70.46
+M01657,freelancer,2026-01-09,True,Cashfree,,50.69
+M02526,small_business,2026-01-09,True,None,,50.53
+M01553,startup,2026-01-09,True,No Response,,70.52
+M01810,small_business,2026-01-09,True,Cashfree,,50.24
+M02810,startup,2026-01-09,True,None,M00454,73.69
+M01808,startup,2026-01-09,True,Cashfree,,60.37
+M01665,freelancer,2026-01-09,True,PayU,,44.27
+M01958,freelancer,2026-01-09,True,No Response,,54.06
+M01959,small_business,2026-01-09,True,None,,66.78
+M02406,startup,2026-01-09,True,Cashfree,,66.5
+M01190,freelancer,2026-01-09,True,Cashfree,,50.14
+M01347,freelancer,2026-01-09,True,PayU,,47.49
+M01629,freelancer,2026-01-09,True,No Response,,51.61
+M00278,small_business,2026-01-10,True,No Response,,57.3
+M01363,freelancer,2026-01-10,True,Cashfree,,43.15
+M00621,mid_market,2026-01-10,False,No Response,,195.83
+M01880,mid_market,2026-01-10,False,None,M02239,253.65
+M00540,freelancer,2026-01-10,True,None,,35.47
+M00619,enterprise,2026-01-10,False,None,,1015.62
+M01630,small_business,2026-01-10,True,PayU,,57.75
+M02384,freelancer,2026-01-10,True,None,,49.35
+M02728,small_business,2026-01-10,True,No Response,,53.92
+M01858,startup,2026-01-10,True,No Response,,68.76
+M00882,freelancer,2026-01-10,True,Cashfree,M02524,35.26
+M02770,freelancer,2026-01-10,True,Cashfree,,36.84
+M02300,small_business,2026-01-10,True,None,,62.47
+M01915,startup,2026-01-11,True,Cashfree,,76.79
+M00710,mid_market,2026-01-11,False,No Response,,261.57
+M01375,freelancer,2026-01-11,True,Cashfree,,42.6
+M02248,small_business,2026-01-11,True,None,,62.25
+M01338,small_business,2026-01-11,True,None,,55.47
+M01602,startup,2026-01-11,True,Cashfree,,59.05
+M02782,freelancer,2026-01-11,True,PayU,M02814,59.31
+M02043,freelancer,2026-01-11,True,No Response,,43.86
+M02004,mid_market,2026-01-11,False,No Response,,271.18
+M02509,freelancer,2026-01-11,True,PayU,,47.15
+M01855,startup,2026-01-11,True,None,,69.02
+M01308,mid_market,2026-01-12,False,Cashfree,,201.05
+M00120,freelancer,2026-01-12,True,Cashfree,,41.23
+M00081,mid_market,2026-01-12,False,No Response,,234.58
+M00607,freelancer,2026-01-12,True,Cashfree,,38.05
+M01046,mid_market,2026-01-12,False,None,,241.59
+M01422,freelancer,2026-01-13,True,None,,45.17
+M02761,startup,2026-01-13,True,None,,66.93
+M01920,small_business,2026-01-13,True,No Response,,47.41
+M00494,small_business,2026-01-13,True,No Response,,66.73
+M01278,small_business,2026-01-13,True,No Response,M00459,61.7
+M01269,small_business,2026-01-13,True,None,,53.98
+M01208,small_business,2026-01-13,True,Cashfree,,59.55
+M02532,small_business,2026-01-13,True,Cashfree,M02578,64.51
+M02692,small_business,2026-01-13,True,Cashfree,,60.93
+M00308,startup,2026-01-13,True,Cashfree,M00087,68.33
+M00571,freelancer,2026-01-13,True,Cashfree,,68.6
+M00233,small_business,2026-01-13,True,No Response,,60.22
+M00597,startup,2026-01-13,True,Cashfree,,60.11
+M02383,startup,2026-01-13,True,Cashfree,,73.28
+M02869,startup,2026-01-13,True,Cashfree,,70.56
+M00961,freelancer,2026-01-13,True,Cashfree,,56.22
+M00924,freelancer,2026-01-13,True,Cashfree,,48.04
+M00381,freelancer,2026-01-13,True,None,,53.08
+M01815,small_business,2026-01-13,True,No Response,,68.72
+M00229,freelancer,2026-01-13,True,No Response,,52.2
+M02344,small_business,2026-01-13,True,No Response,,59.9
+M02985,small_business,2026-01-13,True,Cashfree,,50.37
+M00681,freelancer,2026-01-13,True,No Response,,49.14
+M02393,freelancer,2026-01-14,True,None,,50.96
+M02338,mid_market,2026-01-14,False,None,,229.46
+M02337,enterprise,2026-01-14,False,None,,844.45
+M02461,startup,2026-01-14,True,No Response,,87.33
+M00144,startup,2026-01-14,True,No Response,,86.59
+M02277,freelancer,2026-01-14,True,No Response,,34.61
+M02407,startup,2026-01-14,True,Cashfree,,80.7
+M01320,small_business,2026-01-14,True,Cashfree,,43.32
+M00982,freelancer,2026-01-14,True,No Response,,48.25
+M00911,startup,2026-01-14,True,Cashfree,M02566,72.16
+M01787,startup,2026-01-14,True,Cashfree,,55.68
+M01014,startup,2026-01-14,True,No Response,,72.05
+M01775,small_business,2026-01-14,True,No Response,,57.98
+M02766,freelancer,2026-01-14,True,No Response,,38.61
+M00447,small_business,2026-01-14,True,None,,50.52
+M02078,small_business,2026-01-15,True,Cashfree,,68.25
+M02546,startup,2026-01-15,True,Cashfree,M01922,72.81
+M02235,small_business,2026-01-15,True,No Response,,54.38
+M02233,startup,2026-01-15,True,No Response,,69.99
+M02219,small_business,2026-01-15,True,Cashfree,,67.93
+M00249,enterprise,2026-01-15,False,None,,808.69
+M02167,enterprise,2026-01-15,False,None,,906.24
+M02688,startup,2026-01-15,True,No Response,,83.56
+M02498,freelancer,2026-01-15,True,No Response,M01417,51.14
+M02502,small_business,2026-01-15,True,Cashfree,,49.72
+M01749,freelancer,2026-01-15,True,Cashfree,,51.82
+M00487,small_business,2026-01-15,True,None,,60.42
+M01444,freelancer,2026-01-15,True,No Response,,45.81
+M00316,freelancer,2026-01-15,True,Cashfree,,48.06
+M02519,mid_market,2026-01-15,False,PayU,,272.5
+M01555,mid_market,2026-01-15,False,Cashfree,,275.69
+M02299,freelancer,2026-01-15,True,None,,36.93
+M01711,small_business,2026-01-15,True,No Response,,54.87
+M00875,freelancer,2026-01-15,True,No Response,M00806,43.51
+M00829,startup,2026-01-15,True,No Response,M02057,87.03
+M00206,startup,2026-01-15,True,No Response,,83.42
+M00755,startup,2026-01-15,True,None,M02023,65.85
+M00362,freelancer,2026-01-15,True,No Response,,53.77
+M02322,enterprise,2026-01-15,False,None,,1189.91
+M00776,freelancer,2026-01-15,True,No Response,,48.37
+M00886,enterprise,2026-01-15,False,No Response,,1038.18
+M01182,mid_market,2026-01-16,False,No Response,,266.4
+M00515,freelancer,2026-01-16,True,No Response,M01941,44.08
+M00809,small_business,2026-01-16,True,Cashfree,,62.82
+M01759,freelancer,2026-01-16,True,Cashfree,M02146,47.92
+M02722,mid_market,2026-01-16,False,Cashfree,,219.06
+M00879,small_business,2026-01-16,True,No Response,,57.32
+M00781,freelancer,2026-01-16,True,Cashfree,,36.9
+M00117,freelancer,2026-01-16,True,No Response,,41.53
+M02243,freelancer,2026-01-16,True,No Response,,50.19
+M01131,small_business,2026-01-16,True,Cashfree,,69.01
+M02454,enterprise,2026-01-16,False,No Response,,995.6
+M02033,small_business,2026-01-16,True,PayU,,58.82
+M02973,small_business,2026-01-17,True,No Response,M00592,54.66
+M01618,small_business,2026-01-17,True,No Response,,70.64
+M00746,mid_market,2026-01-17,False,No Response,,259.46
+M01519,freelancer,2026-01-17,True,None,,36.15
+M01489,small_business,2026-01-17,True,No Response,,51.22
+M01468,mid_market,2026-01-17,False,No Response,,324.04
+M01448,freelancer,2026-01-17,True,No Response,,48.34
+M02961,startup,2026-01-17,True,None,M02874,54.71
+M00989,small_business,2026-01-17,True,Cashfree,,57.13
+M00495,small_business,2026-01-17,True,No Response,,50.56
+M02434,freelancer,2026-01-17,True,No Response,M00635,42.43
+M01024,mid_market,2026-01-17,False,No Response,M02281,237.99
+M01836,mid_market,2026-01-17,False,None,,215.02
+M00946,startup,2026-01-17,True,Cashfree,,79.84
+M02824,startup,2026-01-17,True,Cashfree,,55.94
+M02213,freelancer,2026-01-17,True,No Response,,45.8
+M00992,freelancer,2026-01-17,True,Cashfree,,34.51
+M00542,small_business,2026-01-17,True,No Response,,51.05
+M02568,small_business,2026-01-17,True,No Response,,46.89
+M01656,freelancer,2026-01-17,True,PayU,,50.49
+M01387,freelancer,2026-01-17,True,No Response,,50.33
+M01229,mid_market,2026-01-17,False,None,,232.47
+M02174,startup,2026-01-18,True,No Response,,89.47
+M00905,small_business,2026-01-18,True,None,,59.07
+M01576,small_business,2026-01-18,True,No Response,,72.96
+M02108,small_business,2026-01-18,True,None,,54.68
+M01580,startup,2026-01-18,True,Cashfree,,99.93
+M01163,startup,2026-01-18,True,Cashfree,,72.45
+M02511,small_business,2026-01-18,True,No Response,,53.38
+M00977,small_business,2026-01-18,True,Cashfree,,53.89
+M00204,startup,2026-01-18,True,None,,66.23
+M00872,freelancer,2026-01-18,True,None,,39.51
+M02211,startup,2026-01-18,True,No Response,,81.56
+M01919,small_business,2026-01-18,True,PayU,,53.39
+M00126,startup,2026-01-18,True,PayU,,74.95
+M01768,startup,2026-01-18,True,No Response,,71.32
+M01979,startup,2026-01-18,True,No Response,,78.21
+M01377,small_business,2026-01-19,True,No Response,,47.3
+M00898,enterprise,2026-01-19,False,None,,670.21
+M00466,freelancer,2026-01-19,True,PayU,M00395,44.41
+M02385,freelancer,2026-01-19,True,No Response,,44.19
+M02625,mid_market,2026-01-19,False,No Response,,236.69
+M02111,freelancer,2026-01-19,True,None,,55.25
+M02554,small_business,2026-01-19,True,No Response,,50.14
+M01955,startup,2026-01-19,True,None,,52.23
+M01635,freelancer,2026-01-19,True,Cashfree,M02379,37.41
+M00039,freelancer,2026-01-19,True,No Response,,49.17
+M02687,mid_market,2026-01-19,False,No Response,,226.88
+M02488,small_business,2026-01-19,True,Cashfree,,68.87
+M01256,freelancer,2026-01-19,True,No Response,M00727,38.2
+M00813,startup,2026-01-20,True,No Response,,61.23
+M01294,freelancer,2026-01-20,True,Cashfree,,37.78
+M02030,mid_market,2026-01-20,False,No Response,,231.11
+M02497,freelancer,2026-01-20,True,No Response,,41.13
+M00428,freelancer,2026-01-20,True,No Response,,39.79
+M01252,freelancer,2026-01-20,True,Cashfree,,50.78
+M00617,small_business,2026-01-20,True,Cashfree,,61.78
+M01849,startup,2026-01-20,True,Cashfree,,90.65
+M02022,small_business,2026-01-20,True,Cashfree,,82.2
+M00711,small_business,2026-01-20,True,Cashfree,,71.09
+M01388,freelancer,2026-01-20,True,Cashfree,,43.38
+M00482,mid_market,2026-01-20,False,None,,241.94
+M01796,small_business,2026-01-20,True,Cashfree,,64.8
+M00415,freelancer,2026-01-20,True,None,,50.37
+M01467,startup,2026-01-20,True,Cashfree,,62.34
+M01319,freelancer,2026-01-21,True,None,M00761,36.21
+M00345,small_business,2026-01-21,True,Cashfree,,54.48
+M00455,freelancer,2026-01-21,True,No Response,M00063,56.07
+M00908,startup,2026-01-21,True,No Response,,82.88
+M01013,freelancer,2026-01-21,True,No Response,,47.77
+M02599,small_business,2026-01-21,True,Cashfree,,50.83
+M00477,startup,2026-01-21,True,No Response,,89.32
+M01493,small_business,2026-01-21,True,No Response,,61.09
+M02695,mid_market,2026-01-21,False,None,M01283,232.24
+M01901,freelancer,2026-01-21,True,No Response,,45.24
+M01486,small_business,2026-01-21,True,Cashfree,M02015,76.79
+M00350,freelancer,2026-01-21,True,Cashfree,,50.14
+M01075,enterprise,2026-01-21,False,None,,1128.15
+M00119,small_business,2026-01-21,True,Cashfree,,52.66
+M01647,small_business,2026-01-21,True,None,,53.48
+M01830,small_business,2026-01-21,True,No Response,,66.41
+M00304,mid_market,2026-01-21,False,None,,264.7
+M00389,small_business,2026-01-22,True,No Response,,64.98
+M01357,small_business,2026-01-22,True,None,,49.09
+M02230,freelancer,2026-01-22,True,No Response,,40.07
+M02859,mid_market,2026-01-22,False,No Response,,270.89
+M02274,small_business,2026-01-22,True,No Response,,59.46
+M00004,freelancer,2026-01-22,True,Cashfree,,41.46
+M02280,freelancer,2026-01-22,True,No Response,,45.69
+M00044,freelancer,2026-01-22,True,Cashfree,,57.8
+M00699,small_business,2026-01-22,True,None,,68.57
+M02531,freelancer,2026-01-22,True,No Response,,55.73
+M00185,small_business,2026-01-22,True,No Response,,60.17
+M00649,startup,2026-01-23,True,PayU,M02245,76.51
+M02102,freelancer,2026-01-23,True,Cashfree,,48.11
+M01367,freelancer,2026-01-23,True,Cashfree,,45.42
+M02186,small_business,2026-01-23,True,PayU,,57.48
+M02726,mid_market,2026-01-23,False,No Response,,185.32
+M02932,small_business,2026-01-23,True,PayU,,66.46
+M01113,small_business,2026-01-23,True,Cashfree,,65.84
+M01822,freelancer,2026-01-23,True,Cashfree,,55.48
+M01428,small_business,2026-01-23,True,No Response,,55.37
+M01044,enterprise,2026-01-23,False,No Response,,885.85
+M01852,small_business,2026-01-23,True,Cashfree,,57.93
+M01420,small_business,2026-01-23,True,No Response,,59.23
+M01057,freelancer,2026-01-23,True,PayU,,40.04
+M02377,freelancer,2026-01-23,True,No Response,M00331,52.16
+M01821,mid_market,2026-01-23,False,None,,254.87
+M00754,freelancer,2026-01-24,True,No Response,M01670,49.9
+M01305,enterprise,2026-01-24,False,None,,910.78
+M02088,mid_market,2026-01-24,False,None,,331.96
+M01997,small_business,2026-01-24,True,No Response,,65.26
+M01676,freelancer,2026-01-24,True,None,,60.91
+M02630,small_business,2026-01-24,True,None,,54.59
+M02284,freelancer,2026-01-24,True,No Response,,46.0
+M01247,small_business,2026-01-24,True,No Response,,63.01
+M01702,freelancer,2026-01-24,True,Cashfree,,49.56
+M00778,mid_market,2026-01-24,False,No Response,,209.06
+M00593,small_business,2026-01-25,True,Cashfree,,73.11
+M02902,small_business,2026-01-25,True,Cashfree,,58.65
+M01251,enterprise,2026-01-25,False,No Response,,915.21
+M01689,freelancer,2026-01-25,True,Cashfree,,34.58
+M01770,mid_market,2026-01-25,False,Cashfree,,227.75
+M02605,freelancer,2026-01-25,True,Cashfree,,50.12
+M01255,freelancer,2026-01-25,True,None,,41.61
+M00661,startup,2026-01-25,True,No Response,,81.04
+M00795,freelancer,2026-01-25,True,No Response,,51.36
+M02069,startup,2026-01-25,True,Cashfree,,50.98
+M02816,freelancer,2026-01-25,True,No Response,M02911,45.49
+M02340,small_business,2026-01-25,True,Cashfree,,54.36
+M00658,small_business,2026-01-26,True,No Response,,59.6
+M00195,small_business,2026-01-26,True,None,,48.59
+M00131,freelancer,2026-01-26,True,No Response,,44.92
+M01170,small_business,2026-01-26,True,PayU,,54.74
+M00074,freelancer,2026-01-26,True,No Response,,40.8
+M01774,small_business,2026-01-26,True,No Response,,62.12
+M02742,small_business,2026-01-26,True,None,,62.68
+M00854,small_business,2026-01-26,True,No Response,,47.92
+M02073,small_business,2026-01-26,True,No Response,,64.33
+M01616,small_business,2026-01-26,True,Cashfree,,46.1
+M00525,startup,2026-01-26,True,No Response,,79.29
+M01136,small_business,2026-01-26,True,No Response,,53.15
+M00290,freelancer,2026-01-26,True,No Response,,46.33
+M01504,freelancer,2026-01-26,True,No Response,,46.09
+M01141,freelancer,2026-01-27,True,No Response,,52.12
+M01581,small_business,2026-01-27,True,No Response,,55.83
+M02090,enterprise,2026-01-27,False,None,,958.13
+M02521,small_business,2026-01-27,True,None,,58.09
+M02147,mid_market,2026-01-27,False,None,,267.19
+M00025,small_business,2026-01-27,True,PayU,,56.44
+M02285,startup,2026-01-27,True,No Response,,84.13
+M00866,small_business,2026-01-27,True,None,,54.92
+M00828,small_business,2026-01-27,True,No Response,,77.2
+M01355,freelancer,2026-01-28,True,No Response,,48.02
+M00569,startup,2026-01-28,True,Cashfree,,56.87
+M02295,mid_market,2026-01-28,False,None,,193.14
+M02772,freelancer,2026-01-28,True,None,,40.3
+M01138,startup,2026-01-28,True,Cashfree,,63.43
+M02812,small_business,2026-01-28,True,None,,67.34
+M01550,mid_market,2026-01-28,False,No Response,,223.07
+M01739,startup,2026-01-28,True,None,,74.66
+M01716,startup,2026-01-28,True,Cashfree,,57.46
+M02960,mid_market,2026-01-28,False,No Response,,193.05
+M01828,startup,2026-01-28,True,None,,73.73
+M02968,small_business,2026-01-28,True,None,,78.95
+M02587,small_business,2026-01-28,True,No Response,,52.47
+M00222,mid_market,2026-01-29,False,No Response,,256.18
+M00867,freelancer,2026-01-29,True,Cashfree,M01080,43.5
+M02050,freelancer,2026-01-29,True,None,,32.71
+M01491,mid_market,2026-01-29,False,Cashfree,,239.93
+M00640,freelancer,2026-01-29,True,Cashfree,,38.13
+M00660,startup,2026-01-29,True,No Response,,73.36
+M01440,small_business,2026-01-29,True,Cashfree,,62.83
+M01829,startup,2026-01-29,True,PayU,,70.58
+M02980,mid_market,2026-01-29,False,Cashfree,,238.14
+M00685,small_business,2026-01-29,True,PayU,,53.97
+M02663,small_business,2026-01-29,True,Cashfree,,48.65
+M01885,startup,2026-01-29,True,No Response,,83.09
+M00565,freelancer,2026-01-29,True,No Response,,47.87
+M01627,startup,2026-01-30,True,Cashfree,,77.75
+M02179,freelancer,2026-01-30,True,No Response,,63.83
+M00669,small_business,2026-01-30,True,Cashfree,M02119,58.12
+M01595,small_business,2026-01-30,True,No Response,,58.19
+M00446,small_business,2026-01-30,True,Cashfree,,54.19
+M02654,small_business,2026-01-30,True,Cashfree,,55.91
+M02238,enterprise,2026-01-30,False,No Response,,1016.52
+M00170,startup,2026-01-30,True,Cashfree,,49.93
+M02813,small_business,2026-01-30,True,Cashfree,,58.39
+M02508,freelancer,2026-01-30,True,Cashfree,,43.59
+M00918,freelancer,2026-01-30,True,No Response,,46.35
+M00859,small_business,2026-01-30,True,None,,62.77
+M01178,small_business,2026-01-30,True,None,,60.73
+M00478,freelancer,2026-01-30,True,PayU,M02163,39.97
+M02604,small_business,2026-01-30,True,No Response,,64.52
+M02252,mid_market,2026-01-30,False,No Response,,261.35
+M00061,freelancer,2026-01-30,True,Cashfree,,36.17
+M02208,freelancer,2026-01-30,True,Cashfree,,43.92
+M01408,startup,2026-01-30,True,Cashfree,M00673,57.81
+M02221,freelancer,2026-01-31,True,No Response,,46.11
+M01228,mid_market,2026-01-31,False,None,,265.56
+M01653,small_business,2026-01-31,True,None,,68.05
+M01498,small_business,2026-01-31,True,None,,69.22
+M00818,small_business,2026-01-31,True,No Response,,78.93
+M00134,mid_market,2026-01-31,False,None,,229.56
+M02552,freelancer,2026-01-31,True,No Response,,47.67
+M01851,freelancer,2026-01-31,True,None,,35.63
+M01903,freelancer,2026-01-31,True,No Response,,42.08
+M00036,startup,2026-01-31,True,No Response,,79.73
+M00726,small_business,2026-02-01,True,Cashfree,,65.95
+M00959,small_business,2026-02-01,True,No Response,,66.94
+M00651,freelancer,2026-02-01,True,No Response,,40.21
+M02247,mid_market,2026-02-01,False,No Response,,216.78
+M02878,startup,2026-02-01,True,No Response,,61.49
+M02774,freelancer,2026-02-01,True,None,,57.5
+M00242,startup,2026-02-01,True,Cashfree,,82.24
+M02608,mid_market,2026-02-01,False,No Response,,263.65
+M02520,small_business,2026-02-01,True,None,,78.09
+M01345,small_business,2026-02-01,True,None,,67.4
+M01989,startup,2026-02-01,True,Cashfree,,56.73
+M00021,startup,2026-02-01,True,None,,77.4
+M00071,small_business,2026-02-01,True,No Response,,42.92
+M00836,small_business,2026-02-01,True,No Response,,48.79
+M00408,enterprise,2026-02-02,False,None,,882.26
+M00561,small_business,2026-02-02,True,Cashfree,,60.09
+M01641,startup,2026-02-02,True,No Response,,85.88
+M02607,small_business,2026-02-02,True,PayU,,61.44
+M02457,small_business,2026-02-02,True,None,,65.46
+M01972,freelancer,2026-02-02,True,None,,43.56
+M00700,freelancer,2026-02-02,True,No Response,,48.2
+M01352,startup,2026-02-02,True,No Response,,64.92
+M01030,startup,2026-02-02,True,PayU,,63.92
+M02987,freelancer,2026-02-02,True,None,,47.02
+M00432,freelancer,2026-02-02,True,Cashfree,,46.09
+M00042,startup,2026-02-02,True,Cashfree,,74.98
+M00609,small_business,2026-02-02,True,Cashfree,,76.32
+M00166,freelancer,2026-02-02,True,PayU,,34.67
+M01461,freelancer,2026-02-02,True,None,,46.89
+M02702,small_business,2026-02-03,True,PayU,,54.6
+M01097,startup,2026-02-03,True,Cashfree,,85.85
+M01725,startup,2026-02-03,True,No Response,M01350,56.79
+M00109,freelancer,2026-02-03,True,None,,41.5
+M02345,enterprise,2026-02-03,False,No Response,,947.65
+M02112,small_business,2026-02-03,True,Cashfree,,64.56
+M00289,mid_market,2026-02-03,False,No Response,,248.06
+M00960,mid_market,2026-02-03,False,Cashfree,,219.23
+M01015,freelancer,2026-02-03,True,Cashfree,,40.89
+M00354,freelancer,2026-02-03,True,Cashfree,M01129,44.97
+M00629,freelancer,2026-02-03,True,Cashfree,,56.51
+M02919,freelancer,2026-02-04,True,No Response,,41.87
+M02606,freelancer,2026-02-04,True,No Response,,43.15
+M01147,freelancer,2026-02-04,True,No Response,M01259,40.46
+M01845,small_business,2026-02-04,True,No Response,M02103,61.65
+M00688,small_business,2026-02-04,True,Cashfree,,49.41
+M00600,small_business,2026-02-04,True,Cashfree,M01053,67.64
+M01117,freelancer,2026-02-04,True,None,M00429,58.93
+M01727,freelancer,2026-02-04,True,No Response,,43.65
+M01196,startup,2026-02-04,True,No Response,,62.66
+M01758,small_business,2026-02-04,True,Cashfree,,49.12
+M00488,small_business,2026-02-04,True,No Response,M02149,59.54
+M01209,small_business,2026-02-04,True,None,,61.74
+M00101,freelancer,2026-02-04,True,No Response,,36.09
+M02074,small_business,2026-02-04,True,No Response,,53.84
+M02730,small_business,2026-02-04,True,PayU,,62.93
+M00266,small_business,2026-02-04,True,Cashfree,M01455,42.02
+M01241,small_business,2026-02-04,True,Cashfree,,55.19
+M00483,small_business,2026-02-04,True,PayU,,58.64
+M02329,small_business,2026-02-05,True,None,,45.35
+M02620,freelancer,2026-02-05,True,None,,41.47
+M02254,small_business,2026-02-05,True,No Response,,71.72
+M02120,small_business,2026-02-05,True,None,,76.5
+M02085,small_business,2026-02-05,True,None,M02310,58.01
+M02084,freelancer,2026-02-05,True,None,M01524,45.58
+M01945,small_business,2026-02-05,True,Cashfree,,71.0
+M01128,mid_market,2026-02-05,False,None,,242.9
+M01892,freelancer,2026-02-05,True,No Response,,58.75
+M00098,small_business,2026-02-05,True,None,,68.79
+M00811,small_business,2026-02-05,True,Cashfree,,62.75
+M01960,small_business,2026-02-05,True,Cashfree,,61.17
+M02690,startup,2026-02-05,True,Cashfree,,71.4
+M00192,small_business,2026-02-05,True,No Response,,65.23
+M01155,freelancer,2026-02-05,True,Cashfree,,36.41
+M00714,small_business,2026-02-05,True,Cashfree,M02155,69.81
+M02570,small_business,2026-02-05,True,Cashfree,,58.4
+M02500,freelancer,2026-02-05,True,No Response,,39.5
+M01361,small_business,2026-02-05,True,Cashfree,,63.03
+M02752,small_business,2026-02-06,True,No Response,,56.81
+M00280,freelancer,2026-02-06,True,PayU,M01831,48.51
+M00313,small_business,2026-02-06,True,Cashfree,,66.23
+M02913,small_business,2026-02-06,True,Cashfree,,62.08
+M02514,freelancer,2026-02-06,True,No Response,,44.3
+M00648,small_business,2026-02-06,True,PayU,,74.32
+M01744,freelancer,2026-02-06,True,No Response,,48.16
+M00214,startup,2026-02-06,True,No Response,M00744,57.32
+M00988,small_business,2026-02-07,True,Cashfree,,58.64
+M02562,small_business,2026-02-07,True,PayU,,52.08
+M00040,freelancer,2026-02-07,True,No Response,,53.22
+M00559,startup,2026-02-07,True,No Response,,72.96
+M00224,freelancer,2026-02-07,True,Cashfree,,46.55
+M02086,small_business,2026-02-07,True,PayU,,48.01
+M01592,freelancer,2026-02-07,True,No Response,M02098,53.78
+M02673,small_business,2026-02-07,True,None,,50.78
+M00747,freelancer,2026-02-07,True,No Response,,47.24
+M00728,startup,2026-02-07,True,No Response,,64.34
+M00883,small_business,2026-02-07,True,None,,38.61
+M00153,mid_market,2026-02-07,False,None,,220.77
+M00957,startup,2026-02-07,True,No Response,,73.92
+M00245,enterprise,2026-02-07,False,None,,731.04
+M02251,small_business,2026-02-07,True,None,,64.96
+M00252,freelancer,2026-02-07,True,Cashfree,,44.83
+M00090,small_business,2026-02-08,True,PayU,,51.41
+M02743,startup,2026-02-08,True,None,,64.04
+M02001,mid_market,2026-02-08,False,None,,212.51
+M02418,small_business,2026-02-08,True,No Response,M00798,67.46
+M01594,small_business,2026-02-08,True,None,,53.03
+M02861,freelancer,2026-02-08,True,No Response,,41.01
+M01874,startup,2026-02-08,True,No Response,,73.48
+M01567,small_business,2026-02-08,True,No Response,,70.22
+M00398,small_business,2026-02-08,True,None,,62.99
+M02474,freelancer,2026-02-08,True,Cashfree,,47.38
+M02328,freelancer,2026-02-08,True,None,,47.64
+M01212,freelancer,2026-02-08,True,No Response,M02693,58.69
+M00417,mid_market,2026-02-09,False,No Response,,247.71
+M02264,startup,2026-02-09,True,No Response,,68.7
+M02113,small_business,2026-02-09,True,No Response,,58.56
+M02821,small_business,2026-02-09,True,Cashfree,,62.66
+M02094,freelancer,2026-02-09,True,Cashfree,,29.04
+M00184,freelancer,2026-02-09,True,No Response,,54.09
+M00146,mid_market,2026-02-09,False,None,,263.53
+M01929,startup,2026-02-09,True,Cashfree,,66.63
+M01652,mid_market,2026-02-09,False,PayU,,317.0
+M02977,mid_market,2026-02-09,False,No Response,,263.91
+M02198,mid_market,2026-02-09,False,No Response,,312.4
+M01540,startup,2026-02-09,True,No Response,,67.13
+M02789,mid_market,2026-02-09,False,Cashfree,,274.41
+M01348,freelancer,2026-02-09,True,Cashfree,,47.93
+M01039,small_business,2026-02-09,True,No Response,,55.84
+M02778,freelancer,2026-02-09,True,No Response,,34.79
+M01262,startup,2026-02-09,True,Cashfree,,73.84
+M02070,mid_market,2026-02-10,False,PayU,,212.31
+M00420,freelancer,2026-02-10,True,None,,43.23
+M02476,startup,2026-02-10,True,Cashfree,,91.65
+M02093,freelancer,2026-02-10,True,Cashfree,,36.73
+M01195,small_business,2026-02-10,True,Cashfree,,73.24
+M02852,small_business,2026-02-10,True,No Response,,73.52
+M01573,freelancer,2026-02-11,True,No Response,,40.45
+M02758,freelancer,2026-02-11,True,None,,42.39
+M00852,freelancer,2026-02-11,True,Cashfree,,44.87
+M01934,small_business,2026-02-11,True,Cashfree,,68.11
+M01771,freelancer,2026-02-11,True,No Response,,41.1
+M00824,mid_market,2026-02-11,False,None,,236.07
+M01066,startup,2026-02-11,True,Cashfree,,62.95
+M01368,freelancer,2026-02-11,True,PayU,,38.74
+M01164,startup,2026-02-11,True,Cashfree,,77.57
+M01142,small_business,2026-02-11,True,Cashfree,,52.89
+M02756,startup,2026-02-11,True,PayU,,63.45
+M02189,freelancer,2026-02-11,True,Cashfree,,45.76
+M00312,small_business,2026-02-11,True,No Response,,63.8
+M02276,mid_market,2026-02-11,False,None,,241.63
+M00803,freelancer,2026-02-12,True,No Response,,40.22
+M02768,mid_market,2026-02-12,False,None,M01073,304.47
+M02779,small_business,2026-02-12,True,No Response,M02002,52.69
+M02986,freelancer,2026-02-12,True,No Response,,43.47
+M02548,startup,2026-02-12,True,Cashfree,M00799,61.4
+M02231,startup,2026-02-12,True,PayU,,82.52
+M02305,small_business,2026-02-12,True,Cashfree,,58.27
+M01197,freelancer,2026-02-12,True,PayU,,47.09
+M02829,freelancer,2026-02-12,True,No Response,,46.22
+M00567,small_business,2026-02-12,True,No Response,,62.09
+M00410,freelancer,2026-02-12,True,Cashfree,M02030,45.24
+M01624,small_business,2026-02-12,True,Cashfree,,66.79
+M02755,small_business,2026-02-12,True,Cashfree,,62.1
+M02831,enterprise,2026-02-12,False,PayU,,1027.86
+M02294,small_business,2026-02-13,True,No Response,,51.94
+M01738,freelancer,2026-02-13,True,Cashfree,,43.26
+M01694,freelancer,2026-02-13,True,Cashfree,,26.72
+M00140,freelancer,2026-02-13,True,Cashfree,M01853,42.25
+M01062,small_business,2026-02-13,True,Cashfree,M00777,59.69
+M00971,small_business,2026-02-13,True,Cashfree,,59.17
+M00137,small_business,2026-02-13,True,Cashfree,,65.77
+M01568,mid_market,2026-02-13,False,No Response,,256.81
+M00360,mid_market,2026-02-13,False,None,,286.61
+M02711,startup,2026-02-13,True,Cashfree,,66.48
+M00128,startup,2026-02-13,True,Cashfree,,56.44
+M02467,small_business,2026-02-13,True,Cashfree,,65.28
+M00277,startup,2026-02-14,True,Cashfree,,74.55
+M00310,startup,2026-02-14,True,No Response,,68.42
+M00783,enterprise,2026-02-14,False,No Response,,893.21
+M02513,small_business,2026-02-14,True,Cashfree,,65.65
+M01668,small_business,2026-02-14,True,Cashfree,,45.47
+M00833,small_business,2026-02-14,True,No Response,,58.96
+M02445,startup,2026-02-14,True,No Response,,80.78
+M02104,startup,2026-02-14,True,PayU,,68.92
+M02101,startup,2026-02-14,True,None,,83.85
+M01466,startup,2026-02-15,True,PayU,,78.96
+M00440,freelancer,2026-02-15,True,None,,47.34
+M00396,mid_market,2026-02-15,False,None,,256.39
+M00802,startup,2026-02-15,True,Cashfree,,83.65
+M00254,freelancer,2026-02-15,True,Cashfree,,50.71
+M01754,startup,2026-02-15,True,None,M02776,65.11
+M00241,freelancer,2026-02-15,True,None,,45.6
+M00581,freelancer,2026-02-15,True,Cashfree,M02568,45.08
+M00610,small_business,2026-02-16,True,PayU,,54.08
+M00391,freelancer,2026-02-16,True,No Response,,46.28
+M01156,freelancer,2026-02-16,True,Cashfree,,40.74
+M02594,small_business,2026-02-16,True,No Response,,47.34
+M01981,freelancer,2026-02-16,True,None,,49.77
+M00433,freelancer,2026-02-16,True,Cashfree,M00043,37.29
+M02449,small_business,2026-02-16,True,No Response,,42.37
+M01734,freelancer,2026-02-16,True,None,,45.2
+M01482,small_business,2026-02-16,True,None,,44.93
+M02473,freelancer,2026-02-16,True,No Response,,44.18
+M01172,freelancer,2026-02-16,True,No Response,M02900,43.84
+M00653,small_business,2026-02-16,True,PayU,,53.37
+M00060,freelancer,2026-02-16,True,No Response,,36.42
+M02144,startup,2026-02-16,True,Cashfree,,93.2
+M01939,small_business,2026-02-16,True,PayU,,41.52
+M02895,small_business,2026-02-16,True,PayU,,49.34
+M01447,small_business,2026-02-17,True,Cashfree,,63.54
+M01158,small_business,2026-02-17,True,No Response,,50.21
+M01150,mid_market,2026-02-17,False,No Response,,239.07
+M00533,enterprise,2026-02-17,False,None,,890.14
+M01116,freelancer,2026-02-17,True,No Response,,52.53
+M01857,startup,2026-02-17,True,None,,76.67
+M02917,freelancer,2026-02-17,True,Cashfree,,38.46
+M02222,small_business,2026-02-17,True,No Response,,57.97
+M02135,small_business,2026-02-17,True,Cashfree,,58.72
+M01985,freelancer,2026-02-17,True,Cashfree,,46.89
+M02244,freelancer,2026-02-17,True,No Response,,41.51
+M01978,freelancer,2026-02-17,True,Cashfree,,54.59
+M00868,small_business,2026-02-17,True,Cashfree,,49.66
+M02738,small_business,2026-02-17,True,Cashfree,,60.67
+M01093,freelancer,2026-02-17,True,No Response,,34.38
+M02790,freelancer,2026-02-18,True,None,M00422,56.22
+M00142,small_business,2026-02-18,True,No Response,,72.97
+M02864,startup,2026-02-18,True,No Response,,78.14
+M02978,startup,2026-02-18,True,PayU,,62.28
+M01500,freelancer,2026-02-18,True,PayU,,45.13
+M01707,mid_market,2026-02-18,False,None,,207.36
+M00315,small_business,2026-02-18,True,No Response,,56.81
+M01000,startup,2026-02-18,True,Cashfree,,76.53
+M01398,small_business,2026-02-18,True,No Response,,59.26
+M01359,enterprise,2026-02-18,False,No Response,,812.21
+M01639,freelancer,2026-02-19,True,Cashfree,,41.49
+M00394,freelancer,2026-02-19,True,Cashfree,,55.42
+M02269,startup,2026-02-19,True,None,,73.15
+M00684,small_business,2026-02-19,True,No Response,,64.42
+M00907,freelancer,2026-02-19,True,Cashfree,,37.96
+M02626,startup,2026-02-19,True,No Response,,77.02
+M02142,small_business,2026-02-19,True,Cashfree,,58.46
+M02171,mid_market,2026-02-19,False,None,,183.68
+M02716,small_business,2026-02-19,True,Cashfree,,57.67
+M02659,freelancer,2026-02-19,True,Cashfree,,48.96
+M00113,small_business,2026-02-20,True,No Response,,61.8
+M02336,startup,2026-02-20,True,No Response,,75.6
+M01837,freelancer,2026-02-20,True,No Response,M00812,41.92
+M01790,startup,2026-02-20,True,No Response,,62.53
+M01018,small_business,2026-02-20,True,None,,61.12
+M00160,small_business,2026-02-20,True,No Response,,66.05
+M02490,small_business,2026-02-20,True,Cashfree,,64.23
+M00114,startup,2026-02-20,True,No Response,,47.21
+M00844,startup,2026-02-20,True,PayU,,60.07
+M01678,startup,2026-02-20,True,No Response,,77.24
+M01469,small_business,2026-02-20,True,Cashfree,,66.28
+M00492,small_business,2026-02-20,True,Cashfree,,71.05
+M00284,freelancer,2026-02-20,True,Cashfree,M02232,41.38
+M00891,startup,2026-02-20,True,Cashfree,,65.06
+M01587,freelancer,2026-02-20,True,Cashfree,,39.52
+M02225,startup,2026-02-20,True,No Response,,84.25
+M02042,small_business,2026-02-20,True,Cashfree,,51.3
+M00938,freelancer,2026-02-20,True,No Response,,43.82
+M02567,enterprise,2026-02-20,False,No Response,M01146,796.34
+M00589,startup,2026-02-20,True,Cashfree,,78.23
+M02273,freelancer,2026-02-20,True,No Response,,43.96
+M01040,small_business,2026-02-21,True,No Response,,63.7
+M01065,freelancer,2026-02-21,True,No Response,,43.68
+M00333,small_business,2026-02-21,True,Cashfree,,64.04
+M02537,freelancer,2026-02-21,True,Cashfree,M00515,50.22
+M02035,mid_market,2026-02-21,False,None,,289.32
+M00863,small_business,2026-02-21,True,Cashfree,M01893,64.34
+M02459,startup,2026-02-21,True,PayU,,76.21
+M00347,freelancer,2026-02-21,True,Cashfree,M00876,51.42
+M02983,small_business,2026-02-21,True,No Response,,56.94
+M02724,enterprise,2026-02-21,False,None,,926.92
+M02367,startup,2026-02-21,True,No Response,,84.81
+M02685,small_business,2026-02-21,True,No Response,,69.08
+M02616,small_business,2026-02-21,True,No Response,,57.93
+M00730,small_business,2026-02-21,True,No Response,,52.11
+M01303,freelancer,2026-02-21,True,PayU,,56.3
+M01757,startup,2026-02-21,True,Cashfree,,67.58
+M00557,freelancer,2026-02-21,True,Cashfree,,44.32
+M02392,freelancer,2026-02-21,True,PayU,,38.88
+M02064,mid_market,2026-02-22,False,No Response,,224.23
+M02061,small_business,2026-02-22,True,No Response,,57.0
+M00213,small_business,2026-02-22,True,No Response,,42.6
+M01287,small_business,2026-02-22,True,Cashfree,,52.92
+M02843,mid_market,2026-02-22,False,Cashfree,,234.69
+M02037,freelancer,2026-02-22,True,None,,42.89
+M00584,small_business,2026-02-22,True,No Response,,62.88
+M01010,small_business,2026-02-22,True,Cashfree,,47.88
+M00709,freelancer,2026-02-22,True,No Response,,47.32
+M00545,enterprise,2026-02-22,False,Cashfree,,694.16
+M00843,small_business,2026-02-22,True,Cashfree,,75.09
+M01708,freelancer,2026-02-22,True,None,,46.7
+M01932,mid_market,2026-02-22,False,None,M00612,242.33
+M01713,freelancer,2026-02-22,True,PayU,,40.49
+M00012,small_business,2026-02-22,True,None,,57.29
+M00248,small_business,2026-02-22,True,No Response,,65.47
+M02739,mid_market,2026-02-23,False,No Response,,238.83
+M02628,freelancer,2026-02-23,True,No Response,,31.49
+M01572,startup,2026-02-23,True,None,,61.6
+M01290,mid_market,2026-02-23,False,PayU,,281.6
+M01990,freelancer,2026-02-23,True,No Response,,51.53
+M00402,freelancer,2026-02-23,True,PayU,,43.51
+M00045,enterprise,2026-02-23,False,No Response,,638.59
+M01884,small_business,2026-02-23,True,No Response,,58.93
+M00634,freelancer,2026-02-23,True,No Response,,60.96
+M00585,freelancer,2026-02-23,True,PayU,,39.15
+M01846,small_business,2026-02-23,True,None,,52.49
+M02255,startup,2026-02-23,True,No Response,,86.79
+M00176,startup,2026-02-23,True,Cashfree,,62.35
+M02304,small_business,2026-02-23,True,Cashfree,M01654,60.35
+M02851,small_business,2026-02-24,True,None,,84.43
+M00718,enterprise,2026-02-24,False,Cashfree,M02017,1039.84
+M01530,enterprise,2026-02-24,False,None,,918.46
+M00916,freelancer,2026-02-24,True,PayU,M00107,46.94
+M02507,startup,2026-02-24,True,Cashfree,,52.73
+M02346,small_business,2026-02-24,True,Cashfree,,53.59
+M00737,freelancer,2026-02-24,True,No Response,,49.73
+M01691,startup,2026-02-24,True,No Response,,72.33
+M01304,small_business,2026-02-24,True,Cashfree,,54.69
+M00390,small_business,2026-02-24,True,No Response,,55.56
+M01077,freelancer,2026-02-24,True,No Response,,35.14
+M00327,small_business,2026-02-24,True,No Response,,71.83
+M01583,small_business,2026-02-24,True,No Response,M01103,54.53
+M01780,freelancer,2026-02-25,True,None,M00676,35.78
+M00215,freelancer,2026-02-25,True,No Response,,50.61
+M00031,small_business,2026-02-25,True,Cashfree,,52.78
+M01649,freelancer,2026-02-25,True,Cashfree,,33.22
+M00970,small_business,2026-02-25,True,Cashfree,,50.47
+M01983,freelancer,2026-02-25,True,Cashfree,,47.45
+M02455,mid_market,2026-02-25,False,Cashfree,M02976,243.94
+M02439,freelancer,2026-02-25,True,PayU,M00159,52.43
+M00344,enterprise,2026-02-25,False,None,,891.54
+M00461,small_business,2026-02-25,True,None,,70.43
+M01502,freelancer,2026-02-25,True,No Response,,50.37
+M01456,small_business,2026-02-25,True,Cashfree,,65.7
+M02141,enterprise,2026-02-25,False,No Response,,1137.83
+M00553,freelancer,2026-02-26,True,No Response,,47.65
+M00664,freelancer,2026-02-26,True,No Response,,27.92
+M02333,small_business,2026-02-26,True,PayU,,53.32
+M02504,small_business,2026-02-26,True,None,,66.17
+M02597,freelancer,2026-02-26,True,No Response,,38.97
+M00666,enterprise,2026-02-26,False,No Response,,596.67
+M01060,small_business,2026-02-26,True,No Response,,60.42
+M00862,freelancer,2026-02-26,True,No Response,,47.77
+M00438,small_business,2026-02-26,True,Cashfree,,63.89
+M02989,startup,2026-02-26,True,None,,74.34
+M00825,startup,2026-02-26,True,No Response,,67.0
+M02075,freelancer,2026-02-26,True,PayU,,52.2
+M00608,small_business,2026-02-26,True,No Response,,47.83
+M01947,freelancer,2026-02-26,True,None,,44.16
+M00480,mid_market,2026-02-26,False,Cashfree,,258.7
+M00963,startup,2026-02-27,True,Cashfree,M02042,63.86
+M01974,mid_market,2026-02-27,False,None,,238.01
+M00748,freelancer,2026-02-27,True,None,,48.6
+M00057,startup,2026-02-27,True,None,,77.21
+M00363,startup,2026-02-27,True,Cashfree,,82.45
+M01873,freelancer,2026-02-27,True,None,,36.65
+M01107,startup,2026-02-27,True,No Response,,81.97
+M02175,small_business,2026-02-27,True,No Response,,67.76
+M02099,freelancer,2026-02-27,True,No Response,,45.97
+M00027,startup,2026-02-27,True,No Response,,69.81
+M02666,small_business,2026-02-27,True,No Response,,60.76
+M01617,small_business,2026-02-27,True,No Response,,43.73
+M00690,small_business,2026-02-27,True,None,,64.36
+M02246,startup,2026-02-27,True,No Response,,59.98
+M00834,freelancer,2026-02-28,True,No Response,,46.7
+M02780,small_business,2026-02-28,True,No Response,,49.33
+M01006,small_business,2026-02-28,True,No Response,,64.16
+M01827,enterprise,2026-02-28,False,No Response,,1159.14
+M01344,small_business,2026-02-28,True,No Response,,48.64
+M01695,small_business,2026-02-28,True,No Response,,62.17
+M00930,startup,2026-02-28,True,Cashfree,,60.05
+M01888,freelancer,2026-03-01,True,Cashfree,,58.88
+M01875,small_business,2026-03-01,True,None,,72.5
+M00262,small_business,2026-03-01,True,No Response,,64.18
+M02942,freelancer,2026-03-01,True,No Response,,43.14
+M01545,freelancer,2026-03-01,True,Cashfree,,40.79
+M00773,freelancer,2026-03-01,True,Cashfree,,46.29
+M02415,small_business,2026-03-01,True,PayU,,61.58
+M02899,startup,2026-03-01,True,No Response,,75.51
+M02151,startup,2026-03-01,True,No Response,M01757,66.62
+M00274,small_business,2026-03-01,True,PayU,,57.38
+M02773,small_business,2026-03-01,True,None,,53.35
+M01621,mid_market,2026-03-01,False,None,,297.14
+M02424,startup,2026-03-01,True,Cashfree,,76.01
+M01565,startup,2026-03-01,True,None,,47.48
+M02053,freelancer,2026-03-01,True,No Response,M02917,47.55
+M01471,freelancer,2026-03-02,True,PayU,,50.73
+M01658,startup,2026-03-02,True,Cashfree,,76.35
+M01364,small_business,2026-03-02,True,PayU,,40.19
+M01297,small_business,2026-03-02,True,PayU,,58.96
+M01552,small_business,2026-03-02,True,Cashfree,M00543,43.15
+M01465,small_business,2026-03-02,True,No Response,,55.33
+M02487,small_business,2026-03-02,True,None,,47.36
+M00865,freelancer,2026-03-02,True,None,,52.46
+M02089,small_business,2026-03-02,True,No Response,,65.27
+M02501,small_business,2026-03-02,True,Cashfree,,71.0
+M02890,freelancer,2026-03-02,True,Cashfree,,48.0
+M00972,startup,2026-03-02,True,None,,56.45
+M01723,enterprise,2026-03-03,False,None,,1199.88
+M00023,freelancer,2026-03-03,True,None,M00314,40.26
+M01296,small_business,2026-03-03,True,None,,54.99
+M02143,freelancer,2026-03-03,True,None,,49.49
+M02696,small_business,2026-03-03,True,PayU,,48.67
+M00067,freelancer,2026-03-03,True,No Response,,38.74
+M00968,freelancer,2026-03-03,True,PayU,,36.3
+M01069,freelancer,2026-03-03,True,None,,36.17
+M00199,small_business,2026-03-03,True,No Response,,66.22
+M00741,small_business,2026-03-03,True,No Response,,48.72
+M02160,startup,2026-03-03,True,Cashfree,,60.84
+M01414,small_business,2026-03-03,True,Cashfree,,71.95
+M02227,freelancer,2026-03-03,True,No Response,,38.55
+M02249,startup,2026-03-03,True,No Response,,67.1
+M02341,startup,2026-03-03,True,No Response,,75.63
+M01096,enterprise,2026-03-03,False,Cashfree,,695.9
+M00720,mid_market,2026-03-04,False,PayU,,275.56
+M00643,small_business,2026-03-04,True,Cashfree,,61.0
+M01232,freelancer,2026-03-04,True,No Response,,36.99
+M01631,enterprise,2026-03-04,False,None,M01777,820.1
+M01642,freelancer,2026-03-04,True,None,,37.36
+M02321,startup,2026-03-04,True,No Response,,95.02
+M00141,startup,2026-03-04,True,No Response,,75.56
+M00437,enterprise,2026-03-04,False,None,,854.64
+M00637,startup,2026-03-04,True,Cashfree,,65.94
+M02159,startup,2026-03-04,True,PayU,,85.42
+M00093,startup,2026-03-04,True,None,,70.6
+M01413,startup,2026-03-04,True,No Response,M02815,64.83
+M00984,freelancer,2026-03-04,True,No Response,,52.98
+M00698,freelancer,2026-03-05,True,No Response,,54.05
+M02732,freelancer,2026-03-05,True,None,,40.32
+M01517,startup,2026-03-05,True,Cashfree,,87.36
+M02975,small_business,2026-03-05,True,No Response,M01186,58.69
+M00912,freelancer,2026-03-05,True,None,,38.02
+M00715,startup,2026-03-05,True,Cashfree,,78.94
+M00486,freelancer,2026-03-05,True,PayU,,45.66
+M00237,startup,2026-03-05,True,No Response,,71.4
+M01526,small_business,2026-03-05,True,No Response,,59.7
+M02750,small_business,2026-03-05,True,None,,65.95
+M00356,enterprise,2026-03-05,False,No Response,,1038.53
+M02885,freelancer,2026-03-06,True,No Response,,36.02
+M01690,enterprise,2026-03-06,False,No Response,M02633,976.57
+M01406,mid_market,2026-03-06,False,Cashfree,,282.21
+M00779,small_business,2026-03-06,True,PayU,,61.87
+M00964,small_business,2026-03-06,True,No Response,,69.05
+M02665,mid_market,2026-03-06,False,None,,212.2
+M01035,startup,2026-03-06,True,Cashfree,,60.02
+M01823,freelancer,2026-03-06,True,PayU,,33.26
+M00191,freelancer,2026-03-06,True,Cashfree,,35.32
+M01897,small_business,2026-03-06,True,Cashfree,,67.44
+M01625,small_business,2026-03-07,True,No Response,,53.99
+M00152,freelancer,2026-03-07,True,No Response,,49.87
+M02063,freelancer,2026-03-07,True,No Response,,33.63
+M01373,startup,2026-03-07,True,None,,78.0
+M02178,freelancer,2026-03-07,True,No Response,M00971,45.92
+M01198,freelancer,2026-03-07,True,No Response,,40.9
+M02398,small_business,2026-03-07,True,PayU,,45.88
+M00508,freelancer,2026-03-07,True,Cashfree,,47.75
+M00840,startup,2026-03-07,True,No Response,,79.71
+M00337,freelancer,2026-03-07,True,Cashfree,,49.81
+M01760,small_business,2026-03-07,True,None,M02999,53.55
+M00135,enterprise,2026-03-07,False,No Response,,898.81
+M01975,freelancer,2026-03-07,True,Cashfree,M01507,26.85
+M00056,mid_market,2026-03-07,False,None,M00513,245.21
+M01199,startup,2026-03-08,True,No Response,,73.27
+M02291,small_business,2026-03-08,True,No Response,,76.1
+M01765,startup,2026-03-08,True,Cashfree,,54.68
+M02432,small_business,2026-03-08,True,Cashfree,,53.63
+M01169,enterprise,2026-03-08,False,PayU,,1009.2
+M02653,freelancer,2026-03-08,True,Cashfree,,50.68
+M01843,small_business,2026-03-08,True,No Response,,63.48
+M02951,freelancer,2026-03-08,True,No Response,,48.22
+M00050,freelancer,2026-03-08,True,Cashfree,,41.79
+M00091,mid_market,2026-03-08,False,None,,304.14
+M02010,mid_market,2026-03-08,False,None,M02241,255.32
+M01750,freelancer,2026-03-08,True,No Response,,68.82
+M02306,small_business,2026-03-08,True,PayU,,65.39
+M02624,enterprise,2026-03-08,False,No Response,,832.31
+M00212,small_business,2026-03-09,True,No Response,,57.46
+M02214,small_business,2026-03-09,True,No Response,,41.1
+M01083,startup,2026-03-09,True,None,,71.58
+M00448,startup,2026-03-09,True,No Response,,58.79
+M02453,freelancer,2026-03-09,True,No Response,,43.0
+M01411,small_business,2026-03-09,True,PayU,,63.96
+M00490,small_business,2026-03-09,True,No Response,,64.03
+M02003,mid_market,2026-03-09,False,No Response,,262.56
+M02206,startup,2026-03-09,True,Cashfree,,72.21
+M02754,freelancer,2026-03-09,True,Cashfree,,47.51
+M00574,small_business,2026-03-09,True,No Response,,67.12
+M00305,freelancer,2026-03-09,True,Cashfree,,38.33
+M02563,freelancer,2026-03-10,True,No Response,,42.02
+M02009,startup,2026-03-10,True,Cashfree,,60.48
+M01501,small_business,2026-03-10,True,No Response,,63.86
+M01685,startup,2026-03-10,True,None,,77.87
+M02995,enterprise,2026-03-10,False,None,,984.33
+M01900,small_business,2026-03-10,True,None,,60.02
+M02395,small_business,2026-03-10,True,No Response,M00637,51.2
+M02320,freelancer,2026-03-10,True,No Response,,17.64
+M01648,small_business,2026-03-10,True,Cashfree,,57.05
+M00764,small_business,2026-03-10,True,Cashfree,,51.79
+M01977,small_business,2026-03-10,True,Cashfree,,52.23
+M00069,small_business,2026-03-10,True,No Response,,60.02
+M02223,freelancer,2026-03-10,True,PayU,,47.88
+M01522,small_business,2026-03-10,True,Cashfree,,61.25
+M02330,freelancer,2026-03-11,True,Cashfree,,49.21
+M00760,small_business,2026-03-11,True,No Response,,72.35
+M02242,enterprise,2026-03-11,False,No Response,,991.49
+M01111,small_business,2026-03-11,True,Cashfree,,41.67
+M01767,startup,2026-03-11,True,No Response,M00445,63.05
+M02375,small_business,2026-03-11,True,Cashfree,,69.97
+M01442,freelancer,2026-03-11,True,No Response,,31.67
+M00058,freelancer,2026-03-11,True,Cashfree,,34.11
+M00297,small_business,2026-03-12,True,Cashfree,M00691,50.13
+M02436,freelancer,2026-03-12,True,No Response,,56.36
+M00235,freelancer,2026-03-12,True,None,,44.36
+M01586,freelancer,2026-03-12,True,No Response,,37.45
+M02875,small_business,2026-03-12,True,No Response,,54.26
+M01971,enterprise,2026-03-12,False,No Response,,617.07
+M01134,mid_market,2026-03-12,False,None,,239.78
+M02944,small_business,2026-03-12,True,Cashfree,,63.82
+M02686,startup,2026-03-12,True,Cashfree,,83.65
+M01937,mid_market,2026-03-12,False,None,,294.62
+M02674,enterprise,2026-03-12,False,No Response,,737.71
+M01189,small_business,2026-03-12,True,Cashfree,M01639,59.34
+M01655,small_business,2026-03-12,True,Cashfree,,62.83
+M00409,freelancer,2026-03-12,True,No Response,M01539,47.53
+M02857,freelancer,2026-03-12,True,Cashfree,,45.63
+M00712,enterprise,2026-03-13,False,None,,557.45
+M02866,startup,2026-03-13,True,No Response,,55.99
+M01114,startup,2026-03-13,True,None,,76.11
+M00323,small_business,2026-03-13,True,No Response,,42.06
+M01025,freelancer,2026-03-13,True,Cashfree,,41.17
+M02979,freelancer,2026-03-13,True,None,,41.7
+M00291,small_business,2026-03-13,True,No Response,,61.63
+M01835,small_business,2026-03-13,True,Cashfree,,51.03
+M02855,mid_market,2026-03-13,False,Cashfree,,298.65
+M01781,freelancer,2026-03-13,True,None,,49.82
+M01001,freelancer,2026-03-13,True,No Response,,53.95
+M01280,startup,2026-03-13,True,No Response,,70.15
+M00848,freelancer,2026-03-13,True,No Response,,44.74
+M02542,startup,2026-03-13,True,No Response,,65.72
+M01622,enterprise,2026-03-13,False,No Response,,945.49
+M00925,small_business,2026-03-14,True,No Response,,52.74
+M01193,small_business,2026-03-14,True,Cashfree,,48.68
+M00919,small_business,2026-03-14,True,No Response,,68.99
+M00162,small_business,2026-03-14,True,No Response,,69.85
+M02036,small_business,2026-03-14,True,None,,58.62
+M00403,startup,2026-03-14,True,None,,44.55
+M00652,freelancer,2026-03-14,True,Cashfree,,36.51
+M01506,freelancer,2026-03-14,True,Cashfree,,47.72
+M02838,startup,2026-03-14,True,No Response,,67.17
+M02464,freelancer,2026-03-15,True,PayU,,51.7
+M00973,freelancer,2026-03-15,True,None,M01314,45.36
+M02938,small_business,2026-03-15,True,Cashfree,,69.81
+M00922,startup,2026-03-15,True,Cashfree,,71.49
+M01374,small_business,2026-03-15,True,No Response,,55.92
+M02533,freelancer,2026-03-15,True,No Response,,42.56
+M02684,freelancer,2026-03-15,True,PayU,,49.43
+M01701,small_business,2026-03-15,True,No Response,,69.14
+M02830,freelancer,2026-03-15,True,Cashfree,,35.93
+M01992,freelancer,2026-03-15,True,No Response,,40.66
+M02615,freelancer,2026-03-15,True,Cashfree,,32.24
+M00412,startup,2026-03-15,True,None,,67.71
+M01353,small_business,2026-03-15,True,PayU,,62.01
+M02720,small_business,2026-03-15,True,Cashfree,,50.54
+M01558,small_business,2026-03-15,True,PayU,,67.51
+M02092,mid_market,2026-03-15,False,None,,277.19
+M00797,small_business,2026-03-16,True,Cashfree,,56.64
+M00763,mid_market,2026-03-16,False,No Response,,256.65
+M00910,small_business,2026-03-16,True,Cashfree,M02921,65.11
+M02908,small_business,2026-03-16,True,None,,56.92
+M00502,startup,2026-03-16,True,No Response,M02055,63.14
+M00186,freelancer,2026-03-16,True,No Response,,47.35
+M02183,startup,2026-03-16,True,PayU,,63.57
+M00143,startup,2026-03-16,True,No Response,,75.12
+M02109,small_business,2026-03-16,True,Cashfree,,55.3
+M01548,freelancer,2026-03-16,True,No Response,,46.66
+M00258,freelancer,2026-03-16,True,Cashfree,M00288,48.86
+M01509,freelancer,2026-03-16,True,None,,41.28
+M02191,mid_market,2026-03-16,False,None,,262.22
+M02945,mid_market,2026-03-17,False,Cashfree,M02342,337.49
+M00826,mid_market,2026-03-17,False,Cashfree,,170.69
+M01877,mid_market,2026-03-17,False,Cashfree,,280.61
+M01202,small_business,2026-03-17,True,Cashfree,,69.92
+M02495,small_business,2026-03-17,True,No Response,,58.8
+M01802,freelancer,2026-03-17,True,No Response,,31.4
+M02846,startup,2026-03-17,True,Cashfree,,66.67
+M02386,small_business,2026-03-17,True,No Response,,73.63
+M00529,mid_market,2026-03-17,False,No Response,,277.68
+M01268,small_business,2026-03-18,True,None,M00713,58.88
+M01536,mid_market,2026-03-18,False,None,,288.25
+M01316,small_business,2026-03-18,True,None,,60.08
+M00139,small_business,2026-03-18,True,None,,58.66
+M00256,mid_market,2026-03-18,False,Cashfree,,220.73
+M00307,startup,2026-03-18,True,PayU,,68.59
+M01906,startup,2026-03-18,True,No Response,M02050,71.61
+M02535,freelancer,2026-03-18,True,PayU,,41.99
+M02762,freelancer,2026-03-18,True,PayU,,48.19
+M01380,small_business,2026-03-18,True,None,M01960,70.27
+M02598,small_business,2026-03-18,True,Cashfree,,50.06
+M01839,startup,2026-03-18,True,No Response,,68.79
+M02675,freelancer,2026-03-18,True,No Response,,38.96
+M01819,small_business,2026-03-18,True,No Response,,56.55
+M00019,startup,2026-03-18,True,Cashfree,,69.37
+M02621,small_business,2026-03-18,True,Cashfree,M02166,59.43
+M02380,small_business,2026-03-18,True,None,,63.32
+M02627,startup,2026-03-19,True,PayU,,65.27
+M02024,freelancer,2026-03-19,True,Cashfree,,34.37
+M00950,freelancer,2026-03-19,True,PayU,,45.88
+M02589,small_business,2026-03-19,True,Cashfree,,73.09
+M01984,small_business,2026-03-19,True,Cashfree,,55.22
+M01250,freelancer,2026-03-19,True,Cashfree,M00804,51.27
+M02593,mid_market,2026-03-19,False,No Response,,273.75
+M02848,enterprise,2026-03-19,False,No Response,M00636,748.83
+M01902,enterprise,2026-03-19,False,No Response,,950.65
+M00890,freelancer,2026-03-19,True,Cashfree,,45.88
+M00830,small_business,2026-03-19,True,No Response,,77.56
+M00282,freelancer,2026-03-19,True,Cashfree,,46.61
+M01481,small_business,2026-03-19,True,No Response,,54.63
+M01317,freelancer,2026-03-19,True,Cashfree,,49.24
+M00835,small_business,2026-03-19,True,No Response,,70.49
+M02701,enterprise,2026-03-19,False,None,M00097,745.51
+M02237,freelancer,2026-03-19,True,No Response,,56.9
+M02275,mid_market,2026-03-19,False,No Response,,273.46
+M00729,small_business,2026-03-19,True,Cashfree,,71.14
+M02072,freelancer,2026-03-19,True,No Response,,39.53
+M02259,mid_market,2026-03-20,False,No Response,,259.29
+M01148,startup,2026-03-20,True,Cashfree,M01730,63.27
+M01646,small_business,2026-03-20,True,None,,66.78
+M02470,freelancer,2026-03-20,True,No Response,,35.58
+M00780,small_business,2026-03-20,True,PayU,M02619,74.78
+M02748,startup,2026-03-20,True,Cashfree,,53.02
+M02257,small_business,2026-03-20,True,Cashfree,,64.04
+M00522,freelancer,2026-03-20,True,None,,57.15
+M02775,startup,2026-03-20,True,Cashfree,M00909,67.3
+M01964,small_business,2026-03-20,True,No Response,,74.7
+M01966,small_business,2026-03-20,True,No Response,,72.49
+M00948,mid_market,2026-03-20,False,None,,228.16
+M00416,freelancer,2026-03-20,True,No Response,,50.46
+M01288,freelancer,2026-03-20,True,Cashfree,,49.52
+M00784,small_business,2026-03-21,True,PayU,,54.25
+M02162,startup,2026-03-21,True,No Response,,76.15
+M00645,small_business,2026-03-21,True,No Response,,57.93
+M02512,enterprise,2026-03-21,False,None,,744.75
+M00287,freelancer,2026-03-21,True,No Response,,40.05
+M02991,freelancer,2026-03-21,True,None,,50.63
+M01763,startup,2026-03-21,True,Cashfree,,81.61
+M01108,small_business,2026-03-21,True,None,,82.49
+M02066,startup,2026-03-21,True,Cashfree,,84.49
+M01735,freelancer,2026-03-21,True,None,,37.65
+M01575,freelancer,2026-03-21,True,Cashfree,M01768,32.31
+M01274,startup,2026-03-21,True,No Response,,83.58
+M02797,small_business,2026-03-21,True,No Response,,55.89
+M02667,mid_market,2026-03-21,False,None,,321.57
+M01418,freelancer,2026-03-21,True,No Response,M02093,29.38
+M02736,freelancer,2026-03-21,True,None,,44.01
+M01590,small_business,2026-03-21,True,Cashfree,,50.49
+M01601,freelancer,2026-03-21,True,Cashfree,,51.96
+M00194,small_business,2026-03-22,True,None,,58.88
+M02862,startup,2026-03-22,True,No Response,,90.6
+M01809,small_business,2026-03-22,True,No Response,,58.1
+M00594,startup,2026-03-22,True,No Response,,73.27
+M02550,small_business,2026-03-22,True,No Response,,47.44
+M02021,freelancer,2026-03-22,True,None,,43.25
+M01956,freelancer,2026-03-22,True,No Response,,45.68
+M00544,small_business,2026-03-22,True,None,M02853,55.04
+M02729,freelancer,2026-03-22,True,Cashfree,,48.48
+M00364,freelancer,2026-03-22,True,Cashfree,,49.85
+M02058,small_business,2026-03-22,True,No Response,,42.61
+M02054,freelancer,2026-03-22,True,No Response,,43.29
+M00499,startup,2026-03-22,True,No Response,,64.5
+M00505,freelancer,2026-03-22,True,No Response,,44.09
+M00014,freelancer,2026-03-22,True,No Response,,35.77
+M00920,small_business,2026-03-22,True,Cashfree,,57.22
+M00028,small_business,2026-03-22,True,Cashfree,,44.94
+M00888,freelancer,2026-03-22,True,No Response,,50.54
+M00633,enterprise,2026-03-22,False,No Response,,1044.85
+M01889,startup,2026-03-22,True,Cashfree,,88.21
+M02897,startup,2026-03-23,True,No Response,M02836,56.54
+M02082,small_business,2026-03-23,True,Cashfree,,74.57
+M00894,freelancer,2026-03-23,True,No Response,,34.22
+M00158,mid_market,2026-03-23,False,No Response,M00134,193.71
+M02260,small_business,2026-03-23,True,Cashfree,M00608,58.49
+M02472,startup,2026-03-23,True,No Response,,63.56
+M00164,mid_market,2026-03-23,False,None,,162.97
+M02725,freelancer,2026-03-23,True,No Response,,37.18
+M01608,startup,2026-03-23,True,PayU,M01880,53.75
+M00335,mid_market,2026-03-23,False,No Response,M01996,263.99
+M02953,freelancer,2026-03-23,True,No Response,,53.63
+M00750,small_business,2026-03-23,True,No Response,,57.93
+M01993,startup,2026-03-23,True,None,,100.08
+M01436,startup,2026-03-23,True,No Response,,80.56
+M02751,startup,2026-03-23,True,Cashfree,,57.81
+M02658,small_business,2026-03-23,True,Cashfree,,58.87
+M00179,small_business,2026-03-23,True,Cashfree,,44.97
+M00932,startup,2026-03-24,True,No Response,,81.04
+M01050,startup,2026-03-24,True,Cashfree,,63.81
+M00145,startup,2026-03-24,True,No Response,M02255,46.81
+M02421,freelancer,2026-03-24,True,Cashfree,,34.21
+M02705,startup,2026-03-24,True,No Response,,71.32
+M01928,mid_market,2026-03-24,False,No Response,M01154,226.09
+M02958,freelancer,2026-03-24,True,PayU,M00120,46.21
+M01393,small_business,2026-03-24,True,PayU,,60.83
+M02192,freelancer,2026-03-24,True,No Response,,33.78
+M02998,small_business,2026-03-24,True,Cashfree,,66.92
+M00839,freelancer,2026-03-24,True,Cashfree,,45.83
+M02997,mid_market,2026-03-24,False,No Response,,207.19
+M01761,small_business,2026-03-24,True,None,,51.76
+M01101,startup,2026-03-24,True,PayU,M02157,59.77
+M00790,small_business,2026-03-24,True,PayU,,69.76
+M00532,freelancer,2026-03-24,True,No Response,,46.33
+M01791,mid_market,2026-03-25,False,None,M00376,206.35
+M01688,small_business,2026-03-25,True,PayU,,44.31
+M01516,startup,2026-03-25,True,No Response,,78.15
+M02100,freelancer,2026-03-25,True,No Response,M01636,54.08
+M02925,enterprise,2026-03-25,False,No Response,,950.96
+M00100,freelancer,2026-03-25,True,No Response,,33.79
+M01588,small_business,2026-03-25,True,No Response,M00158,62.47
+M00586,freelancer,2026-03-25,True,Cashfree,,49.36
+M01891,freelancer,2026-03-25,True,Cashfree,,53.5
+M01076,small_business,2026-03-25,True,Cashfree,,56.53
+M01264,enterprise,2026-03-25,False,No Response,,760.98
+M00614,small_business,2026-03-25,True,PayU,M01119,60.35
+M00731,freelancer,2026-03-25,True,Cashfree,M01859,47.0
+M01904,startup,2026-03-25,True,None,,61.68
+M02426,small_business,2026-03-25,True,No Response,,69.17
+M00211,startup,2026-03-25,True,No Response,,65.59
+M00329,enterprise,2026-03-25,False,No Response,,1063.77
+M00370,freelancer,2026-03-25,True,Cashfree,,51.58
+M01068,freelancer,2026-03-26,True,Cashfree,,41.56
+M01475,freelancer,2026-03-26,True,Cashfree,,47.56
+M02871,startup,2026-03-26,True,No Response,,80.2
+M01626,small_business,2026-03-26,True,Cashfree,,55.28
+M00625,startup,2026-03-26,True,No Response,,53.14
+M01748,freelancer,2026-03-26,True,Cashfree,,46.42
+M02048,small_business,2026-03-26,True,Cashfree,,74.51
+M01434,startup,2026-03-26,True,No Response,,64.87
+M00449,mid_market,2026-03-27,False,No Response,,277.54
+M00182,small_business,2026-03-27,True,No Response,,40.47
+M00401,freelancer,2026-03-27,True,Cashfree,,47.4
+M00349,freelancer,2026-03-27,True,No Response,,50.93
+M00458,freelancer,2026-03-27,True,Cashfree,M00439,44.87
+M01532,startup,2026-03-27,True,None,,68.15
+M02359,freelancer,2026-03-27,True,No Response,,48.61
+M02834,startup,2026-03-27,True,Cashfree,M02702,61.24
+M01661,startup,2026-03-27,True,Cashfree,,64.58
+M00956,mid_market,2026-03-27,False,No Response,,349.31
+M00188,startup,2026-03-27,True,Cashfree,,77.53
+M02182,freelancer,2026-03-28,True,PayU,,54.89
+M02777,freelancer,2026-03-28,True,Cashfree,,56.64
+M01029,freelancer,2026-03-28,True,Cashfree,,44.47
+M01032,mid_market,2026-03-28,False,No Response,M02815,191.93
+M00794,freelancer,2026-03-28,True,PayU,M02385,37.22
+M02475,enterprise,2026-03-28,False,None,M00482,843.26
+M00263,freelancer,2026-03-28,True,No Response,,60.99
+M02941,startup,2026-03-28,True,None,,72.15
+M00857,small_business,2026-03-28,True,No Response,,66.94
+M02967,freelancer,2026-03-28,True,Cashfree,,36.06
+M00861,small_business,2026-03-28,True,PayU,,54.15
+M00523,small_business,2026-03-28,True,No Response,,49.89
+M00302,small_business,2026-03-28,True,No Response,,61.54
+M01793,small_business,2026-03-28,True,No Response,,64.62
+M00361,startup,2026-03-28,True,No Response,,61.57
+M01722,freelancer,2026-03-28,True,No Response,,39.39
+M01538,enterprise,2026-03-28,False,No Response,,964.87
+M00029,enterprise,2026-03-28,False,None,,874.03
+M00904,small_business,2026-03-28,True,None,,50.99
+M00469,freelancer,2026-03-28,True,Cashfree,M00207,42.46
+M01584,small_business,2026-03-28,True,Cashfree,,59.74
+M01910,small_business,2026-03-28,True,PayU,,40.92
+M02343,freelancer,2026-03-28,True,No Response,,38.39
+M01253,small_business,2026-03-28,True,No Response,M00501,74.97
+M00003,startup,2026-03-29,True,No Response,,63.9
+M02364,small_business,2026-03-29,True,No Response,,56.54
+M01423,small_business,2026-03-29,True,None,,59.93
+M00745,freelancer,2026-03-29,True,Cashfree,,45.62
+M00407,startup,2026-03-29,True,Cashfree,,73.22
+M01637,freelancer,2026-03-29,True,Cashfree,,39.83
+M01534,small_business,2026-03-29,True,No Response,,78.48
+M02480,small_business,2026-03-29,True,No Response,,61.29
+M01354,mid_market,2026-03-29,False,No Response,M00547,205.06
+M02136,small_business,2026-03-29,True,Cashfree,,53.63
+M02623,small_business,2026-03-29,True,No Response,,57.42
+M00949,mid_market,2026-03-29,False,No Response,,246.68
+M02803,freelancer,2026-03-29,True,Cashfree,,46.23
+M00966,startup,2026-03-29,True,Cashfree,,64.57
+M01058,small_business,2026-03-29,True,Cashfree,,74.91
+M02753,freelancer,2026-03-29,True,No Response,,34.26
+M00041,small_business,2026-03-30,True,No Response,,76.79
+M01525,small_business,2026-03-30,True,No Response,,54.93
+M01833,startup,2026-03-30,True,No Response,,78.49
+M02672,startup,2026-03-30,True,No Response,,80.14
+M01778,small_business,2026-03-30,True,Cashfree,,53.95
+M01153,freelancer,2026-03-30,True,None,,38.38
+M00127,small_business,2026-03-30,True,No Response,,62.34
+M00987,small_business,2026-03-30,True,No Response,,56.71
+M02326,freelancer,2026-03-30,True,PayU,,43.46
+M02289,startup,2026-03-30,True,No Response,,68.08
+M02145,startup,2026-03-30,True,No Response,,78.18
+M02712,freelancer,2026-03-30,True,None,,47.62
+M01289,small_business,2026-03-30,True,No Response,,54.12
+M01291,startup,2026-03-30,True,Cashfree,,86.68
+M01463,startup,2026-03-30,True,Cashfree,,81.49
+M00933,small_business,2026-03-30,True,No Response,,67.22
+M01271,mid_market,2026-03-30,False,No Response,,276.68
+M01109,freelancer,2026-03-31,True,None,,46.15
+M02837,startup,2026-03-31,True,None,M01547,65.57
+M00257,small_business,2026-03-31,True,No Response,,54.86
+M01177,startup,2026-03-31,True,Cashfree,,66.83
+M00704,startup,2026-03-31,True,Cashfree,,61.22
+M00599,small_business,2026-03-31,True,Cashfree,,66.26
+M00062,startup,2026-03-31,True,No Response,,49.1
+M00871,startup,2026-03-31,True,No Response,,75.88
+M02806,small_business,2026-03-31,True,Cashfree,,58.58
+M02067,freelancer,2026-03-31,True,No Response,,48.14
+M02368,startup,2026-03-31,True,Cashfree,M00711,66.75
+M00052,freelancer,2026-03-31,True,No Response,,54.38
+M01222,mid_market,2026-03-31,False,None,,235.0
+M01445,mid_market,2026-03-31,False,No Response,M00502,246.83
