@@ -1,0 +1,15 @@
+table,column,dtype,null_count,null_pct,n_unique
+merchants,merchant_id,str,0,0.0,3000
+merchants,segment,str,0,0.0,5
+merchants,signup_date,str,0,0.0,453
+merchants,is_promo_signup,int64,0,0.0,2
+merchants,considered_competitor,str,936,31.2,3
+merchants,referred_by_merchant_id,str,2632,87.73,340
+merchants,fixed_cost_share_monthly,float64,0,0.0,2442
+transactions,transaction_id,str,0,0.0,213958
+transactions,merchant_id,str,0,0.0,3000
+transactions,transaction_date,str,0,0.0,545
+transactions,transaction_amount,float64,0,0.0,212177
+transactions,fee_rate_applied,float64,0,0.0,62
+transactions,variable_cost_per_transaction,float64,0,0.0,246
+transactions,payment_method,str,0,0.0,6
