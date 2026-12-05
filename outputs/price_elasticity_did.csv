@@ -1,0 +1,5 @@
+is_promo_signup,quarter,active_merchants,non_upi_tx_per_day,non_upi_gtv_per_day,mean_non_upi_fee
+0,Q1_2026_Promo,1294,0.065,2245.4887,0.02
+0,Q2_2026_Post,1219,0.0544,1850.0417,0.02
+1,Q1_2026_Promo,990,0.0722,2438.0221,0.0
+1,Q2_2026_Post,1086,0.0512,1774.337,0.02
