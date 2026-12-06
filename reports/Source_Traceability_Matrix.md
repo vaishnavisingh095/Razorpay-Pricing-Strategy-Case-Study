@@ -13,12 +13,12 @@ Every financial figure, statistical metric, and strategic conclusion in `Executi
 | **Card / Netbanking / Wallet Contrib** | `₹27.02 L` / `₹11.44 L` / `₹8.24 L` | `outputs/baseline_economics.csv` | `05_Scenario_Modeling_and_Sensitivity.ipynb` |
 | **H1 Sign-Up Uplift** | `122.75/mo` → `365.67/mo` (`2.98×`); Jan–Mar 2025 flat (`131, 107, 117`) | `outputs/h1_acquisition_monthly.csv` | `02_SQL_Hypothesis_Testing_H1_H5.ipynb` |
 | **H2 Churned Merchants (Fixed)** | `317` churned (`306` non-promo, `11` promo); right-censored | `outputs/h2_churned_timing_buckets.csv` | `02_SQL_Hypothesis_Testing_H1_H5.ipynb` |
-| **H2 Kaplan-Meier 180d Survival** | `99.00%` promo vs. `88.26%` non-promo ($p = 1.11 \times 10^{-16}$) | `outputs/km_survival_horizons.csv` | `03_Survival_Analysis_Retention.ipynb` |
+| **H2 Kaplan-Meier 180d Survival** | `99.00%` promo vs. `88.26%` non-promo ($p = 6.97 \times 10^{-17}$) | `outputs/km_survival_horizons.csv` | `03_Survival_Analysis_Retention.ipynb` |
 | **H3 Q1 Promo-Only Loss** | `-₹1,88,576.94` (3m fixed) / `-₹95,555.64` (pro-rated) | `outputs/h3_profitability_split.csv` | `02_SQL_Hypothesis_Testing_H1_H5.ipynb` |
 | **H3 Blended Segment Profit** | `₹47,88,408.30` | `outputs/h3_profitability_split.csv` | `02_SQL_Hypothesis_Testing_H1_H5.ipynb` |
 | **H4 Cashfree Share** | `34.28%` all (`40.69%` non-NULL, `78.33%` named) | `outputs/h4_competitive_response.csv` | `02_SQL_Hypothesis_Testing_H1_H5.ipynb` |
 | **H5 6-Month Referral Rate** | `2.64%` promo vs. `13.03%` non-promo | `outputs/h5_referral_rates.csv` | `02_SQL_Hypothesis_Testing_H1_H5.ipynb` |
-| **Q1→Q2 DiD Price Elasticity** | `-27.2%` promo vs `-17.6%` control = **`-9.6%` net DiD** | `outputs/price_elasticity_did.csv` | `04_Price_Elasticity_and_Rate_Floor.ipynb` |
+| **Q1→Q2 Observational DiD Estimate** | `-27.2%` promo vs `-17.6%` control = **`-9.6%` net DiD** | `outputs/price_elasticity_did.csv` | `04_Price_Elasticity_and_Rate_Floor.ipynb` |
 | **Segment Rate Floors (No UPI Fee)** | `0.7560%` freelancer, `0.1584%` SMB, `0.0569%` startup | `outputs/scenario_rate_floor_breakeven.csv` | `05_Scenario_Modeling_and_Sensitivity.ipynb` |
 | **Segment Rate Floors (₹2 UPI @ 60%)** | `0.7473%` freelancer, `0.1531%` SMB, `0.0517%` startup | `outputs/scenario_rate_floor_breakeven.csv` | `05_Scenario_Modeling_and_Sensitivity.ipynb` |
 | **Recommended Scenario (`REC_Medium Cut`)** | `1.00%`, `2m`, `25%` match, `₹2` UPI: `+₹3,03,485.88` inc. contrib | `outputs/scenario_matrix_results.csv` | `05_Scenario_Modeling_and_Sensitivity.ipynb` |

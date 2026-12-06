@@ -8,7 +8,7 @@
 1. **Historical Facts (Observed in `razorpay_case_study.db`, Q1–Q2 2026):**
    * Frozen Q1 2026 non-promo baseline (`1,294` active small-segment merchants, `19,816` tx): **`₹68,12,06,336.34`** processed volume (`61.61%` UPI volume, `61.77%` UPI tx share), **`₹52,30,951.73`** revenue (`2.0003%` non-UPI effective rate, `0%` UPI), **`₹2,976.59`** variable cost, **`₹52,27,975.14`** contribution (`0.7675%` contribution margin), and **`-₹1,839.03`** UPI contribution.
    * Simulated Q1 promo cohort (`1,097` merchants, `0%` fee) generated `₹27.75 Cr` GTV (`+40.73%` vs. baseline) with a promo-only loss of **`-₹1,88,576.94`** (3-month fixed cost) or **`-₹95,555.64`** (pro-rated fixed cost), while blended segment profit stayed positive at **`₹47,88,408.30`**.
-   * Kaplan-Meier survival at 180 days: **`99.00%`** (promo) vs. **`88.26%`** (non-promo), $p = 1.11 \times 10^{-16}$.
+   * Kaplan-Meier survival at 180 days: **`99.00%`** (promo) vs. **`88.26%`** (non-promo), $p = 6.97 \times 10^{-17}$.
    * Daily-normalized Q1 (`0%`) $\to$ Q2 (`2%`) price-shock Difference-in-Differences: **`-9.6%`** net drop in daily non-UPI GTV.
    * Competitive response (H4): **`34.28%`** of all promo sign-ups named Cashfree (`40.69%` of non-NULL, `78.33%` of named competitors).
 2. **Commercial Assumptions (Explicit Inputs to the analysis):**

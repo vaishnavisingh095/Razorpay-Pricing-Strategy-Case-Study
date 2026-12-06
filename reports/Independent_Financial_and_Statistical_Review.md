@@ -22,7 +22,7 @@
 | Check | Method & Parameters Verified | Result | Status |
 | :--- | :--- | :--- | :---: |
 | **H1 Seasonality Control** | Q1 2026 (`365.67/mo`) vs. FY25 (`122.75/mo`) & Jan–Mar 2025 (`131, 107, 117`) | Rules out Q1 seasonality in dataset (planted uplift noted) | **PASS** |
-| **H2 Right-Censoring Resolution** | Kaplan-Meier + Greenwood 95% CI + Log-Rank test (`n = 2,570`) | $\chi^2 = 69.681$, $p = 1.11 \times 10^{-16}$; 180d survival `99.00%` vs `88.26%` | **PASS** |
+| **H2 Right-Censoring Resolution** | Kaplan-Meier + Greenwood 95% CI + Log-Rank test (`n = 2,570`) | $\chi^2 = 69.681$, $p = 6.97 \times 10^{-17}$; 180d survival `99.00%` vs `88.26%` | **PASS** |
 | **Price Elasticity DiD** | Daily-normalized Q1 (`0%`) → Q2 (`2%`) non-UPI GTV vs. non-promo control | `-27.2%` promo vs. `-17.6%` control = **`-9.6%` net DiD** | **PASS** |
 | **Stratified RCT Balance** | 50/50 split (`n = 1,473`) by `segment` × `pre_gtv_quartile` | All covariates `|SMD| < 0.04` (`0.0105` to `0.0340`) | **PASS** |
 | **Power & Sample Size** | $\alpha = 0.05$, Power = `80%`, empirical $\sigma = ₹3,291.99$ | MDE `₹500` → `681/grp` (`1,362` total, feasible); max MDE at `736/grp` = `₹480.77` | **PASS** |

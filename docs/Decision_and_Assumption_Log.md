@@ -88,7 +88,7 @@
 
 ### 12.1 Kaplan-Meier Survival Analysis (Solving H2)
 * **Decision:** Implemented Kaplan-Meier survival curves with Greenwood 95% CIs and a Log-Rank test (`scipy.stats.chi2`) using `duration = last_tx - signup_date` for churned merchants (`>90d` inactive at `2026-06-30`) and `2026-06-30 - signup_date` for censored merchants.
-* **Result:** Log-rank $\chi^2 = 69.681$, $p = 1.11 \times 10^{-16}$. At equal horizons:
+* **Result:** Log-rank $\chi^2 = 69.681$, $p = 6.97 \times 10^{-17}$. At equal horizons:
   * **90 days:** Non-promo `94.70%` vs. Promo `99.00%`
   * **120 days:** Non-promo `92.19%` vs. Promo `99.00%`
   * **150 days:** Non-promo `90.22%` vs. Promo `99.00%`
