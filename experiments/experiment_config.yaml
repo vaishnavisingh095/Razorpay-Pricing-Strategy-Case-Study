@@ -1,0 +1,30 @@
+experiment_name: razorpay_small_merchant_promo_1pct_pilot
+status: PROPOSED_DESIGN_WITH_SIMULATED_VALIDATION
+unit_of_randomization: merchant_id
+unit_of_analysis: merchant_id
+allocation:
+  control_pct: 50
+  treatment_pct: 50
+  stratification_columns:
+    - segment
+    - pre_gtv_quartile
+eligibility:
+  segments:
+    - freelancer
+    - small_business
+    - startup
+  exclude_existing_promo_merchants: true
+  observation_window_months: 2
+  control_non_upi_rate: 0.020
+  treatment_non_upi_rate: 0.010
+  upi_flat_platform_fee_inr: 2.00
+  upi_eligibility_share: 0.60
+statistical_design:
+  alpha: 0.05
+  power: 0.80
+  primary_metric: contribution_inr_per_merchant_2m
+  target_mde_inr: 500.0
+decision_thresholds:
+  go_min_effect_inr: 200.0
+  stop_loss_inr: 0.0
+  max_tx_success_drop_pp: -0.01
