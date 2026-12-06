@@ -1,5 +1,5 @@
 # Razorpay Payment Gateway Pricing Strategy
-### End-to-End Product Analytics | SQL Hypothesis Testing, Survival Analysis, Scenario Modeling & A/B Validation
+### Payment Gateway Pricing Strategy & Unit Economics | SQL, Python, Experimentation and Business Analytics
 
 > "Should Razorpay match Cashfree's 0% promotional rate for small merchants—and what rate floor prevents processing them at an actual loss?"
 
@@ -26,8 +26,8 @@ Cashfree is offering a **0% promotional fee** to new small merchants (through Ma
 
 * **Executive Decision:** **Run with conditions** — launch a **`1.00%` non-UPI promotional rate** exclusively for **new** small-segment sign-ups for **2 months**, enforcing segment floors of **`0.7560%` (freelancers)**, **`0.1584%` (small businesses)**, and **`0.0569%` (startups)**. Expected 2m incremental contribution is **`+₹3,03,485.88`** (**`+₹1,06,407.08`** under 100% competitor-matching downside).
 * **Do Not Match `0%`:** Matching `0%` yields **`-₹1,212.37`** in-promo incremental contribution, whereas `1.00%` maximizes in-promo incremental contribution (`+₹5.32 L` over 3m, 0% match).
-* **Retention & Elasticity:** 180-day Kaplan-Meier survival is **`99.00%` vs `88.26%`** ($p = 1.11 \times 10^{-16}$); daily-normalized DiD shows a **`-9.6%`** drop in daily non-UPI GTV at the post-promo `2%` step-up.
-* **Volume ≠ Profit (A/B Test):** Simulated RCT on *existing* merchants (`n = 1,473`) lifted volume **`+48.67%`** but cut CUPED contribution by **`-₹651.90/merchant`** ($p = 1.32 \times 10^{-13}$, **`STOP`**), proving the promo must exclude existing revenue-paying merchants.
+* **Retention & Observational DiD:** 180-day Kaplan-Meier survival is **`99.00%` vs `88.26%`** ($p = 6.97 \times 10^{-17}$); daily-normalized observational DiD shows a **`-9.6%`** point estimate (`p = 0.2417`, parallel trends untestable) in daily non-UPI GTV at the post-promo `2%` step-up.
+* **Volume ≠ Profit (Simulated RCT):** Simulated merchant-level randomized controlled experiment on *existing* merchants (`n = 1,473`) lifted volume **`+48.67%`** but cut CUPED contribution by **`-₹651.90/merchant`** ($p = 1.32 \times 10^{-13}$, **`STOP`**), proving the promo must exclude existing revenue-paying merchants.
 
 ![Scenario Comparison](images/06_scenario_comparison.png)
 ![Rate vs Competitor Matching Heatmap](images/08_duration_competitor_heatmap.png)
@@ -39,17 +39,17 @@ Cashfree is offering a **0% promotional fee** to new small merchants (through Ma
 * **Simulated Dataset:** Acquisition (`2.98×`) and retention effects were built into the synthetic generator; results validate analytical method, not live Razorpay performance.
 * **Flat Variable Cost vs. Interchange:** The dataset models `₹0.15/tx` variable cost; real-world percentage card interchange would raise actual card rate floors.
 * **Modeled Commercial Assumptions:** `60%` UPI flat-fee eligibility and `70%` competitor-matching volume erosion require live pilot validation.
-* **Power BI Desktop:** `.pbix` binary requires Windows Power BI Desktop; all standardized CSVs, Star Schema, and DAX measures are pre-built in `outputs/` and `docs/PowerBI_Dashboard_Architecture.md`.
+* **Power BI Desktop:** Architecture-ready, implementation pending (requires Windows Power BI Desktop for `.pbix`; standardized CSVs, Star Schema, and DAX measures are pre-built in `outputs/` and `docs/PowerBI_Dashboard_Architecture.md`).
 
 ---
 
 ## 📁 Deliverables
 
-* **Quick Read:** [Portfolio_Case_Study.md](Portfolio_Case_Study.md) | [Business_Recommendations.md](Business_Recommendations.md)
+* **Quick Read & Guides:** [Portfolio_Case_Study.md](Portfolio_Case_Study.md) | [Business_Recommendations.md](Business_Recommendations.md) | [REPRODUCIBILITY.md](REPRODUCIBILITY.md) | [INTERVIEW_PREPARATION.md](INTERVIEW_PREPARATION.md) | [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md)
 * **Notebooks (`notebooks/`):** `01_Data_Exploration_and_Schema.ipynb` through `06_AB_Test_Design_and_Validation.ipynb`
-* **Reports (`reports/`):** [Executive_Pricing_Report.pdf](reports/Executive_Pricing_Report.pdf), [Executive_Pricing_Report.md](reports/Executive_Pricing_Report.md), [Source_Traceability_Matrix.md](reports/Source_Traceability_Matrix.md), [Independent_Financial_and_Statistical_Review.md](reports/Independent_Financial_and_Statistical_Review.md), [Final_Project_Audit.md](reports/Final_Project_Audit.md)
+* **Reports (`reports/`):** [Executive_Pricing_Report.pdf](reports/Executive_Pricing_Report.pdf), [Executive_Pricing_Report.md](reports/Executive_Pricing_Report.md), [Cross_Deliverable_Reconciliation.md](reports/Cross_Deliverable_Reconciliation.md), [Source_Traceability_Matrix.md](reports/Source_Traceability_Matrix.md), [Independent_Financial_and_Statistical_Review.md](reports/Independent_Financial_and_Statistical_Review.md), [Final_Project_Audit.md](reports/Final_Project_Audit.md)
 * **Presentation (`presentations/`):** [Leadership_Pricing_Presentation.pptx](presentations/Leadership_Pricing_Presentation.pptx), [Slide_Content_Summary.md](presentations/Slide_Content_Summary.md), [Speaker_Notes.md](presentations/Speaker_Notes.md)
-* **Architecture & Docs (`docs/`):** [ER_Diagram.png](docs/ER_Diagram.png), [ER_Diagram.mmd](docs/ER_Diagram.mmd), [Data_Dictionary.md](docs/Data_Dictionary.md), [Data_Model_Documentation.md](docs/Data_Model_Documentation.md), [Data_Lineage.md](docs/Data_Lineage.md), [Decision_and_Assumption_Log.md](docs/Decision_and_Assumption_Log.md), [PowerBI_Dashboard_Architecture.md](docs/PowerBI_Dashboard_Architecture.md)
+* **Architecture & Docs (`docs/`):** [External_Sources.md](docs/External_Sources.md), [ER_Diagram.png](docs/ER_Diagram.png), [ER_Diagram.mmd](docs/ER_Diagram.mmd), [Data_Dictionary.md](docs/Data_Dictionary.md), [Data_Model_Documentation.md](docs/Data_Model_Documentation.md), [Data_Lineage.md](docs/Data_Lineage.md), [Decision_and_Assumption_Log.md](docs/Decision_and_Assumption_Log.md), [PowerBI_Dashboard_Architecture.md](docs/PowerBI_Dashboard_Architecture.md)
 * **Code & Data:** `src/*.py`, `experiments/*`, `outputs/*.csv`, `images/*.png`, `data/razorpay_case_study.db`
 
 ---

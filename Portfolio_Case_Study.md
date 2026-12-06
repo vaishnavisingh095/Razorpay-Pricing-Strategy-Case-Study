@@ -23,7 +23,7 @@ Cashfree is offering a **0% promotional fee** to new small merchants (`freelance
 
 ### 1. Resolving Right-Censoring in Retention (Kaplan-Meier vs. Naive SQL)
 * **Trap Caught:** Naive SQL comparisons (`99% vs 84%` active as of end-of-data, or `106.5 vs 245.7` inactivity days) were severely biased by **right-censoring** because Q1 2026 promo merchants had only 91–180 days of follow-up.
-* **Fix & Result:** Escalated to **Kaplan-Meier survival analysis** with Greenwood 95% CIs and a Log-Rank test ($\chi^2 = 69.681$, $p = 1.11 \times 10^{-16}$), establishing **`99.00%` vs. `88.26%`** survival at the equal 180-day horizon.
+* **Fix & Result:** Escalated to **Kaplan-Meier survival analysis** with Greenwood 95% CIs and a Log-Rank test ($\chi^2 = 69.681$, $p = 6.97 \times 10^{-17}$), establishing **`99.00%` vs. `88.26%`** survival at the equal 180-day horizon.
 
 ### 2. Exposing the Exposure-Time Illusion in Price Elasticity (DiD)
 * **Trap Caught:** Raw quarterly averages made promo merchants' non-UPI GTV appear to *increase* (`₹1,06,488 → ₹1,61,465`) when their fee jumped from `0%` (Q1) to `2%` (Q2)—simply because Q1 joiners had fewer active days in their signup quarter.
