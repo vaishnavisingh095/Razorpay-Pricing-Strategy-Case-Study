@@ -1,0 +1,2 @@
+decision,recommended_rate_pct,duration_months,freelancer_floor_pct,smb_floor_pct,startup_floor_pct,expected_inc_contrib_2m_inr,downside_inc_contrib_2m_inr,ab_test_existing_base_status,run_timestamp
+Run with conditions (New sign-ups only),0.01,2,0.00756,0.001584,0.000569,303485.88,106407.08,STOP (-651.90 INR/merchant CUPED),2026-12-06T16:21:03Z

@@ -1,0 +1,6 @@
+metric,baseline_value,promo_value,unit,run_timestamp
+Processed Volume,681206336.34,819954149.19,INR,2026-12-06T16:21:03Z
+Gateway Revenue,5230951.73,5763593.38,INR,2026-12-06T16:21:03Z
+Contribution,5227975.14,5760010.52,INR,2026-12-06T16:21:03Z
+Contribution Margin,0.007675,0.007025,ratio,2026-12-06T16:21:03Z
+Contribution per Tx,263.83,241.49,INR,2026-12-06T16:21:03Z
