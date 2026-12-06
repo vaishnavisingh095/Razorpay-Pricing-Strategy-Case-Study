@@ -1,0 +1,4 @@
+segment,upi_tx,non_upi_gtv,var_cost,fixed_cost_3mo_approx,total_cost_with_fixed,upi_flat_rev_60pct_elig,upi_flat_ops_cost,net_upi_flat_contrib,r_min_no_upi_fee_pct,r_min_with_upi_fee_pct
+freelancer,1228,16095556.94,294.886,121388.67,121683.556,1473.6,73.67999999999999,1399.9199999999998,0.756,0.7473
+small_business,5539,119526191.25,1340.196,188016.63,189356.826,6646.8,332.34000000000003,6314.46,0.1584,0.1531
+startup,10550,231310664.95,2573.129,128929.92,131503.049,12660.0,633.0,12027.0,0.0569,0.0517
