@@ -1,0 +1,56 @@
+erDiagram
+    MERCHANTS {
+        TEXT merchant_id PK
+        TEXT segment
+        TEXT signup_date
+        INTEGER is_promo_signup
+        TEXT considered_competitor "Nullable"
+        TEXT referred_by_merchant_id FK "Self-join, Nullable"
+        REAL fixed_cost_share_monthly
+    }
+
+    TRANSACTIONS {
+        TEXT transaction_id PK
+        TEXT merchant_id FK
+        TEXT transaction_date
+        REAL transaction_amount
+        REAL fee_rate_applied
+        REAL variable_cost_per_transaction
+        TEXT payment_method
+    }
+
+    MERCHANT_ASSIGNMENT {
+        TEXT merchant_id PK, FK
+        TEXT segment
+        TEXT pre_gtv_quartile
+        TEXT treatment_group
+        INTEGER is_treatment
+    }
+
+    EXPERIMENT_METRICS {
+        TEXT merchant_id PK, FK
+        INTEGER is_retained_active
+        INTEGER total_tx
+        REAL processed_volume_inr
+        REAL revenue_inr
+        REAL variable_cost_inr
+        REAL fixed_cost_2m_inr
+        REAL contribution_inr
+        REAL tx_success_rate
+        REAL refund_failure_rate
+    }
+
+    SCENARIO_MATRIX_RESULTS {
+        TEXT Scenario PK
+        INTEGER Duration_Mo
+        REAL Promo_Rate_Pct
+        REAL Comp_Match_Pct
+        REAL UPI_Flat_Fee
+        REAL Incremental_Contribution
+        REAL Total_Contribution
+    }
+
+    MERCHANTS ||--o{ TRANSACTIONS : "processes (1:N)"
+    MERCHANTS ||--o{ MERCHANTS : "refers (self-join 1:N)"
+    MERCHANTS ||--o| MERCHANT_ASSIGNMENT : "eligible non-promo assigned (1:0..1)"
+    MERCHANT_ASSIGNMENT ||--|| EXPERIMENT_METRICS : "generates outcomes (1:1)"
