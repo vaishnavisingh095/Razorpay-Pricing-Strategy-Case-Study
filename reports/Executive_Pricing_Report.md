@@ -1,7 +1,7 @@
 # Razorpay Payment Gateway Pricing Strategy
 ## Executive Pricing Recommendation
 
-**Project Author:** Kavya (Product Analyst Case Study)  
+**Project Author:** Vaishnavi Singh (Product Analyst Case Study)  
 **Report Date:** December 6, 2026  
 **Designation:** *Self-Directed Portfolio Case Study — Simulated Merchant & Transaction Data (Not an Official Razorpay Document)*
 
