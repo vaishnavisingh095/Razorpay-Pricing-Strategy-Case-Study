@@ -5,9 +5,11 @@
 
 ---
 
-## 1. The Final Decision (Upfront)
+## 1. The Hypothesis to Test (Not a Proven Decision)
 
-**Decision:** **Run with strict conditions** — launch a **`1.00%` non-UPI promotional rate** (50% off standard `2.00%`) for **new** small-segment sign-ups (`freelancer`, `small_business`, `startup`) for **2 months**, enforcing segment-level zero-loss rate floors:
+The synthetic scenario model makes a **`1.00%` non-UPI promotional rate** a candidate for a controlled pilot, not a proven optimal price. Acquisition and retention effects were deliberately built into the synthetic generator, so the simulated results cannot establish how real Razorpay merchants would behave. The correct conclusion is: **this is how I would test whether a 1.00% offer works**.
+
+**Proposed test:** Run a controlled pilot among eligible net-new small-segment sign-ups, compare against an appropriate control, and pre-register incremental contribution, acquisition quality, retention and risk guardrails. Validate cost and interchange assumptions with real operating data before recommending a rollout. (50% off standard `2.00%`) for **new** small-segment sign-ups (`freelancer`, `small_business`, `startup`) for **2 months**, enforcing segment-level zero-loss rate floors:
 * **Freelancers:** **`0.7560%`** (`0.7473%` with `₹2` UPI flat fee @ 60% eligibility)
 * **Small Businesses:** **`0.1584%`** (`0.1531%` with `₹2` UPI flat fee)
 * **Startups:** **`0.0569%`** (`0.0517%` with `₹2` UPI flat fee)
@@ -24,9 +26,9 @@ Before recommending `1.00%` for 2 months, we attacked our own conclusion from fi
 
 ### Challenge 1: *"If small merchants are tomorrow's enterprise pipeline (the analysis), why not match Cashfree's `0.00%`?"*
 * **The Counter-Argument:** In the analysis, `0.00%` (`C4_Deep Cut`) generates **`₹27.75 Cr`** in incremental 3-month volume—double the `₹13.87 Cr` at `1.00%`—and only loses **`-₹1,212.37`** in-promo while building `₹25.87 lakh` in post-promo contribution. Why not swallow `-₹1,212` to win twice as many future enterprise logos?
-* **Why `1.00%` Still Wins:**
+* **Why `1.00%` is a test candidate (not a proven winner):**
   1. **Unproven 5-Year LTV:** Our dataset only observes **90 days** after the promo ends (`Apr–Jun 2026`), and our daily-normalized DiD already showed a **`-9.6%` drop in daily non-UPI GTV** when the fee jumped from `0%` to `2%`. Counting on unverified multi-year retention to pay back a `0%` subsidy is risky.
-  2. **Price-War Asymmetry:** Cashfree's `0%` runs through March 2027. Matching `0%` invites a pure race-to-the-bottom where `₹187.43`/tx barely covers costs, whereas `1.00%` delivers **`+₹5.32 lakh`** in-promo contribution (3m, 0% match) and **`₹241–₹256`/tx**.
+  2. **Price-War Asymmetry:** Cashfree's `0%` runs through March 2027. Matching `0%` invites a pure race-to-the-bottom where `₹187.43`/tx barely covers costs, whereas the synthetic scenario model estimates **`+₹5.32 lakh`** in-promo contribution (3m, 0% match) and **`₹241–₹256`/tx**.
 
 ### Challenge 2: *"Are our segment rate floors (`0.7560%` / `0.1584%` / `0.0569%`) realistic in production?"*
 * **The Honest Self-Critique:** Inside our **simulated dataset**, variable cost is `₹0.15/tx` plus allocated monthly fixed costs (`₹45–₹70/mo`), which mathematically yields `0.0569%–0.7560%` zero-loss floors. In **real-world Razorpay production**, card networks and issuing banks charge *percentage-based interchange* (`~1.2%–1.8%`) on top of fixed costs.
@@ -46,7 +48,7 @@ Before recommending `1.00%` for 2 months, we attacked our own conclusion from fi
 
 ---
 
-## 3. Rollout Plan & Pre-Committed Gates
+## 3. Proposed Pilot Plan & Pre-Committed Gates
 
 | Gate | Exact Thresholds | Action |
 | :--- | :--- | :--- |
