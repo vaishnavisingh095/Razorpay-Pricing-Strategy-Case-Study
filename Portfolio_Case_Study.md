@@ -12,14 +12,10 @@ Cashfree is offering a **0% promotional fee** to new small merchants (`freelance
 ---
 
 ## Modelled Hypothesis to Test
-The synthetic scenario model makes a **`1.00%` non-UPI promotional rate** a candidate to evaluate in a controlled pilot—not a proven optimal price. The acquisition and retention effects were encoded in the synthetic data generator, so the results demonstrate how I would structure and analyze the test rather than establish real Razorpay behaviour.
+The synthetic scenario model makes a **`1.00%` non-UPI promotional rate** a candidate to evaluate in a controlled pilot—not a proven optimal price. Acquisition and retention effects were encoded in the synthetic data generator, so the results demonstrate how I would structure and analyze a test rather than establish real Razorpay behaviour.
 
-**Proposed test:** Evaluate the `1.00%` rate against a suitable control for eligible net-new small-segment sign-ups, with pre-registered contribution, acquisition-quality, retention and guardrail metrics. Validate assumptions using live pilot data before recommending rollout. exclusively for **new** small-segment sign-ups for **2 months**, enforcing segment-level zero-loss floors of **`0.7560%` (freelancers)**, **`0.1584%` (small businesses)**, and **`0.0569%` (startups)**.
-* **Expected 2-Month Incremental Contribution:** **`+₹3,03,485.88`** (`₹7.63 Cr` incremental volume, `25%` competitor matching, `₹2` UPI flat fee @ `60%` eligibility).
-* **100% Matching Downside (No UPI Fee):** Remains contribution-positive at **`+₹1,06,407.08`**.
-* **Why Not `0.00%`?** Matching Cashfree's `0%` yields **`-₹1,212.37`** in-promo incremental contribution (`3m`).
+**Proposed test:** Compare the `1.00%` rate with a suitable control for eligible net-new small-segment sign-ups. Pre-register incremental contribution, acquisition quality, retention and risk guardrails, and validate assumptions with live pilot data before recommending rollout.
 
----
 
 ## Three Strongest Analytical Findings
 
