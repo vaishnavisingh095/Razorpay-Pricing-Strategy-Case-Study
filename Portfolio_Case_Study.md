@@ -29,4 +29,4 @@ The synthetic scenario model makes a **`1.00%` non-UPI promotional rate** a cand
 
 ### 3. Volume ≠ Profit: Why the Promo Must Exclude Existing Merchants (CUPED A/B Test)
 * **Finding:** In a stratified 50/50 merchant-level RCT (`n = 1,473`, $\sigma = ₹3,291.99$) on *existing* small-segment merchants, cutting non-UPI fees from `2.00%` to `1.00%` lifted processed volume **`+48.67%`** ($p = 1.91 \times 10^{-7}$) and retention **`+4.36 pp`** ($p = 0.0032$)—**yet net contribution fell `-₹651.90/merchant` (CUPED, $p = 1.32 \times 10^{-13}$)**, triggering **`STOP`**.
-* **Commercial Takeaway:** A 50% rate cut on an existing `2%` base requires **`+100.1%` incremental volume** just to break even—proving why the `1.00%` offer must be restricted strictly to **net-new sign-ups**.
+* **Commercial Takeaway:** A 50% rate cut on an existing `2%` base requires **`+100.1%` incremental volume** just to break even—supporting a hypothesis to test separately for net-new sign-ups; it does not establish a live commercial outcome.
