@@ -9,6 +9,8 @@
 
 ## 🎯 Business Problem
 
+**Evidence boundary:** This is a synthetic case study. The simulated acquisition and retention effects were deliberately encoded in the data generator. The analysis demonstrates how I would frame, model and test a pricing hypothesis; it does not prove that a `1.00%` rate is optimal for Razorpay or predict live merchant behaviour.
+
 Cashfree is offering a **0% promotional fee** to new small merchants (through March 2027). Small merchants (`freelancer`, `small_business`, `startup`) generate thin short-term margins and process **`61.77%`** of their transactions on zero-MDR UPI, but high integration switching costs make them Razorpay's **future enterprise pipeline**. Razorpay must decide whether to run a limited-time promotional rate, at what rate floor, and for how long—without destroying contribution economics.
 
 ---
@@ -24,10 +26,10 @@ Cashfree is offering a **0% promotional fee** to new small merchants (through Ma
 
 ## 📊 Key Findings
 
-* **Executive Decision:** **Run with conditions** — launch a **`1.00%` non-UPI promotional rate** exclusively for **new** small-segment sign-ups for **2 months**, enforcing segment floors of **`0.7560%` (freelancers)**, **`0.1584%` (small businesses)**, and **`0.0569%` (startups)**. Expected 2m incremental contribution is **`+₹3,03,485.88`** (**`+₹1,06,407.08`** under 100% competitor-matching downside).
+* **Modelled hypothesis to test:** The scenario model makes **`1.00%` non-UPI promotional pricing** a candidate for a controlled pilot exclusively for **new** small-segment sign-ups for **2 months**, enforcing segment floors of **`0.7560%` (freelancers)**, **`0.1584%` (small businesses)**, and **`0.0569%` (startups)**. Expected 2m incremental contribution is **`+₹3,03,485.88`** (**`+₹1,06,407.08`** under 100% competitor-matching downside).
 * **Do Not Match `0%`:** Matching `0%` yields **`-₹1,212.37`** in-promo incremental contribution, whereas `1.00%` maximizes in-promo incremental contribution (`+₹5.32 L` over 3m, 0% match).
 * **Retention & Observational DiD:** 180-day Kaplan-Meier survival is **`99.00%` vs `88.26%`** ($p = 6.97 \times 10^{-17}$); daily-normalized observational DiD shows a **`-9.6%`** point estimate (`p = 0.2417`, parallel trends untestable) in daily non-UPI GTV at the post-promo `2%` step-up.
-* **Volume ≠ Profit (Simulated RCT):** Simulated merchant-level randomized controlled experiment on *existing* merchants (`n = 1,473`) lifted volume **`+48.67%`** but cut CUPED contribution by **`-₹651.90/merchant`** ($p = 1.32 \times 10^{-13}$, **`STOP`**), proving the promo must exclude existing revenue-paying merchants.
+* **Volume ≠ Profit (Simulated RCT):** Simulated merchant-level randomized controlled experiment on *existing* merchants (`n = 1,473`) lifted volume **`+48.67%`** but cut CUPED contribution by **`-₹651.90/merchant`** ($p = 1.32 \times 10^{-13}$, **`STOP`**), suggesting a test should distinguish net-new sign-ups from existing merchants; this simulated result is not causal evidence about live Razorpay merchants.
 
 ![Scenario Comparison](images/06_scenario_comparison.png)
 ![Rate vs Competitor Matching Heatmap](images/08_duration_competitor_heatmap.png)
@@ -45,9 +47,9 @@ Cashfree is offering a **0% promotional fee** to new small merchants (through Ma
 
 ## 📁 Deliverables
 
-* **Quick Read & Guides:** [Portfolio_Case_Study.md](Portfolio_Case_Study.md) | [Business_Recommendations.md](Business_Recommendations.md) | [REPRODUCIBILITY.md](REPRODUCIBILITY.md) | [INTERVIEW_PREPARATION.md](INTERVIEW_PREPARATION.md) | [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md)
+* **Quick Read & Guides:** [Portfolio_Case_Study.md](Portfolio_Case_Study.md) | [Business_Recommendations.md](Business_Recommendations.md) | [REPRODUCIBILITY.md](REPRODUCIBILITY.md) | [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md)
 * **Notebooks (`notebooks/`):** `01_Data_Exploration_and_Schema.ipynb` through `06_AB_Test_Design_and_Validation.ipynb`
-* **Reports (`reports/`):** [Executive_Pricing_Report.pdf](reports/Executive_Pricing_Report.pdf), [Executive_Pricing_Report.md](reports/Executive_Pricing_Report.md), [Cross_Deliverable_Reconciliation.md](reports/Cross_Deliverable_Reconciliation.md), [Source_Traceability_Matrix.md](reports/Source_Traceability_Matrix.md), [Independent_Financial_and_Statistical_Review.md](reports/Independent_Financial_and_Statistical_Review.md), [Final_Project_Audit.md](reports/Final_Project_Audit.md)
+* **Reports (`reports/`):** [Executive_Pricing_Report.pdf](reports/Executive_Pricing_Report.pdf), [Executive_Pricing_Report.md](reports/Executive_Pricing_Report.md), [Cross_Deliverable_Reconciliation.md](reports/Cross_Deliverable_Reconciliation.md), [Source_Traceability_Matrix.md](reports/Source_Traceability_Matrix.md), [Internal_Methodology_Notes.md](reports/Internal_Methodology_Notes.md)
 * **Presentation (`presentations/`):** [Leadership_Pricing_Presentation.pptx](presentations/Leadership_Pricing_Presentation.pptx), [Slide_Content_Summary.md](presentations/Slide_Content_Summary.md), [Speaker_Notes.md](presentations/Speaker_Notes.md)
 * **Architecture & Docs (`docs/`):** [External_Sources.md](docs/External_Sources.md), [ER_Diagram.png](docs/ER_Diagram.png), [ER_Diagram.mmd](docs/ER_Diagram.mmd), [Data_Dictionary.md](docs/Data_Dictionary.md), [Data_Model_Documentation.md](docs/Data_Model_Documentation.md), [Data_Lineage.md](docs/Data_Lineage.md), [Decision_and_Assumption_Log.md](docs/Decision_and_Assumption_Log.md), [PowerBI_Dashboard_Architecture.md](docs/PowerBI_Dashboard_Architecture.md)
 * **Code & Data:** `src/*.py`, `experiments/*`, `outputs/*.csv`, `images/*.png`, `data/razorpay_case_study.db`
